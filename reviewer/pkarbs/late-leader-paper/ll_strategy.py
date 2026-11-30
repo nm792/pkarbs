@@ -1,6 +1,6 @@
 """Nautilus strategy for the LATE-RESOLVING paper node (rule in ll_core, spec 0cf2f7d98b). One strategy per event; every arm decides once at
 end - lead from the own books in the Nautilus cache; marketable limit BUY, IOC, at ask + 0.02. Nautilus fills it (250 ms latency, fee model,
-liquidity consumption). The $2,000/day cap is counted per arm from Nautilus fills, so each pre-registered arm is scored on its own."""
+liquidity consumption). The $2,000/day cap (spec s.3) is ONE cap for the node, counted from Nautilus fills, as the spec states it."""
 import json, datetime as dt
 from decimal import Decimal
 from nautilus_trader.config import StrategyConfig
@@ -9,7 +9,7 @@ from nautilus_trader.model.identifiers import InstrumentId
 from nautilus_trader.trading.strategy import Strategy
 import ll_core as L
 
-DAY_SPENT = {}      # (arm, UTC day) -> $ filled, shared by all events in the process
+DAY_SPENT = {}      # UTC day -> $ filled, one cap for the whole node (spec s.3)
 ORDER_ARM = {}      # client_order_id -> arm
 
 
@@ -38,7 +38,7 @@ class LateLeaderStrategy(Strategy):
     def on_order_filled(self, event):
         arm = ORDER_ARM.get(str(event.client_order_id))
         day = int(event.ts_event // 86_400_000_000_000)
-        DAY_SPENT[(arm, day)] = DAY_SPENT.get((arm, day), 0.0) + float(event.last_qty) * float(event.last_px)
+        DAY_SPENT[day] = DAY_SPENT.get(day, 0.0) + float(event.last_qty) * float(event.last_px)
 
     def books(self):
         out = {}
@@ -65,7 +65,7 @@ class LateLeaderStrategy(Strategy):
         tok, sh, limit, why = L.decide(bk)
         row = dict(t=now, slug=self.ev['slug'], arm=arm, leader=self.outcome.get(tok), books={self.outcome[k]: v[:2] for k, v in bk.items()}, action=why)
         day = int(now // 86400)
-        if sh and DAY_SPENT.get((arm, day), 0.0) + limit * sh > L.DAYCAP + 1e-9:
+        if sh and DAY_SPENT.get(day, 0.0) + limit * sh > L.DAYCAP + 1e-9:
             row['action'] = 'daily cap'; sh = 0
         if sh:
             inst = self.cache.instrument(self.iid[tok])

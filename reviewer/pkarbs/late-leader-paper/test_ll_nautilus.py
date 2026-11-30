@@ -58,5 +58,5 @@ ck(acts.get("A") == "leader bid >= 0.90", "arm A skips (leader bid .91): %s" % a
 ck(("eD", 20.0) in [(a, b) for a, b, _ in got], "arm C at -2 min: Down 20 sh at .72: %s" % got)
 ub = [p for a, _, p in got if a == "eU"]
 ck(ub and 0.62 <= ub[0] <= 0.63, "Up fill walks .62/.63 inside limit .64: %s" % ub)
-ck(sum(v for (a, _), v in S.DAY_SPENT.items() if a == "B") > 0 and sum(v for (a, _), v in S.DAY_SPENT.items() if a == "C") > 0, "daily $ counted per arm from fills: %s" % S.DAY_SPENT)
+ck(abs(sum(S.DAY_SPENT.values()) - sum(b * p for _, b, p in got)) < 1e-6, "one daily cap, counted from fills: %s" % S.DAY_SPENT)
 print("FAIL: " + "; ".join(bad) if bad else "PASS (5 checks; Nautilus fills)"); sys.exit(1 if bad else 0)
