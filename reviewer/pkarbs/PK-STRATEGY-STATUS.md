@@ -1,13 +1,13 @@
 # PK STATUS TABLE (the one PK status table; updated on each read; Nick 30 Nov 05:07Z "yes" to the efficiency changes)
 
-Last read: 2026-11-30 05:10Z (13:10 HKT). Paper only. P&L = Nautilus only. Sources: trading-test dialogue (P186, P208, P210, P213, P138 reports).
+Last read: 2026-11-30 22:40Z (06:40 HKT 1 Dec). Paper only. P&L = Nautilus only. Sources: trading-test dialogue (P186, P208, P210, P213, P138 reports).
 
 | Node (STRATEGY row) | Code SHA | State | Period | Trades | Nautilus P&L | Next |
 |---|---|---|---|---|---|---|
-| pk-mm-paper: mentions (2) + MECE (4) | 6cf5f1baa6 | LIVE since 03:54Z 30 Nov; pre-flight 1070/1070; 8 events/74 markets, 80 sets/461 legs; health OK 04:22Z | from 03:54Z | not read yet | not read yet | first daily report 00:10Z 1 Dec |
-| pk-late-paper: late wti-15m (6) | 98c475de36 | pre-flight PASS 24/24 (P210); start P213 open, not started at 05:10Z | none | 0 | none | start, +15 min health |
-| pk-pickoff: events pickoff (7) | c412453c1e | ENDED 05:00Z 30 Nov (run-s end) | 27-30 Nov | 1 (stock closes) | -$1.42 (I-52); Swiss 0 orders (I-53) | jobs spec for Fri 4 Dec |
-| P138 weekend perps recorders (13) | 92ab71c1d3 | LIVE since 23:54Z 29 Nov, stop 15:00Z 30 Nov | 29-30 Nov | recorder | n/a | score Tue 1 Dec |
+| pk-mm-paper: mentions (2) + MECE (4) | 6cf5f1baa6 | LIVE since 03:54Z 30 Nov; 0 restarts at 13:02Z | from 03:54Z 30 Nov | 52 fills by 13:02Z | pending resolution | daily report 00:10Z 1 Dec |
+| pk-late-paper: late wti-15m (6) | 98c475de36 | LIVE since 13:01Z 30 Nov; 0 Nautilus errors at 22:21Z | from 13:01Z 30 Nov | fills.csv 8.8 KB, not yet scored | not yet scored | daily report; run ends 13:01Z 1 Dec |
+| pk-pickoff: events pickoff (7) | c412453c1e | ENDED 05:00Z 30 Nov by design | 27-30 Nov | 1 | -$1.42 (I-52); Swiss 0 orders (I-53) | jobs spec for Fri 4 Dec |
+| P138 weekend perps recorders (13) | 92ab71c1d3 | DONE 15:00Z 30 Nov; final health PASS | 23:54Z 29 Nov - 15:00Z 30 Nov | recorder | n/a | score |
 
 The strategy-by-strategy history below (25 Nov) is kept for reference; STRATEGY.md holds the current rules and status.
 
