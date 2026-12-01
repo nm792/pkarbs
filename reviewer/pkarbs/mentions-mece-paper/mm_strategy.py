@@ -87,6 +87,7 @@ class MeceStrategy(Strategy):
         self.rec = [InstrumentId.from_str(l['yes_id']) for l in self.st['legs']]
         self.last_fire = -1e18
         self.log_rows = []
+        self.fires = {}          # fire id -> {client_order_id: leg index}; flattened once every order of the fire is closed
 
     def on_start(self):
         for i in self.no + self.rec:
@@ -115,5 +116,46 @@ class MeceStrategy(Strategy):
         for (a, _, _), i in zip(legs, self.no):
             inst = self.cache.instrument(i)
             orders.append(self.order_factory.limit(instrument_id=i, order_side=OrderSide.BUY, quantity=inst.make_qty(Decimal(sh)), price=inst.make_price(a), time_in_force=TimeInForce.IOC))
-        self.submit_order_list(self.order_factory.create_list(orders))
+        self.fires[len(self.fires)] = {o.client_order_id: k for k, o in enumerate(orders)}
+        self.submit_order_list(self.order_factory.create_list(orders))     # all legs in one batch (Nick 1 Dec 06:46:54Z "OK then")
         self.log_rows.append(dict(t=now, slug=self.st['slug'], legs=len(legs), shares=sh, cost_per_set=round(cost, 4), edge_per_set=round(edge, 4), asks=[l[0] for l in legs]))
+
+    # Leftover one-sided shares are sold straight away (Nick 1 Dec 06:46:54Z "OK then"): when every leg order of a fire is closed,
+    # complete sets = the smallest leg fill; each leg's excess over that is sold IOC at its own best bid.
+    def on_order_filled(self, event):
+        self._check()
+
+    def on_order_canceled(self, event):
+        self._check()
+
+    def on_order_expired(self, event):
+        self._check()
+
+    def on_order_rejected(self, event):
+        self._check()
+
+    def _check(self):
+        for fid, legs in list(self.fires.items()):
+            ords = {c: self.cache.order(c) for c in legs}
+            if any(o is None or not o.is_closed for o in ords.values()):
+                continue
+            del self.fires[fid]
+            filled = [0.0] * len(self.no)
+            for c, k in legs.items():
+                filled[k] += float(ords[c].filled_qty)
+            m = min(filled)
+            now = self.clock.timestamp_ns() / 1e9
+            row = dict(t=now, slug=self.st['slug'], fire=fid, action='flatten', filled=filled, complete_sets=m, sold=[])
+            for k, q in enumerate(filled):
+                x = q - m
+                if x <= 1e-9:
+                    continue
+                inst = self.cache.instrument(self.no[k])
+                b = self.cache.order_book(self.no[k])
+                bid = None if b is None or b.best_bid_price() is None else float(b.best_bid_price())
+                if bid is None or x < float(inst.min_quantity or 0):
+                    row['sold'].append(dict(leg=k, excess=x, unsold='no bid' if bid is None else 'below min size')); continue
+                self.submit_order(self.order_factory.limit(instrument_id=self.no[k], order_side=OrderSide.SELL, quantity=inst.make_qty(Decimal(str(x))),
+                                                           price=inst.make_price(bid), time_in_force=TimeInForce.IOC))
+                row['sold'].append(dict(leg=k, excess=x, bid=bid))
+            self.log_rows.append(row)
