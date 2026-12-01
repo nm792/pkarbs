@@ -13,6 +13,15 @@ for p in (HERE, PAPER):
 import ll_core as L
 SERIES = {'wti-up-or-down-15m': L.ARMS_15M, 'nvda-daily-up-down': L.ARMS_DAILY, 'tsla-daily-up-down': L.ARMS_DAILY,
           'whitehouse-daily-tweets': L.ARMS_DAILY, 'rklb-daily-up-or-down': L.ARMS_DAILY}
+# P3 (1 Dec): every other live Up/Down family whose window the spec already covers: 15-minute (arms B/A/C) and daily (T-3h/T-1h/T-30m).
+# 5-minute, hourly and 4-hour families are NOT here: their leads would be new parameters (Nick's yes first).
+FAMILIES_15M = ['btc', 'eth', 'sol', 'xrp', 'doge', 'bnb', 'hype', 'gold', 'silver', 'natgas']
+FAMILIES_DAILY = ['btc-up-or-down-daily', 'eth-up-or-down-daily', 'xrp-up-or-down-daily', 'bnb-up-or-down-daily', 'hype-up-or-down-daily',
+                  'gold-daily-up-or-down', 'silver-daily-up-or-down', 'spx-daily-up-or-down', 'spy-daily-up-or-down', 'eurusd-daily-up-or-down',
+                  'usdjpy-daily-up-or-down', 'gbpusd-daily-up-or-down', 'aapl-daily-up-down', 'msft-daily-up-down', 'amzn-daily-up-down',
+                  'googl-daily-up-down', 'meta-daily-up-down', 'coin-daily-up-or-down', 'pltr-daily-up-or-down']
+SERIES_P3 = {**{'%s-up-or-down-15m' % a: L.ARMS_15M for a in FAMILIES_15M}, **{s: L.ARMS_DAILY for s in FAMILIES_DAILY}}
+ALL = {**SERIES, **SERIES_P3}
 
 
 def gamma(url):
@@ -38,7 +47,7 @@ def universe(series, hours, now=None):
             m = ms[0]
             toks, outs = json.loads(m['clobTokenIds']), json.loads(m['outcomes'])
             end = dt.datetime.fromisoformat((m.get('endDate') or e['endDate']).replace('Z', '+00:00')).timestamp()
-            out.append(dict(series=s, slug=e['slug'], cond=m['conditionId'], end_s=end, arms=[list(a) for a in SERIES.get(s, L.ARMS_DAILY)],
+            out.append(dict(series=s, slug=e['slug'], cond=m['conditionId'], end_s=end, arms=[list(a) for a in ALL[s]],
                             tokens=[dict(id='%s-%s.POLYMARKET' % (m['conditionId'], t), outcome=o) for t, o in zip(toks, outs)]))
     return sorted(out, key=lambda e: e['end_s'])
 
@@ -46,10 +55,10 @@ def universe(series, hours, now=None):
 def main(argv):
     ap = argparse.ArgumentParser()
     ap.add_argument('--logdir', required=True); ap.add_argument('--run-s', type=int, default=86400); ap.add_argument('--hours', type=int, default=26)
-    ap.add_argument('--series', default=','.join(SERIES)); ap.add_argument('--preflight', type=int, default=0)
+    ap.add_argument('--series', default=','.join(SERIES)); ap.add_argument('--p3', action='store_true', help='run the P3 family set instead'); ap.add_argument('--preflight', type=int, default=0)
     a = ap.parse_args(argv)
     os.makedirs(a.logdir, exist_ok=True)
-    evs = universe([s for s in a.series.split(',') if s], a.hours)
+    evs = universe(list(SERIES_P3) if a.p3 else [s for s in a.series.split(',') if s], a.hours)
     json.dump(evs, open(os.path.join(a.logdir, 'universe.json'), 'w'), indent=1)
     sf = os.path.join(a.logdir, 'slugs.json'); json.dump(sorted({e['slug'] for e in evs}), open(sf, 'w')); os.environ['PICKOFF_SLUGS_FILE'] = sf
     per = {}
@@ -68,7 +77,7 @@ def main(argv):
                                                       auto_load_missing_instruments=False))
     execc = dict(POLYMARKET=SandboxExecutionClientConfig(venue='POLYMARKET', starting_balances=[f'{PL.WALLET_PUSD} pUSD'], base_currency='pUSD', oms_type='NETTING',
                                                          account_type='CASH', book_type='L2_MBP', trade_execution=False))
-    node = TradingNode(config=TradingNodeConfig(trader_id='PAPER-LATE-001', data_clients=data, exec_clients=execc,
+    node = TradingNode(config=TradingNodeConfig(trader_id='PAPER-LATE-P3' if a.p3 else 'PAPER-LATE-001', data_clients=data, exec_clients=execc,
                        logging=LoggingConfig(log_level='WARNING', log_level_file='INFO', log_directory=os.path.join(a.logdir, 'nautilus'), log_colors=False)))
     node.add_data_client_factory('POLYMARKET', DF); node.add_exec_client_factory('POLYMARKET', XF)
     for st in strats:
