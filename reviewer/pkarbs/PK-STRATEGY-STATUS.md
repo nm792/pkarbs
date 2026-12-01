@@ -1,13 +1,15 @@
 # PK STATUS TABLE (the one PK status table; updated on each read; Nick 30 Nov 05:07Z "yes" to the efficiency changes)
 
-Last read: 2026-11-30 22:40Z (06:40 HKT 1 Dec). Paper only. P&L = Nautilus only. Sources: trading-test dialogue (P186, P208, P210, P213, P138 reports).
+Last read: 2026-12-01 22:40Z (06:40 HKT Wed 2 Dec). Paper only. P&L = Nautilus only (settle.py on IT's hourly plain-text copies, PNL.md 22:10Z; mentions and late re-settled by the Reviewer against gamma at 22:40Z, same totals).
 
 | Node (STRATEGY row) | Code SHA | State | Period | Trades | Nautilus P&L | Next |
 |---|---|---|---|---|---|---|
-| pk-mm-paper: mentions (2) + MECE (4) | 6cf5f1baa6 | LIVE since 03:54Z 30 Nov; 0 restarts at 13:02Z | from 03:54Z 30 Nov | 52 fills by 13:02Z | pending resolution | daily report 00:10Z 1 Dec |
-| pk-late-paper: late wti-15m (6) | 98c475de36 | LIVE since 13:01Z 30 Nov; 0 Nautilus errors at 22:21Z | from 13:01Z 30 Nov | fills.csv 8.8 KB, not yet scored | not yet scored | daily report; run ends 13:01Z 1 Dec |
-| pk-pickoff: events pickoff (7) | c412453c1e | ENDED 05:00Z 30 Nov by design | 27-30 Nov | 1 | -$1.42 (I-52); Swiss 0 orders (I-53) | jobs spec for Fri 4 Dec |
-| P138 weekend perps recorders (13) | 92ab71c1d3 | DONE 15:00Z 30 Nov; final health PASS | 23:54Z 29 Nov - 15:00Z 30 Nov | recorder | n/a | score |
+| pk-mm-paper: mentions (2) | 2580bcf18b | LIVE; NRestarts 3 by 22:10Z, 2 [ERROR] lines | 30 Nov 03:54Z - now | 126 fills, 123 settled, 0 won | **-$748.63 (-80% of $936.79)** | FAILING: monthly-market refiring; stop/keep card to Nick |
+| pk-mm-paper: MECE (4) | 2580bcf18b | LIVE (same unit) | 30 Nov 03:54Z - now | 10 sets settled (6 won), 4 open | +$25.30 | first post-flatten complete sets |
+| pk-late-paper: late wti-15m (6) | 98c475de36 | LIVE; NRestarts 0, 1 [ERROR] line | 30 Nov 13:01Z - now | 37 settled (28 won) | +$0.49 (peak +$69.59 at 16:10Z) | keep scoring; break-even so far |
+| pk-late-p3: 29 Up/Down families (6, P3) | a930e25380 --p3 | started 15:09:50Z; DataEngine connect timeout at start; +15 min health NOT reported | 1 Dec 15:09Z - now | not in hourly copies | not reported | IT: health + LATE-P3 P&L line |
+| pk-pickoff: events pickoff (7) | c412453c1e | ENDED 30 Nov 05:00Z by design | 27-30 Nov | 1 | -$1.42 (I-52); Swiss 0 orders (I-53) | jobs spec for Fri 4 Dec |
+| P138 weekend perps recorders (13) | 92ab71c1d3 | DONE 30 Nov 15:00Z | 29 Nov 23:54Z - 30 Nov 15:00Z | recorder | n/a | P2: score |
 
 The strategy-by-strategy history below (25 Nov) is kept for reference; STRATEGY.md holds the current rules and status.
 
