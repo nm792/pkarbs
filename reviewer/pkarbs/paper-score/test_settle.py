@@ -13,5 +13,5 @@ import json
 r = {j['family']: j for j in map(json.loads, o.getvalue().split('\n')[:-1])}
 if abs(r['LATE']['pnl'] - (100 * 0.4 - 0.24 + 50 * -0.3 - 0.10)) > 1e-6: bad.append('LATE pnl %s' % r['LATE'])
 if r['LATE']['settled'] != 2 or r['LATE']['wins'] != 1: bad.append('LATE counts')
-if r['MECE']['open'] != 1 or r['MECE']['pnl'] != 0: bad.append('open market not scored')
+if r['MECE']['open'] != 1 or r['MECE']['settled'] != 0 or r['MECE']['pnl'] != 0: bad.append('open market not scored')
 print('FAIL: ' + '; '.join(bad) if bad else 'PASS (3 checks)')
