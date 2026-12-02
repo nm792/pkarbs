@@ -114,6 +114,7 @@ def main(argv):
     ap.add_argument('--state'); ap.add_argument('--logdir', required=True); ap.add_argument('--run-s', type=int, default=86400)
     ap.add_argument('--mece-hours', type=int, default=72); ap.add_argument('--mece-max', type=int, default=80)
     ap.add_argument('--no-mentions', action='store_true'); ap.add_argument('--no-mece', action='store_true'); ap.add_argument('--preflight', type=int, default=0)
+    ap.add_argument('--fair-mode', choices=['frozen', 'time_left'], default='frozen')  # time_left = DRAFT FIX, needs Nick's yes
     a = ap.parse_args(argv)
     os.makedirs(a.logdir, exist_ok=True)
     now = time.time()
@@ -131,7 +132,7 @@ def main(argv):
     import mm_strategy as S
     rec = Recorder(a.logdir); S.RECORDER[0] = rec
     DF, XF = PL.build_factories()
-    strats = [S.MentionsStrategy(S.MentionsConfig(strategy_id=f'MENTIONS-{i:03d}', event_json=json.dumps(e))) for i, e in enumerate(men)] + \
+    strats = [S.MentionsStrategy(S.MentionsConfig(strategy_id=f'MENTIONS-{i:03d}', event_json=json.dumps(e), fair_mode=a.fair_mode)) for i, e in enumerate(men)] + \
              [S.MeceStrategy(S.MeceConfig(strategy_id=f'MECE-{i:03d}', set_json=json.dumps(s))) for i, s in enumerate(mec)]
     data = dict(POLYMARKET=PolymarketDataClientConfig(instrument_config=PolymarketInstrumentProviderConfig(event_slug_builder='pickoff_live:slugs_for_provider'),
                                                       auto_load_missing_instruments=False))

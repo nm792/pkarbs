@@ -20,6 +20,7 @@ def _levels(book, side, n=5):
 class MentionsConfig(StrategyConfig, frozen=True):
     event_json: str        # {id, slug, t0, T, markets: [{cond, label, q, yes_id, no_id}]}
     timer_s: int = 5
+    fair_mode: str = 'frozen'   # 'frozen' = the registered rule (live default); 'time_left' = DRAFT FIX for window markets, needs Nick's yes
 
 
 class MentionsStrategy(Strategy):
@@ -60,7 +61,11 @@ class MentionsStrategy(Strategy):
 
     def decide(self, slot, now):
         day = int(now // 86400)
+        window = self.config.fair_mode == 'time_left' and M.is_window_event(self.ev.get('slug'))
         for tok, (m, side, fair) in self.ids.items():
+            if window:
+                fy = M.time_left_fair(m['q'], self.ev['t0'], self.ev['T'], now)
+                fair = fy if side == 'YES' else 1.0 - fy
             b = self.cache.order_book(self.iid[tok])
             ask = None if b is None or b.best_ask_price() is None else float(b.best_ask_price())
             o = M.mention_order(fair, ask)

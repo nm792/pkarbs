@@ -7,6 +7,7 @@ MECE (STRATEGY.md row 4): neg-risk event with >= 3 legs; buy every leg's NO at i
   Equal shares on every leg = min top-of-book size across legs, total cost <= $200; one fire per set per 60 s.
 Fills, fees and P&L come from Nautilus (PolymarketFeeModel, 250 ms insert latency), never from here."""
 import math
+import re
 
 CAP = 200.0
 DAYCAP = 2000.0
@@ -32,6 +33,26 @@ def due(slot_list, now, done):
             continue
         (go if now - s[1] <= LATE_S else miss).append(s)
     return go, miss
+
+
+WINDOW_RE = re.compile(r'(^|-)(in|during|this)-(january|february|march|april|may|june|july|august|september|october|november|december|week|month)(-|$)')
+
+
+def is_window_event(slug):
+    """True for markets that ask about a calendar WINDOW ('...-in-november', '...-this-week'), where the chance of a first mention is spread
+    over the whole window. Event markets (a speech, a keynote, a game) return False and keep the frozen fair."""
+    return bool(WINDOW_RE.search(slug or ''))
+
+
+def time_left_fair(q, t0, T, now):
+    """DRAFT FIX (not live; needs Nick's yes): fair YES for a WINDOW market with time left. q is the frozen per-window base rate.
+    With a constant hazard over [t0, T], P(first mention in the time left | none yet) = 1 - (1 - q) ** ((T - now) / (T - t0)).
+    No new parameter: t0 and T come from the event. At listing it equals q; at T it is 0."""
+    W = T - t0
+    if W <= 0 or not (0.0 <= q <= 1.0):
+        return q
+    f = min(1.0, max(0.0, (T - now) / W))
+    return 1.0 - (1.0 - q) ** f
 
 
 def mention_order(fair, best_ask, cap=CAP):
