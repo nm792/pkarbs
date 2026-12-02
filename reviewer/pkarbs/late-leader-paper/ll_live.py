@@ -56,6 +56,7 @@ def main(argv):
     ap = argparse.ArgumentParser()
     ap.add_argument('--logdir', required=True); ap.add_argument('--run-s', type=int, default=86400); ap.add_argument('--hours', type=int, default=26)
     ap.add_argument('--series', default=','.join(SERIES)); ap.add_argument('--p3', action='store_true', help='run the P3 family set instead'); ap.add_argument('--preflight', type=int, default=0)
+    ap.add_argument('--connect-timeout', type=float, default=None, help='Nautilus timeout_connection s (infra only; default 60, or 300 with --p3: ~1,950 token subscriptions timed out at 60 s on 1 Dec)')
     a = ap.parse_args(argv)
     os.makedirs(a.logdir, exist_ok=True)
     evs = universe(list(SERIES_P3) if a.p3 else [s for s in a.series.split(',') if s], a.hours)
@@ -78,6 +79,7 @@ def main(argv):
     execc = dict(POLYMARKET=SandboxExecutionClientConfig(venue='POLYMARKET', starting_balances=[f'{PL.WALLET_PUSD} pUSD'], base_currency='pUSD', oms_type='NETTING',
                                                          account_type='CASH', book_type='L2_MBP', trade_execution=False))
     node = TradingNode(config=TradingNodeConfig(trader_id='PAPER-LATE-P3' if a.p3 else 'PAPER-LATE-001', data_clients=data, exec_clients=execc,
+                       timeout_connection=a.connect_timeout or (300.0 if a.p3 else 60.0),
                        logging=LoggingConfig(log_level='WARNING', log_level_file='INFO', log_directory=os.path.join(a.logdir, 'nautilus'), log_colors=False)))
     node.add_data_client_factory('POLYMARKET', DF); node.add_exec_client_factory('POLYMARKET', XF)
     for st in strats:
