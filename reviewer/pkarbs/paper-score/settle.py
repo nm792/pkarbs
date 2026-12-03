@@ -24,7 +24,7 @@ def main(path, label=''):
     rows = []
     for p in path.split(','):
         op = gzip.open if p.endswith('.gz') else open
-        rows += list(csv.DictReader(op(p, 'rt')))
+        rows += [dict(r, _file=p) for r in csv.DictReader(op(p, 'rt'))]   # strategy ids restart per run: a set is (file, strategy_id)
     cache, fam, per = {}, {}, {}
     for r in rows:
         q = float(r.get('filled_qty') or 0)
@@ -33,11 +33,13 @@ def main(path, label=''):
         if cond not in cache: cache[cond] = gamma_market(cond)
         v = settle_value(cache[cond], tok)
         px, c = float(r['avg_px']), comm(r.get('commissions'))
-        per.setdefault(r['strategy_id'], []).append((q, px, c, v))
+        if r.get('side') == 'SELL':
+            q = -q          # 3 Dec fix: a SELL fill (MECE flatten, since 2580bcf18b) reduces the position; before this it was scored as a buy
+        per.setdefault((r['_file'], r['strategy_id']), []).append((q, px, c, v))
     for sid, fl in per.items():
-        k = sid.split('-')[0]
+        k = sid[1].split('-')[0]
         f = fam.setdefault(k, dict(fills=0, settled=0, open=0, cost=0.0, fees=0.0, pnl=0.0, wins=0))
-        f['fills'] += len(fl); f['cost'] += sum(q * px for q, px, _, _ in fl); f['fees'] += sum(c for _, _, c, _ in fl)
+        f['fills'] += len(fl); f['cost'] += sum(q * px for q, px, _, _ in fl if q > 0); f['fees'] += sum(c for _, _, c, _ in fl)
         if k == 'MECE':
             # a MECE set is one trade (all NO legs of one event); it is scored only when every leg it bought has settled
             if any(v is None for *_, v in fl): f['open'] += 1; continue
@@ -45,7 +47,7 @@ def main(path, label=''):
         else:
             for q, px, c, v in fl:
                 if v is None: f['open'] += 1; continue
-                f['settled'] += 1; f['pnl'] += q * (v - px) - c; f['wins'] += v == 1.0
+                f['settled'] += 1; f['pnl'] += q * (v - px) - c; f['wins'] += (v == 1.0) == (q > 0)
     for k, f in sorted(fam.items()):
         f['pnl_per_settled'] = f['pnl'] / f['settled'] if f['settled'] else 0.0
         print(json.dumps(dict(label=label, family=k, **{x: round(y, 2) if isinstance(y, float) else y for x, y in f.items()})))
