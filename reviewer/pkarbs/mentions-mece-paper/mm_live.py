@@ -117,6 +117,10 @@ def main(argv):
     ap.add_argument('--fair-mode', choices=['frozen', 'time_left'], default='frozen')  # time_left = DRAFT FIX, needs Nick's yes
     a = ap.parse_args(argv)
     os.makedirs(a.logdir, exist_ok=True)
+    for _n in ('fills.csv', 'decisions.jsonl'):      # 3 Dec: a crash restart into the same logdir used to overwrite these; keep the earlier run's copy
+        _f = os.path.join(a.logdir, _n)
+        if os.path.exists(_f) and os.path.getsize(_f) > 3:
+            _b, _e = os.path.splitext(_n); os.replace(_f, os.path.join(a.logdir, '%s-prev-%d%s' % (_b, int(os.path.getmtime(_f)), _e)))
     now = time.time()
     men = [] if a.no_mentions else mentions_universe(a.state, now)
     mec = [] if a.no_mece else mece_universe(a.mece_hours, a.mece_max)

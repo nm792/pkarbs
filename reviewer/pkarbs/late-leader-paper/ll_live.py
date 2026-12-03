@@ -59,6 +59,10 @@ def main(argv):
     ap.add_argument('--connect-timeout', type=float, default=None, help='Nautilus timeout_connection s (infra only; default 60, or 300 with --p3: ~1,950 token subscriptions timed out at 60 s on 1 Dec)')
     a = ap.parse_args(argv)
     os.makedirs(a.logdir, exist_ok=True)
+    for _n in ('fills.csv', 'decisions.jsonl'):      # 3 Dec: a crash restart into the same logdir used to overwrite these; keep the earlier run's copy
+        _f = os.path.join(a.logdir, _n)
+        if os.path.exists(_f) and os.path.getsize(_f) > 3:
+            _b, _e = os.path.splitext(_n); os.replace(_f, os.path.join(a.logdir, '%s-prev-%d%s' % (_b, int(os.path.getmtime(_f)), _e)))
     evs = universe(list(SERIES_P3) if a.p3 else [s for s in a.series.split(',') if s], a.hours)
     json.dump(evs, open(os.path.join(a.logdir, 'universe.json'), 'w'), indent=1)
     sf = os.path.join(a.logdir, 'slugs.json'); json.dump(sorted({e['slug'] for e in evs}), open(sf, 'w')); os.environ['PICKOFF_SLUGS_FILE'] = sf
