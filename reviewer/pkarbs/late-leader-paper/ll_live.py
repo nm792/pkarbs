@@ -52,6 +52,31 @@ def universe(series, hours, now=None):
     return sorted(out, key=lambda e: e['end_s'])
 
 
+class Recorder:
+    """Every own-book change (top 5 levels) -> books-YYYYMMDDHH.jsonl.gz, written only when the levels changed."""
+    def __init__(s, d):
+        s.d, s.last, s.lock, s.f, s.hour = d, {}, threading.Lock(), None, None
+
+    def __call__(s, tok, ts_ns, bids, asks):
+        key = (tuple(bids), tuple(asks))
+        if s.last.get(tok) == key:
+            return
+        s.last[tok] = key
+        h = time.strftime('%Y%m%d%H', time.gmtime(ts_ns / 1e9))
+        with s.lock:
+            if h != s.hour:
+                if s.f:
+                    s.f.close()
+                s.f, s.hour = gzip.open(os.path.join(s.d, 'books-%s.jsonl.gz' % h), 'at'), h
+            s.f.write(json.dumps(dict(recv_ms=ts_ns // 1_000_000, asset=tok.split('.')[0].split('-')[-1], cond=tok.split('-')[0],
+                                      bids=[dict(price=p, size=z) for p, z in bids], asks=[dict(price=p, size=z) for p, z in asks])) + '\n')
+
+    def close(s):
+        with s.lock:
+            if s.f:
+                s.f.close()
+
+
 def main(argv):
     ap = argparse.ArgumentParser()
     ap.add_argument('--logdir', required=True); ap.add_argument('--run-s', type=int, default=86400); ap.add_argument('--hours', type=int, default=26)
@@ -76,6 +101,7 @@ def main(argv):
     from nautilus_trader.adapters.sandbox.config import SandboxExecutionClientConfig
     import pickoff_live as PL
     import ll_strategy as S
+    rec = Recorder(a.logdir); S.RECORDER[0] = rec
     DF, XF = PL.build_factories()
     strats = [S.LateLeaderStrategy(S.LateConfig(strategy_id=f'LATE-{i:03d}', event_json=json.dumps(e))) for i, e in enumerate(evs)]
     data = dict(POLYMARKET=PolymarketDataClientConfig(instrument_config=PolymarketInstrumentProviderConfig(event_slug_builder='pickoff_live:slugs_for_provider'),
@@ -120,7 +146,7 @@ def main(argv):
     try:
         node.run()
     finally:
-        stop.set(); write_reports(); node.dispose()
+        stop.set(); write_reports(); rec.close(); node.dispose()
     return 0
 
 

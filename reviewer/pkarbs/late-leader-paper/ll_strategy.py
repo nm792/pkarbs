@@ -11,6 +11,12 @@ import ll_core as L
 
 DAY_SPENT = {}      # UTC day -> $ filled, one cap for the whole node (spec s.3)
 ORDER_ARM = {}      # client_order_id -> arm
+RECORDER = [None]   # set by the runner: callable(token_id_str, ts_ns, bids, asks); recording only, never read by the rule
+
+
+def _levels(book, side, n=5):
+    lv = book.asks() if side == 'a' else book.bids()
+    return [(float(x.price), float(x.size())) for x in lv[:n]]
 
 
 class LateConfig(StrategyConfig, frozen=True):
@@ -33,7 +39,18 @@ class LateLeaderStrategy(Strategy):
         self.clock.set_timer('late-' + self.ev['slug'], dt.timedelta(seconds=self.config.timer_s), callback=self.on_tick)
 
     def on_order_book_deltas(self, deltas):
-        pass
+        # 3 Dec: record own book (top 5 levels, on change) from 60 s before the earliest arm to the end; recording only
+        if RECORDER[0] is None:
+            return
+        now = self.clock.timestamp_ns()
+        if now / 1e9 < self.ev['end_s'] - max(l for _, l in self.arms) - 60 or now / 1e9 > self.ev['end_s'] + 5:
+            return
+        b = self.cache.order_book(deltas.instrument_id)
+        if b is not None:
+            try:
+                RECORDER[0](str(deltas.instrument_id), now, _levels(b, 'b'), _levels(b, 'a'))
+            except Exception as e:       # recording must never stop the node
+                self.log.warning('recorder: %r' % (e,))
 
     def on_order_filled(self, event):
         arm = ORDER_ARM.get(str(event.client_order_id))
