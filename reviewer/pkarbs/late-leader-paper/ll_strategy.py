@@ -11,6 +11,9 @@ import ll_core as L
 
 DAY_SPENT = {}      # UTC day -> $ filled, one cap for the whole node (spec s.3)
 ORDER_ARM = {}      # client_order_id -> arm
+PENDING = {}        # 4 Dec: client_order_id -> (release_s, reserved $ = limit x shares) until the IOC closes
+HELD = []           # 4 Dec: (release_s, $ filled) per fill; counts against the wallet until the market ends
+WALLET = [None]     # 4 Dec: $ of open cost allowed (None = off, as before); set by the runner (--wallet)
 RECORDER = [None]   # set by the runner: callable(token_id_str, ts_ns, bids, asks); recording only, never read by the rule
 
 
@@ -56,6 +59,15 @@ class LateLeaderStrategy(Strategy):
         arm = ORDER_ARM.get(str(event.client_order_id))
         day = int(event.ts_event // 86_400_000_000_000)
         DAY_SPENT[day] = DAY_SPENT.get(day, 0.0) + float(event.last_qty) * float(event.last_px)
+        HELD.append((self.ev['end_s'], float(event.last_qty) * float(event.last_px)))
+        o = self.cache.order(event.client_order_id)
+        if o is None or o.is_closed:
+            PENDING.pop(str(event.client_order_id), None)
+
+    def _closed(self, event):
+        PENDING.pop(str(event.client_order_id), None)
+
+    on_order_canceled = on_order_expired = on_order_rejected = on_order_denied = _closed
 
     def books(self):
         out = {}
@@ -82,13 +94,18 @@ class LateLeaderStrategy(Strategy):
         tok, sh, limit, why = L.decide(bk)
         row = dict(t=now, slug=self.ev['slug'], arm=arm, leader=self.outcome.get(tok), books={self.outcome[k]: v[:2] for k, v in bk.items()}, action=why)
         day = int(now // 86400)
-        if sh and DAY_SPENT.get(day, 0.0) + limit * sh > L.DAYCAP + 1e-9:
+        pend = sum(v for _, v in PENDING.values())
+        # 4 Dec: orders sent in the same second used to pass the cap before any fill arrived (3 Dec: $2,194 vs $2,000); count them while pending
+        if sh and DAY_SPENT.get(day, 0.0) + pend + limit * sh > L.DAYCAP + 1e-9:
             row['action'] = 'daily cap'; sh = 0
+        if sh and WALLET[0] is not None and sum(v for r, v in HELD if r > now) + pend + limit * sh > WALLET[0] + 1e-9:
+            row['action'] = 'wallet cap'; sh = 0
         if sh:
             inst = self.cache.instrument(self.iid[tok])
             o = self.order_factory.limit(instrument_id=self.iid[tok], order_side=OrderSide.BUY, quantity=inst.make_qty(Decimal(sh)),
                                          price=inst.make_price(limit), time_in_force=TimeInForce.IOC)
             ORDER_ARM[str(o.client_order_id)] = arm
+            PENDING[str(o.client_order_id)] = (self.ev['end_s'], limit * sh)
             self.submit_order(o)
             row.update(shares=sh, limit=limit, order=str(o.client_order_id))
         self.log_rows.append(row)

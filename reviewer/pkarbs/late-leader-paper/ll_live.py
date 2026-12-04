@@ -82,13 +82,16 @@ def main(argv):
     ap.add_argument('--logdir', required=True); ap.add_argument('--run-s', type=int, default=86400); ap.add_argument('--hours', type=int, default=26)
     ap.add_argument('--series', default=','.join(SERIES)); ap.add_argument('--p3', action='store_true', help='run the P3 family set instead'); ap.add_argument('--preflight', type=int, default=0)
     ap.add_argument('--connect-timeout', type=float, default=None, help='Nautilus timeout_connection s (infra only; default 60, or 300 with --p3: ~1,950 token subscriptions timed out at 60 s on 1 Dec)')
+    ap.add_argument('--wallet', type=float, default=None, help='4 Dec: max $ open cost (fills until their market ends + pending orders); off if not given')
+    ap.add_argument('--drop-series', default='', help='4 Dec: comma list of series to leave out of the universe (e.g. the P3 15-minute families)')
     a = ap.parse_args(argv)
     os.makedirs(a.logdir, exist_ok=True)
     for _n in ('fills.csv', 'decisions.jsonl'):      # 3 Dec: a crash restart into the same logdir used to overwrite these; keep the earlier run's copy
         _f = os.path.join(a.logdir, _n)
         if os.path.exists(_f) and os.path.getsize(_f) > 3:
             _b, _e = os.path.splitext(_n); os.replace(_f, os.path.join(a.logdir, '%s-prev-%d%s' % (_b, int(os.path.getmtime(_f)), _e)))
-    evs = universe(list(SERIES_P3) if a.p3 else [s for s in a.series.split(',') if s], a.hours)
+    drop = {x for x in a.drop_series.split(',') if x}
+    evs = universe([s for s in (list(SERIES_P3) if a.p3 else [s for s in a.series.split(',') if s]) if s not in drop], a.hours)
     json.dump(evs, open(os.path.join(a.logdir, 'universe.json'), 'w'), indent=1)
     sf = os.path.join(a.logdir, 'slugs.json'); json.dump(sorted({e['slug'] for e in evs}), open(sf, 'w')); os.environ['PICKOFF_SLUGS_FILE'] = sf
     per = {}
@@ -101,7 +104,7 @@ def main(argv):
     from nautilus_trader.adapters.sandbox.config import SandboxExecutionClientConfig
     import pickoff_live as PL
     import ll_strategy as S
-    rec = Recorder(a.logdir); S.RECORDER[0] = rec
+    rec = Recorder(a.logdir); S.RECORDER[0] = rec; S.WALLET[0] = a.wallet
     DF, XF = PL.build_factories()
     strats = [S.LateLeaderStrategy(S.LateConfig(strategy_id=f'LATE-{i:03d}', event_json=json.dumps(e))) for i, e in enumerate(evs)]
     data = dict(POLYMARKET=PolymarketDataClientConfig(instrument_config=PolymarketInstrumentProviderConfig(event_slug_builder='pickoff_live:slugs_for_provider'),
