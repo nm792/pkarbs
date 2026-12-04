@@ -84,7 +84,10 @@ def main(argv):
     ap.add_argument('--connect-timeout', type=float, default=None, help='Nautilus timeout_connection s (infra only; default 60, or 300 with --p3: ~1,950 token subscriptions timed out at 60 s on 1 Dec)')
     ap.add_argument('--wallet', type=float, default=None, help='4 Dec: max $ open cost (fills until their market ends + pending orders); off if not given')
     ap.add_argument('--drop-series', default='', help='4 Dec: comma list of series to leave out of the universe (e.g. the P3 15-minute families)')
+    ap.add_argument('--usd-trade', type=float, default=None, help='4 Dec: $ per trade cap (ll_core.USD_TRADE, default 200); needs Nick\'s yes to change')
     a = ap.parse_args(argv)
+    if a.usd_trade is not None:
+        L.USD_TRADE = a.usd_trade
     os.makedirs(a.logdir, exist_ok=True)
     for _n in ('fills.csv', 'decisions.jsonl'):      # 3 Dec: a crash restart into the same logdir used to overwrite these; keep the earlier run's copy
         _f = os.path.join(a.logdir, _n)
