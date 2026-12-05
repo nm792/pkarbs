@@ -114,9 +114,9 @@ def main(argv):
     rec = Recorder(a.logdir); S.RECORDER[0] = rec; S.WALLET[0] = a.wallet
     from nautilus_trader.model.identifiers import InstrumentId as _IID
     SETTLE_PX = {}
-    if a.settle:   # Nautilus requires the dict non-empty at build; seed with the first token at 0 until a real outcome replaces it
+    if a.settle and evs:   # Nautilus requires the dict non-empty at build; seed with the first token at 0 until a real outcome replaces it (5 Dec: skip when the universe is empty, e.g. WTI shut at the weekend; nothing to settle)
         SETTLE_PX[_IID.from_str(evs[0]['tokens'][0]['id'])] = 0.0
-    DF, XF = PL.build_factories(insert_latency_ns=a.hold_ms * 1_000_000, net_latency_ns=a.net_ms * 1_000_000, settle_px=SETTLE_PX if a.settle else None)
+    DF, XF = PL.build_factories(insert_latency_ns=a.hold_ms * 1_000_000, net_latency_ns=a.net_ms * 1_000_000, settle_px=SETTLE_PX if SETTLE_PX else None)
     strats = [S.LateLeaderStrategy(S.LateConfig(strategy_id=f'LATE-{i:03d}', event_json=json.dumps(e))) for i, e in enumerate(evs)]
     data = dict(POLYMARKET=PolymarketDataClientConfig(instrument_config=PolymarketInstrumentProviderConfig(event_slug_builder='pickoff_live:slugs_for_provider'),
                                                       auto_load_missing_instruments=False))
