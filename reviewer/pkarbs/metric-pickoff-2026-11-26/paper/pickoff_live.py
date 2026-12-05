@@ -51,7 +51,10 @@ def slugs_for_provider():
     return json.load(open(os.environ['PICKOFF_SLUGS_FILE']))
 
 
-def build_factories():
+def build_factories(insert_latency_ns=None, net_latency_ns=0, settle_px=None):
+    """5 Dec (PK paper parity, M62/M63): insert = taker hold + network, update/cancel = network; settle_px = shared dict for Nautilus
+    settlement_prices (InstrumentClose credits the sandbox account). Defaults reproduce the earlier behaviour exactly (250 ms insert, 0 net, no settlement)."""
+    _ins = INSERT_LATENCY_NS if insert_latency_ns is None else insert_latency_ns
     from nautilus_trader.adapters.polymarket.data import PolymarketDataClient
     from nautilus_trader.adapters.polymarket.factories import get_polymarket_instrument_provider
     from nautilus_trader.adapters.polymarket.fee_model import PolymarketFeeModel
@@ -80,11 +83,11 @@ def build_factories():
                 base_currency=ex0.base_currency, default_leverage=config.default_leverage, leverages=config.leverages or {}, modules=[],
                 portfolio=portfolio, msgbus=s._msgbus, cache=cache, clock=s.test_clock, fill_model=FillModel(),
                 fee_model=PolymarketFeeModel(maker_rebates_enabled=False),
-                latency_model=LatencyModel(base_latency_nanos=0, insert_latency_nanos=INSERT_LATENCY_NS, update_latency_nanos=0, cancel_latency_nanos=0),
+                latency_model=LatencyModel(base_latency_nanos=0, insert_latency_nanos=_ins + net_latency_ns, update_latency_nanos=net_latency_ns, cancel_latency_nanos=net_latency_ns),
                 book_type=book_type_from_str(config.book_type), frozen_account=config.frozen_account, bar_execution=config.bar_execution,
                 trade_execution=config.trade_execution, reject_stop_orders=config.reject_stop_orders, support_gtd_orders=config.support_gtd_orders,
                 support_contingent_orders=config.support_contingent_orders, use_position_ids=config.use_position_ids, use_random_ids=config.use_random_ids,
-                use_reduce_only=config.use_reduce_only, use_message_queue=True, liquidity_consumption=True)
+                use_reduce_only=config.use_reduce_only, use_message_queue=True, liquidity_consumption=True, **({} if settle_px is None else dict(settlement_prices=settle_px)))
             s._client = BacktestExecClient(exchange=s.exchange, msgbus=msgbus, cache=cache, clock=s.test_clock)
             s.exchange.register_client(s._client); s.exchange.initialize_account()
 

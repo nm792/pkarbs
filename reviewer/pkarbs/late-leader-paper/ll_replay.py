@@ -24,7 +24,7 @@ def load(logdir):
     return evs, rows
 
 
-def replay(evs, rows, usd_trade=None, wallet=None, latency_ms=250):
+def replay(evs, rows, usd_trade=None, wallet=None, latency_ms=250, net_ms=0):
     from nautilus_trader.config import LoggingConfig
     from nautilus_trader.backtest.engine import BacktestEngine, BacktestEngineConfig
     from nautilus_trader.backtest.models import LatencyModel
@@ -43,7 +43,7 @@ def replay(evs, rows, usd_trade=None, wallet=None, latency_ms=250):
     eng = BacktestEngine(BacktestEngineConfig(trader_id=TraderId('PARITY-001'), logging=LoggingConfig(log_level='ERROR')))
     eng.add_venue(venue=V, oms_type=OmsType.NETTING, account_type=AccountType.CASH, base_currency=USDC, starting_balances=[Money(100000, USDC)],
                   book_type=BookType.L2_MBP, fee_model=PolymarketFeeModel(maker_rebates_enabled=False), bar_execution=False, trade_execution=False,
-                  latency_model=LatencyModel(base_latency_nanos=0, insert_latency_nanos=latency_ms * 1_000_000), liquidity_consumption=True)
+                  latency_model=LatencyModel(base_latency_nanos=0, insert_latency_nanos=(latency_ms + net_ms) * 1_000_000, update_latency_nanos=net_ms * 1_000_000, cancel_latency_nanos=net_ms * 1_000_000), liquidity_consumption=True)
     ids = {}
     for e in evs:
         for t in e['tokens']:
@@ -112,10 +112,10 @@ def compare(live, rep):
 
 
 if __name__ == '__main__':
-    ap = argparse.ArgumentParser(); ap.add_argument('logdir'); ap.add_argument('--usd-trade', type=float); ap.add_argument('--wallet', type=float)
+    ap = argparse.ArgumentParser(); ap.add_argument('logdir'); ap.add_argument('--usd-trade', type=float); ap.add_argument('--wallet', type=float); ap.add_argument('--hold-ms', type=int, default=250); ap.add_argument('--net-ms', type=int, default=0)
     a = ap.parse_args()
     evs, rows = load(a.logdir)
-    rep = replay(evs, rows, a.usd_trade, a.wallet)
+    rep = replay(evs, rows, a.usd_trade, a.wallet, a.hold_ms, a.net_ms)
     live = live_side(a.logdir)
     bad = compare(live, rep)
     n = sum(1 for v in live.values() if v['action'] != 'MISSED')

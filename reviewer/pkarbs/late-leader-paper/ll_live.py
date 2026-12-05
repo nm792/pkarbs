@@ -85,6 +85,10 @@ def main(argv):
     ap.add_argument('--wallet', type=float, default=None, help='4 Dec: max $ open cost (fills until their market ends + pending orders); off if not given')
     ap.add_argument('--drop-series', default='', help='4 Dec: comma list of series to leave out of the universe (e.g. the P3 15-minute families)')
     ap.add_argument('--usd-trade', type=float, default=None, help='4 Dec: $ per trade cap (ll_core.USD_TRADE, default 200); needs Nick\'s yes to change')
+    ap.add_argument('--wallet-pusd', type=float, default=None, help='5 Dec parity: Nautilus sandbox starting cash (live design $500); default 100,000 as before')
+    ap.add_argument('--hold-ms', type=int, default=250, help='5 Dec parity: taker hold on marketable orders (M62: 150 standard, 250 sensitivity); default 250 as before')
+    ap.add_argument('--net-ms', type=int, default=0, help='5 Dec parity: network latency on every order (M63: 29); default 0 as before')
+    ap.add_argument('--settle', action='store_true', help='5 Dec parity: settle inside Nautilus (InstrumentClose at the gamma outcome credits the sandbox cash)')
     a = ap.parse_args(argv)
     if a.usd_trade is not None:
         L.USD_TRADE = a.usd_trade
@@ -108,11 +112,15 @@ def main(argv):
     import pickoff_live as PL
     import ll_strategy as S
     rec = Recorder(a.logdir); S.RECORDER[0] = rec; S.WALLET[0] = a.wallet
-    DF, XF = PL.build_factories()
+    from nautilus_trader.model.identifiers import InstrumentId as _IID
+    SETTLE_PX = {}
+    if a.settle:   # Nautilus requires the dict non-empty at build; seed with the first token at 0 until a real outcome replaces it
+        SETTLE_PX[_IID.from_str(evs[0]['tokens'][0]['id'])] = 0.0
+    DF, XF = PL.build_factories(insert_latency_ns=a.hold_ms * 1_000_000, net_latency_ns=a.net_ms * 1_000_000, settle_px=SETTLE_PX if a.settle else None)
     strats = [S.LateLeaderStrategy(S.LateConfig(strategy_id=f'LATE-{i:03d}', event_json=json.dumps(e))) for i, e in enumerate(evs)]
     data = dict(POLYMARKET=PolymarketDataClientConfig(instrument_config=PolymarketInstrumentProviderConfig(event_slug_builder='pickoff_live:slugs_for_provider'),
                                                       auto_load_missing_instruments=False))
-    execc = dict(POLYMARKET=SandboxExecutionClientConfig(venue='POLYMARKET', starting_balances=[f'{PL.WALLET_PUSD} pUSD'], base_currency='pUSD', oms_type='NETTING',
+    execc = dict(POLYMARKET=SandboxExecutionClientConfig(venue='POLYMARKET', starting_balances=[f'{a.wallet_pusd if a.wallet_pusd is not None else PL.WALLET_PUSD} pUSD'], base_currency='pUSD', oms_type='NETTING',
                                                          account_type='CASH', book_type='L2_MBP', trade_execution=False))
     node = TradingNode(config=TradingNodeConfig(trader_id='PAPER-LATE-P3' if a.p3 else 'PAPER-LATE-001', data_clients=data, exec_clients=execc,
                        timeout_connection=a.connect_timeout or (300.0 if a.p3 else 60.0),
@@ -135,6 +143,41 @@ def main(argv):
         except Exception as e:
             print('report error', repr(e)[:300], flush=True)
 
+    settled = set(); slog = open(os.path.join(a.logdir, 'settle.jsonl'), 'a')
+
+    def settle_once():
+        # worker thread: read gamma for ended events; hand outcomes to the loop (never touch the sandbox off the loop)
+        now = time.time()
+        for e in evs:
+            if e['cond'] in settled or now < e['end_s'] + 30:
+                continue
+            try:
+                m = gamma('https://gamma-api.polymarket.com/markets?condition_ids=' + e['cond'])
+                m = m[0] if m else {}
+                px = json.loads(m.get('outcomePrices') or '[]'); toks = json.loads(m.get('clobTokenIds') or '[]')
+            except Exception:
+                continue
+            if not m.get('closed') or sorted(px) != ['0', '1'] or len(toks) != 2:
+                continue
+            res = {t: float(p) for t, p in zip(toks, px)}
+            settled.add(e['cond'])
+            loop.call_soon_threadsafe(publish_close, e, res)
+
+    def publish_close(e, res):
+        from nautilus_trader.model.data import InstrumentClose
+        from nautilus_trader.model.enums import InstrumentCloseType
+        ts = node.kernel.clock.timestamp_ns()
+        for t in e['tokens']:
+            iid = _IID.from_str(t['id']); inst = node.kernel.cache.instrument(iid)
+            tok = t['id'].split('.')[0].split('-')[-1]
+            if inst is None or tok not in res:
+                continue
+            SETTLE_PX[iid] = res[tok]
+            node.kernel.msgbus.publish(f'data.close.POLYMARKET.{iid.symbol}', InstrumentClose(iid, inst.make_price(res[tok]), InstrumentCloseType.CONTRACT_EXPIRED, ts, ts))
+        slog.write(json.dumps(dict(t=ts, slug=e['slug'], cond=e['cond'], res=res)) + '\n'); slog.flush()
+
+    if a.settle and not a.preflight:
+        threading.Thread(target=lambda: [settle_once() for _ in iter(lambda: stop.wait(60), True)], daemon=True).start()
     if a.preflight:
         def pf():
             time.sleep(a.preflight)
