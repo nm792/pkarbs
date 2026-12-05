@@ -10,7 +10,7 @@ import sys, os, re, json, gzip, glob, bisect, random, calendar, time, statistics
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from audit_ps_inround import events, dedup, ordinals, team_map, norm, boot_matches, sign_test_p
 
-DELAY = 1.0; MAXWAIT = 5.0; PLANT_AT = 5.0; PLANT_LEN = 25.0; HS = (15.0, 60.0); ISO_BEFORE = 30.0; ISO_AFTER = 15.0
+DELAY = 1.0; MAXWAIT = 5.0; PLANT_AT = 8.0; PLANT_LEN = 25.0; HS = (15.0, 60.0); ISO_BEFORE = 35.0; ISO_AFTER = 15.0   # PLANT_AT 8 s: the plant must start AFTER the last row an entry may read (t+DELAY+L+MAXWAIT = t+7 at L=1); at 5 s a breakpoint row at t+5 became the entry row on quiet books and the plant read back 0 (5 Dec fix)
 
 
 def fee(p, rate): return rate * p * (1 - p)
@@ -30,7 +30,7 @@ class Book:
 
 
 def plant_book(book, evs, delta):
-    """RAW-ROW plant on a COPY: for each (t, s) shift every row in [t+5, t+30) by s*delta, plus breakpoint rows at t+5 and t+30. Never mutates `book`."""
+    """RAW-ROW plant on a COPY: for each (t, s) shift every row in [t+PLANT_AT, t+PLANT_AT+PLANT_LEN) by s*delta, plus breakpoint rows at both ends. Never mutates `book`."""
     def shift(x): return sum(s * delta for t, s in evs if t + PLANT_AT <= x < t + PLANT_AT + PLANT_LEN)
     def mv(v, d): return None if v is None else min(.99, max(.01, v + d))
     rows = [(x[0], mv(x[1], shift(x[0])), mv(x[2], shift(x[0])), x[3] if len(x) > 3 else None) for x in book.r]
@@ -235,7 +235,7 @@ def main(sd, pd, L=0.5, plant=0.03, nplace=200):
         if base.get("used", 0) >= 5 and pr.get("used", 0) >= 5:   # fewer than 5 isolated events: not measurable
             rec = (pr["mean_c"] - base["mean_c"]) / (100 * plant)
             ok_plant = 0.95 <= rec <= 1.05
-            ctl["plant"] = dict(plant_c=100 * plant, recovery=rec, in_band_95_105=ok_plant, isolated_events=base["used"], note="events with no other kept kill within -30/+15 s only")
+            ctl["plant"] = dict(plant_c=100 * plant, recovery=rec, in_band_95_105=ok_plant, isolated_events=base["used"], note="events with no other kept kill within -35/+15 s only")
         else: ctl["plant"] = dict(recovery=None, note="no isolated events: plant not measurable, gate FAILS")
     res["controls"] = ctl
     res["gate_pass"] = bool(ok_plant and ok_pl and ok_sh and ctl["swap_below_real"])

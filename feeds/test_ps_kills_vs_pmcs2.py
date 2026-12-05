@@ -82,6 +82,22 @@ iso = k.run(M3, 0.5, only_isolated=True); b3 = gross(iso); p3 = gross(k.run(M3, 
 r3 = (p3["mean_c"] - b3["mean_c"]) / 3.0
 chk("mixed spacing 120/20 s: plant on isolated events recovered 95-105%", b3.get("used", 0) >= 5 and 0.95 <= r3 <= 1.05, (b3.get("used"), r3))
 
+
+# ---- SPARSE (change-driven) books: the plant must read back 100% whatever the row phase (5 Dec fix; old PLANT_AT=5 read 0 when an entry row landed on the t+5 breakpoint)
+def _sparse(gap, off):
+    return k.Book([(T0 + off + i * gap, 0.49, 0.51, 50) for i in range(int(900 / gap))])
+_evs = [(T0 + 100 + 120 * i, 1) for i in range(6)]; _bad = []
+for gap in (1, 3, 5, 8):
+    for off in (0.0, 0.7, 2.3, 4.1):
+        b_ = _sparse(gap, off); pb_ = k.plant_book(b_, _evs, 0.03)
+        for t_, s_ in _evs:
+            a_ = k.trade_event(b_, t_, 0.5)["row"]; c_ = k.trade_event(pb_, t_, 0.5)["row"]
+            if a_ and c_ and a_.get(15.0) and c_.get(15.0):
+                rr_ = (c_[15.0]["gross"] - a_[15.0]["gross"]) / 0.03
+                if abs(rr_ - 1.0) > 0.01: _bad.append((gap, off, round(rr_, 2)))
+chk("sparse books: plant recovers 100% at every row phase (gap 1-8 s)", not _bad, _bad[:3])
+chk("plant starts after the last entry-eligible row (PLANT_AT >= DELAY+1.0+MAXWAIT)", k.PLANT_AT >= k.DELAY + 1.0 + k.MAXWAIT, k.PLANT_AT)
+
 # ---- gate through main()
 sd1 = tempfile.mkdtemp(); os.rename(os.path.join(d1, "ps_sample_1.jsonl.gz"), os.path.join(sd1, "ps_sample_1.jsonl.gz"))
 g1 = quiet(k.main, sd1, d1, 0.5, 0.03, 20)
