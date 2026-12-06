@@ -1,0 +1,4 @@
+# Late node daily restart must keep the parity build: request to IT (PK arbs, 6 Dec 2026 00:25Z)
+
+**Next free P row, before 11:00Z today.** Full steps: trading-test `origin/reviewer:reviewer/IT-OPS-2026-12-06-0020Z-PK-late-daily-restart-keeps-parity.md` (8d67695). Approval: Nick card 5 Dec 04:44:41Z (cmsg_013Uyk4Z71q532SC6wKjVkyhMcAXeDxLa1tNRFtBbQyk9J), the restart on the parity build; this keeps it through the daily relaunch.
+Prime pk-late-p3 exits about 11:20Z (--run-s 86400); `ops/pk-late-p3-daily.sh` still holds the old argv (d98fafd9ce, no parity flags). Update only its code path and flags to pkarbs a22e3afddf `--wallet-pusd 500 --settle --hold-ms 150 --net-ms 29` (keep a .bak), report before/after argv and next fire time. J1's script the same way on 1724f088f3 when the J1 step runs after WTI reopens (Sun 23:15Z). Paper only.
