@@ -1,0 +1,62 @@
+{
+ "ALL": {
+  "fires": 0,
+  "settled": 0,
+  "open": 0,
+  "pnl": 0,
+  "balanced": 0,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": 0,
+  "wins": 0
+ },
+ "phase_PREGAME": {
+  "fires": 0,
+  "settled": 0,
+  "open": 0,
+  "pnl": 0,
+  "balanced": 0,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": 0,
+  "wins": 0
+ },
+ "phase_INPLAY": {
+  "fires": 0,
+  "settled": 0,
+  "open": 0,
+  "pnl": 0,
+  "balanced": 0,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": 0,
+  "wins": 0
+ },
+ "phase_UNKNOWN": {
+  "fires": 0,
+  "settled": 0,
+  "open": 0,
+  "pnl": 0,
+  "balanced": 0,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": 0,
+  "wins": 0
+ },
+ "A_no_inplay_buys": {
+  "fires": 0,
+  "settled": 0,
+  "open": 0,
+  "pnl": 0,
+  "balanced": 0,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": 0,
+  "wins": 0
+ },
+ "B_all_legs_equal_HINDSIGHT": {
+  "fires": 0,
+  "settled": 0,
+  "open": 0,
+  "pnl": 0,
+  "balanced": 0,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": 0,
+  "wins": 0
+ }
+}

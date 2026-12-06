@@ -1,0 +1,163 @@
+{"sid": "MECE-051", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261201b/fills.csv", "t0": 1796168456.877892, "phase": "INPLAY", "legs": 2, "sets": 5.0, "balanced": true, "sold": 10.0, "zero_fill_legs": 1, "pnl": -0.5165500000000001, "open": false}
+{"sid": "MECE-049", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261201b/fills.csv", "t0": 1796169650.064405, "phase": "UNKNOWN", "legs": 9, "sets": 10.0, "balanced": true, "sold": 60.0, "zero_fill_legs": 2, "pnl": -0.8138300000000015, "open": false}
+{
+ "ALL": {
+  "fires": 2,
+  "settled": 2,
+  "open": 0,
+  "pnl": -1.33,
+  "balanced": 2,
+  "pnl_balanced": -1.33,
+  "pnl_unbalanced": 0,
+  "wins": 0
+ },
+ "phase_PREGAME": {
+  "fires": 0,
+  "settled": 0,
+  "open": 0,
+  "pnl": 0,
+  "balanced": 0,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": 0,
+  "wins": 0
+ },
+ "phase_INPLAY": {
+  "fires": 1,
+  "settled": 1,
+  "open": 0,
+  "pnl": -0.52,
+  "balanced": 1,
+  "pnl_balanced": -0.52,
+  "pnl_unbalanced": 0,
+  "wins": 0
+ },
+ "phase_UNKNOWN": {
+  "fires": 1,
+  "settled": 1,
+  "open": 0,
+  "pnl": -0.81,
+  "balanced": 1,
+  "pnl_balanced": -0.81,
+  "pnl_unbalanced": 0,
+  "wins": 0
+ },
+ "A_no_inplay_buys": {
+  "fires": 0,
+  "settled": 0,
+  "open": 0,
+  "pnl": 0,
+  "balanced": 0,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": 0,
+  "wins": 0
+ },
+ "B_all_legs_equal_HINDSIGHT": {
+  "fires": 2,
+  "settled": 2,
+  "open": 0,
+  "pnl": -1.33,
+  "balanced": 2,
+  "pnl_balanced": -1.33,
+  "pnl_unbalanced": 0,
+  "wins": 0
+ },
+ "C_k1_age0": {
+  "fires": 1,
+  "settled": 1,
+  "open": 0,
+  "pnl": -0.81,
+  "balanced": 1,
+  "pnl_balanced": -0.81,
+  "pnl_unbalanced": 0,
+  "wins": 0,
+  "considered": 2
+ },
+ "C_k1_age5": {
+  "fires": 1,
+  "settled": 1,
+  "open": 0,
+  "pnl": -0.81,
+  "balanced": 1,
+  "pnl_balanced": -0.81,
+  "pnl_unbalanced": 0,
+  "wins": 0,
+  "considered": 2
+ },
+ "C_k1_age30": {
+  "fires": 0,
+  "settled": 0,
+  "open": 0,
+  "pnl": 0,
+  "balanced": 0,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": 0,
+  "wins": 0,
+  "considered": 2
+ },
+ "C_k2_age0": {
+  "fires": 1,
+  "settled": 1,
+  "open": 0,
+  "pnl": -0.81,
+  "balanced": 1,
+  "pnl_balanced": -0.81,
+  "pnl_unbalanced": 0,
+  "wins": 0,
+  "considered": 2
+ },
+ "C_k2_age5": {
+  "fires": 1,
+  "settled": 1,
+  "open": 0,
+  "pnl": -0.81,
+  "balanced": 1,
+  "pnl_balanced": -0.81,
+  "pnl_unbalanced": 0,
+  "wins": 0,
+  "considered": 2
+ },
+ "C_k2_age30": {
+  "fires": 0,
+  "settled": 0,
+  "open": 0,
+  "pnl": 0,
+  "balanced": 0,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": 0,
+  "wins": 0,
+  "considered": 2
+ },
+ "C_k3_age0": {
+  "fires": 1,
+  "settled": 1,
+  "open": 0,
+  "pnl": -0.81,
+  "balanced": 1,
+  "pnl_balanced": -0.81,
+  "pnl_unbalanced": 0,
+  "wins": 0,
+  "considered": 2
+ },
+ "C_k3_age5": {
+  "fires": 1,
+  "settled": 1,
+  "open": 0,
+  "pnl": -0.81,
+  "balanced": 1,
+  "pnl_balanced": -0.81,
+  "pnl_unbalanced": 0,
+  "wins": 0,
+  "considered": 2
+ },
+ "C_k3_age30": {
+  "fires": 0,
+  "settled": 0,
+  "open": 0,
+  "pnl": 0,
+  "balanced": 0,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": 0,
+  "wins": 0,
+  "considered": 2
+ }
+}
