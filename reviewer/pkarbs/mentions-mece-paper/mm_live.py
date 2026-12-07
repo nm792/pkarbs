@@ -132,6 +132,7 @@ def main(argv):
     # X6 parity (Nick card 7 Dec 05:35:25Z), same flags and defaults as late-leader-paper/ll_live.py; defaults reproduce the earlier behaviour exactly
     ap.add_argument('--wallet-pusd', type=float, default=None, help='Nautilus sandbox starting cash (live design $500); default 100,000 as before')
     ap.add_argument('--hold-ms', type=int, default=250, help='taker hold on marketable orders (M60: 150 standard, 250 sensitivity); default 250 as before')
+    ap.add_argument('--hold-mode', choices=['per-market', 'global'], default='per-market', help='7 Dec P-HOLD-1 (Nick 05:42Z): per-market = itode 150 ms / sd x 1000 ms / else 0 read from clob-markets at universe load (--hold-ms is then only the fallback for a failed read); global = one --hold-ms for every market (old behaviour)')
     ap.add_argument('--net-ms', type=int, default=0, help='network latency on every order (M63: 29); default 0 as before')
     ap.add_argument('--settle', action='store_true', help='settle inside Nautilus (InstrumentClose at the gamma outcome credits the sandbox cash)')
     ap.add_argument('--no-inplay', action='store_true')  # MECE: no buys at or after game start (Nick card 7 Dec 00:47:59Z 'Yes, stop in-play buys'); unknown start still trades
@@ -160,7 +161,15 @@ def main(argv):
     legs_all = [l for st_ in mec for l in st_['legs']] + [m for e in men for m in e['markets']]
     if a.settle and legs_all:   # Nautilus needs the dict non-empty at build; seed with one token at 0 until a real outcome replaces it (as ll_live)
         SETTLE_PX[_IID.from_str(legs_all[0]['no_id'])] = 0.0
-    DF, XF = PL.build_factories(insert_latency_ns=a.hold_ms * 1_000_000, net_latency_ns=a.net_ms * 1_000_000, settle_px=SETTLE_PX if SETTLE_PX else None)
+    HT = None
+    if a.hold_mode == 'per-market':
+        import market_hold as MH
+        HT = MH.HoldTable(a.hold_ms); HT.preload([l['cond'] for l in legs_all]); HT.dump(os.path.join(a.logdir, 'holds.json'))
+        _c = {}
+        for _r in HT.rows.values():
+            _k = '%s ms (%s)' % (_r['hold_ms'], _r['source']); _c[_k] = _c.get(_k, 0) + 1
+        print(json.dumps(dict(hold_mode='per-market', holds=_c)), flush=True)
+    DF, XF = PL.build_factories(insert_latency_ns=a.hold_ms * 1_000_000, net_latency_ns=a.net_ms * 1_000_000, settle_px=SETTLE_PX if SETTLE_PX else None, hold_table=HT)
     strats = [S.MentionsStrategy(S.MentionsConfig(strategy_id=f'MENTIONS-{i:03d}', event_json=json.dumps(e), fair_mode=a.fair_mode)) for i, e in enumerate(men)] + \
              [S.MeceStrategy(S.MeceConfig(strategy_id=f'MECE-{i:03d}', set_json=json.dumps(s), no_inplay=a.no_inplay, depth_walk=a.depth_walk)) for i, s in enumerate(mec)]
     data = dict(POLYMARKET=PolymarketDataClientConfig(instrument_config=PolymarketInstrumentProviderConfig(event_slug_builder='pickoff_live:slugs_for_provider'),

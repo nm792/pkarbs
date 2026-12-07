@@ -51,9 +51,11 @@ def slugs_for_provider():
     return json.load(open(os.environ['PICKOFF_SLUGS_FILE']))
 
 
-def build_factories(insert_latency_ns=None, net_latency_ns=0, settle_px=None):
+def build_factories(insert_latency_ns=None, net_latency_ns=0, settle_px=None, hold_table=None):
     """5 Dec (PK paper parity, M62/M63): insert = taker hold + network, update/cancel = network; settle_px = shared dict for Nautilus
-    settlement_prices (InstrumentClose credits the sandbox account). Defaults reproduce the earlier behaviour exactly (250 ms insert, 0 net, no settlement)."""
+    settlement_prices (InstrumentClose credits the sandbox account).
+    7 Dec (P-HOLD-1): hold_table = market_hold.HoldTable makes the taker hold PER MARKET (itode 150 ms, sd x 1000 ms, else 0) instead of one global insert latency.
+    Defaults reproduce the earlier behaviour exactly (250 ms insert, 0 net, no settlement)."""
     _ins = INSERT_LATENCY_NS if insert_latency_ns is None else insert_latency_ns
     from nautilus_trader.adapters.polymarket.data import PolymarketDataClient
     from nautilus_trader.adapters.polymarket.factories import get_polymarket_instrument_provider
@@ -68,6 +70,8 @@ def build_factories(insert_latency_ns=None, net_latency_ns=0, settle_px=None):
             http = ClobClient(config.base_url_http or 'https://clob.polymarket.com', chain_id=137)   # level 0: public endpoints only
             prov = get_polymarket_instrument_provider(client=http, clock=clock, config=config.instrument_config)
             return PolymarketDataClient(loop=loop, http_client=http, msgbus=msgbus, cache=cache, clock=clock, instrument_provider=prov, config=config, name=name)
+
+    _models = {}
 
     class PaperSandboxClient(SX.SandboxExecutionClient):
         def __init__(s, loop, portfolio, msgbus, cache, clock, config):
@@ -100,6 +104,10 @@ def build_factories(insert_latency_ns=None, net_latency_ns=0, settle_px=None):
             s.exchange.process(s._clock.timestamp_ns())
         def submit_order(s, command):
             s.exchange.process(s._clock.timestamp_ns())
+            if hold_table is not None:       # per-market hold: Nautilus reads insert latency synchronously at send time, so one swap per submit is exact (test_market_hold.py)
+                import market_hold as MH
+                from nautilus_trader.backtest.models import LatencyModel as _LM
+                MH.apply_hold(s.exchange, hold_table, str(command.instrument_id), net_latency_ns, _models, _LM)
             return super().submit_order(command)
 
     class PaperSandboxFactory(LiveExecClientFactory):
