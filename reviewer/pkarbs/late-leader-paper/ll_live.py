@@ -88,6 +88,8 @@ def main(argv):
     ap.add_argument('--wallet-pusd', type=float, default=None, help='5 Dec parity: Nautilus sandbox starting cash (live design $500); default 100,000 as before')
     ap.add_argument('--hold-ms', type=int, default=250, help='5 Dec parity: taker hold on marketable orders (M62: 150 standard, 250 sensitivity); default 250 as before')
     ap.add_argument('--net-ms', type=int, default=0, help='5 Dec parity: network latency on every order (M63: 29); default 0 as before')
+    ap.add_argument('--exact-time', action='store_true', help='D1 paper variant (Nick card 7 Dec 05:35:25Z): decide at exactly end - lead, not on the 1 s timer')
+    ap.add_argument('--resend-reject', action='store_true', help='X5 (Nick card 7 Dec 05:35:25Z): resend the same order once on a venue reject')
     ap.add_argument('--settle', action='store_true', help='5 Dec parity: settle inside Nautilus (InstrumentClose at the gamma outcome credits the sandbox cash)')
     a = ap.parse_args(argv)
     if a.usd_trade is not None:
@@ -111,13 +113,13 @@ def main(argv):
     from nautilus_trader.adapters.sandbox.config import SandboxExecutionClientConfig
     import pickoff_live as PL
     import ll_strategy as S
-    rec = Recorder(a.logdir); S.RECORDER[0] = rec; S.WALLET[0] = a.wallet
+    rec = Recorder(a.logdir); S.RECORDER[0] = rec; S.WALLET[0] = a.wallet; S.RESEND[0] = a.resend_reject
     from nautilus_trader.model.identifiers import InstrumentId as _IID
     SETTLE_PX = {}
     if a.settle and evs:   # Nautilus requires the dict non-empty at build; seed with the first token at 0 until a real outcome replaces it (5 Dec: skip when the universe is empty, e.g. WTI shut at the weekend; nothing to settle)
         SETTLE_PX[_IID.from_str(evs[0]['tokens'][0]['id'])] = 0.0
     DF, XF = PL.build_factories(insert_latency_ns=a.hold_ms * 1_000_000, net_latency_ns=a.net_ms * 1_000_000, settle_px=SETTLE_PX if SETTLE_PX else None)
-    strats = [S.LateLeaderStrategy(S.LateConfig(strategy_id=f'LATE-{i:03d}', event_json=json.dumps(e))) for i, e in enumerate(evs)]
+    strats = [S.LateLeaderStrategy(S.LateConfig(strategy_id=f'LATE-{i:03d}', event_json=json.dumps(e), exact_time=a.exact_time)) for i, e in enumerate(evs)]
     data = dict(POLYMARKET=PolymarketDataClientConfig(instrument_config=PolymarketInstrumentProviderConfig(event_slug_builder='pickoff_live:slugs_for_provider'),
                                                       auto_load_missing_instruments=False))
     execc = dict(POLYMARKET=SandboxExecutionClientConfig(venue='POLYMARKET', starting_balances=[f'{a.wallet_pusd if a.wallet_pusd is not None else PL.WALLET_PUSD} pUSD'], base_currency='pUSD', oms_type='NETTING',

@@ -78,3 +78,51 @@ def mece_fire(legs, cap=MECE_CAP):
         return None
     sh = math.floor(min(min(s for _, s, _ in legs), cap / sum(a for a, _, _ in legs)))
     return (sh, cost, edge) if sh >= 5 else None
+
+
+def mece_fire_walk(legs, cap=MECE_CAP, min_sh=5):
+    """D2 variant (Nick card 7 Dec 05:35:25Z; paper beside the parent, off by default). legs: [([(ask_px, ask_sz), ...] ascending, fee_rate)]
+    for every leg of ONE set. Walks deeper own NO asks: picks the equal share count sh (at a level breakpoint, or the $ cap) that maximises
+    the set edge sh*(n-1) - sum over legs of the cost of sh shares (each level at its own price, fee rate*p*(1-p) per share).
+    -> (shares, [limit per leg], cost_per_set, edge_per_set) or None. Limit per leg = the deepest price that leg needs for sh shares."""
+    n = len(legs)
+    if n < 3 or any(not lv for lv, _ in legs):
+        return None
+
+    def leg_cost(lv, r, sh):
+        c, left, lim = 0.0, sh, None
+        for p, z in lv:
+            if left <= 1e-9:
+                break
+            q = min(z, left); c += q * (p + r * p * (1 - p)); left -= q; lim = p
+        return (None, None) if left > 1e-9 else (c, lim)
+
+    def at(sh):
+        tot, lims = 0.0, []
+        for lv, r in legs:
+            c, lim = leg_cost(lv, r, sh)
+            if c is None:
+                return None
+            tot += c; lims.append(lim)
+        return tot, lims
+
+    depth = min(sum(z for _, z in lv) for lv, _ in legs)
+    cands = sorted({math.floor(x) for lv, _ in legs for x in __import__('itertools').accumulate(z for _, z in lv) if x <= depth} | {math.floor(depth)})
+    best = None
+    for sh in cands:
+        if sh < min_sh:
+            continue
+        r = at(sh)
+        if r is None:
+            continue
+        tot, lims = r
+        dollars = sum(sum(min(z, max(0.0, sh - sum(zz for _, zz in lv[:k]))) * p for k, (p, z) in enumerate(lv)) for lv, _ in legs)
+        if dollars > cap + 1e-9:          # shrink to the $ cap at this depth
+            sh2 = math.floor(sh * cap / dollars)
+            if sh2 < min_sh:
+                continue
+            r = at(sh2); sh = sh2; tot, lims = r
+        edge = sh * (n - 1) - tot
+        if edge > 1e-9 and (best is None or edge > best[3] * best[0] + 1e-12):
+            best = (sh, lims, tot / sh, edge / sh)
+    return best

@@ -128,6 +128,12 @@ def main(argv):
     ap.add_argument('--mece-hours', type=int, default=72); ap.add_argument('--mece-max', type=int, default=80)
     ap.add_argument('--no-mentions', action='store_true'); ap.add_argument('--no-mece', action='store_true'); ap.add_argument('--preflight', type=int, default=0)
     ap.add_argument('--fair-mode', choices=['frozen', 'time_left'], default='frozen')  # time_left = DRAFT FIX, needs Nick's yes
+    ap.add_argument('--depth-walk', action='store_true')  # D2 paper variant (Nick card 7 Dec 05:35:25Z): MECE walks deeper own NO asks; off = parent rule
+    # X6 parity (Nick card 7 Dec 05:35:25Z), same flags and defaults as late-leader-paper/ll_live.py; defaults reproduce the earlier behaviour exactly
+    ap.add_argument('--wallet-pusd', type=float, default=None, help='Nautilus sandbox starting cash (live design $500); default 100,000 as before')
+    ap.add_argument('--hold-ms', type=int, default=250, help='taker hold on marketable orders (M60: 150 standard, 250 sensitivity); default 250 as before')
+    ap.add_argument('--net-ms', type=int, default=0, help='network latency on every order (M63: 29); default 0 as before')
+    ap.add_argument('--settle', action='store_true', help='settle inside Nautilus (InstrumentClose at the gamma outcome credits the sandbox cash)')
     ap.add_argument('--no-inplay', action='store_true')  # MECE: no buys at or after game start (Nick card 7 Dec 00:47:59Z 'Yes, stop in-play buys'); unknown start still trades
     a = ap.parse_args(argv)
     os.makedirs(a.logdir, exist_ok=True)
@@ -149,12 +155,17 @@ def main(argv):
     import pickoff_live as PL
     import mm_strategy as S
     rec = Recorder(a.logdir); S.RECORDER[0] = rec
-    DF, XF = PL.build_factories()
+    from nautilus_trader.model.identifiers import InstrumentId as _IID
+    SETTLE_PX = {}
+    legs_all = [l for st_ in mec for l in st_['legs']] + [m for e in men for m in e['markets']]
+    if a.settle and legs_all:   # Nautilus needs the dict non-empty at build; seed with one token at 0 until a real outcome replaces it (as ll_live)
+        SETTLE_PX[_IID.from_str(legs_all[0]['no_id'])] = 0.0
+    DF, XF = PL.build_factories(insert_latency_ns=a.hold_ms * 1_000_000, net_latency_ns=a.net_ms * 1_000_000, settle_px=SETTLE_PX if SETTLE_PX else None)
     strats = [S.MentionsStrategy(S.MentionsConfig(strategy_id=f'MENTIONS-{i:03d}', event_json=json.dumps(e), fair_mode=a.fair_mode)) for i, e in enumerate(men)] + \
-             [S.MeceStrategy(S.MeceConfig(strategy_id=f'MECE-{i:03d}', set_json=json.dumps(s), no_inplay=a.no_inplay)) for i, s in enumerate(mec)]
+             [S.MeceStrategy(S.MeceConfig(strategy_id=f'MECE-{i:03d}', set_json=json.dumps(s), no_inplay=a.no_inplay, depth_walk=a.depth_walk)) for i, s in enumerate(mec)]
     data = dict(POLYMARKET=PolymarketDataClientConfig(instrument_config=PolymarketInstrumentProviderConfig(event_slug_builder='pickoff_live:slugs_for_provider'),
                                                       auto_load_missing_instruments=False))
-    execc = dict(POLYMARKET=SandboxExecutionClientConfig(venue='POLYMARKET', starting_balances=[f'{PL.WALLET_PUSD} pUSD'], base_currency='pUSD', oms_type='NETTING',
+    execc = dict(POLYMARKET=SandboxExecutionClientConfig(venue='POLYMARKET', starting_balances=[f'{a.wallet_pusd if a.wallet_pusd is not None else PL.WALLET_PUSD} pUSD'], base_currency='pUSD', oms_type='NETTING',
                                                          account_type='CASH', book_type='L2_MBP', trade_execution=False))
     node = TradingNode(config=TradingNodeConfig(trader_id='PAPER-MM-001', data_clients=data, exec_clients=execc,
                        logging=LoggingConfig(log_level='WARNING', log_level_file='INFO', log_directory=os.path.join(a.logdir, 'nautilus'), log_colors=False)))
@@ -176,6 +187,44 @@ def main(argv):
         except Exception as e:
             print('report error', repr(e)[:300], flush=True)
 
+    settled = set(); slog = open(os.path.join(a.logdir, 'settle.jsonl'), 'a')
+
+    def settle_once():
+        # worker thread (X6, as ll_live): read gamma for closed legs in batches of 40; hand outcomes to the loop (never touch the sandbox off the loop)
+        todo = [l for l in legs_all if l['cond'] not in settled]
+        for k in range(0, len(todo), 40):
+            part = todo[k:k + 40]
+            try:
+                ms = gamma('https://gamma-api.polymarket.com/markets?closed=true&' + '&'.join('condition_ids=' + l['cond'] for l in part))
+            except Exception:
+                continue
+            by = {m.get('conditionId'): m for m in (ms or [])}
+            for l in part:
+                m = by.get(l['cond']) or {}
+                try:
+                    px = json.loads(m.get('outcomePrices') or '[]'); toks = json.loads(m.get('clobTokenIds') or '[]')
+                except Exception:
+                    continue
+                if not m.get('closed') or sorted(px) != ['0', '1'] or len(toks) != 2:
+                    continue
+                settled.add(l['cond'])
+                loop.call_soon_threadsafe(publish_close, l, {t: float(p) for t, p in zip(toks, px)})
+
+    def publish_close(l, res):
+        from nautilus_trader.model.data import InstrumentClose
+        from nautilus_trader.model.enums import InstrumentCloseType
+        ts = node.kernel.clock.timestamp_ns()
+        for key in ('yes_id', 'no_id'):
+            iid = _IID.from_str(l[key]); inst = node.kernel.cache.instrument(iid)
+            tok = l[key].split('.')[0].split('-')[-1]
+            if inst is None or tok not in res:
+                continue
+            SETTLE_PX[iid] = res[tok]
+            node.kernel.msgbus.publish(f'data.close.POLYMARKET.{iid.symbol}', InstrumentClose(iid, inst.make_price(res[tok]), InstrumentCloseType.CONTRACT_EXPIRED, ts, ts))
+        slog.write(json.dumps(dict(t=ts, cond=l['cond'], res=res)) + '\n'); slog.flush()
+
+    if a.settle and not a.preflight:
+        threading.Thread(target=lambda: [settle_once() for _ in iter(lambda: stop.wait(300), True)], daemon=True).start()
     if a.preflight:
         def pf():
             time.sleep(a.preflight)

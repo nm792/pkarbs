@@ -83,6 +83,7 @@ class MentionsStrategy(Strategy):
 class MeceConfig(StrategyConfig, frozen=True):
     set_json: str          # {slug, legs: [{cond, title, no_id, yes_id, fee}], start: unix s or None}
     no_inplay: bool = False  # True: no MECE buys at or after the set's game start (Nick card 7 Dec 00:47:59Z); start None = unknown, still trades
+    depth_walk: bool = False  # D2 (Nick card 7 Dec 05:35:25Z, paper variant only): walk deeper own NO asks (mm_core.mece_fire_walk); default = parent rule
 
 
 class MeceStrategy(Strategy):
@@ -115,22 +116,32 @@ class MeceStrategy(Strategy):
                 self.log_rows.append(dict(t=now, slug=self.st['slug'], action='in-play, no buys', start=st0))
             return
         legs = []
-        for l, i in zip(self.st['legs'], self.no):
-            bk = self.cache.order_book(i)
-            a = None if bk is None or bk.best_ask_price() is None else (float(bk.best_ask_price()), float(bk.best_ask_size()), float(l.get('fee') or 0))
-            legs.append(a if a else (None, None, 0))
-        f = M.mece_fire(legs)
-        if f is None:
-            return
-        sh, cost, edge = f
+        if self.config.depth_walk:
+            for l, i in zip(self.st['legs'], self.no):
+                bk = self.cache.order_book(i)
+                legs.append(([] if bk is None else [(float(x.price), float(x.size())) for x in bk.asks()[:10]], float(l.get('fee') or 0)))
+            f = M.mece_fire_walk(legs)
+            if f is None:
+                return
+            sh, lims, cost, edge = f
+        else:
+            for l, i in zip(self.st['legs'], self.no):
+                bk = self.cache.order_book(i)
+                a = None if bk is None or bk.best_ask_price() is None else (float(bk.best_ask_price()), float(bk.best_ask_size()), float(l.get('fee') or 0))
+                legs.append(a if a else (None, None, 0))
+            f = M.mece_fire(legs)
+            if f is None:
+                return
+            sh, cost, edge = f
+            lims = [a for a, _, _ in legs]
         self.last_fire = now
         orders = []
-        for (a, _, _), i in zip(legs, self.no):
+        for a, i in zip(lims, self.no):
             inst = self.cache.instrument(i)
             orders.append(self.order_factory.limit(instrument_id=i, order_side=OrderSide.BUY, quantity=inst.make_qty(Decimal(sh)), price=inst.make_price(a), time_in_force=TimeInForce.IOC))
         self.fires[len(self.fires)] = {o.client_order_id: k for k, o in enumerate(orders)}
         self.submit_order_list(self.order_factory.create_list(orders))     # all legs in one batch (Nick 1 Dec 06:46:54Z "OK then")
-        self.log_rows.append(dict(t=now, slug=self.st['slug'], legs=len(legs), shares=sh, cost_per_set=round(cost, 4), edge_per_set=round(edge, 4), asks=[l[0] for l in legs]))
+        self.log_rows.append(dict(t=now, slug=self.st['slug'], legs=len(legs), shares=sh, cost_per_set=round(cost, 4), edge_per_set=round(edge, 4), asks=list(lims), walk=bool(self.config.depth_walk)))
 
     # Leftover one-sided shares are sold straight away (Nick 1 Dec 06:46:54Z "OK then"): when every leg order of a fire is closed,
     # complete sets = the smallest leg fill; each leg's excess over that is sold IOC at its own best bid.

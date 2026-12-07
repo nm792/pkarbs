@@ -15,6 +15,8 @@ PENDING = {}        # 4 Dec: client_order_id -> (release_s, reserved $ = limit x
 HELD = []           # 4 Dec: (release_s, $ filled) per fill; counts against the wallet until the market ends
 WALLET = [None]     # 4 Dec: $ of open cost allowed (None = off, as before); set by the runner (--wallet)
 RECORDER = [None]   # set by the runner: callable(token_id_str, ts_ns, bids, asks); recording only, never read by the rule
+RESEND = [False]    # X5 (Nick card 7 Dec 05:35:25Z): resend the SAME order once when the venue REJECTS it (never on a zero fill or a local deny)
+RESENT = set()      # client_order_ids that are resends (never resent again)
 
 
 def _levels(book, side, n=5):
@@ -25,6 +27,7 @@ def _levels(book, side, n=5):
 class LateConfig(StrategyConfig, frozen=True):
     event_json: str     # {slug, cond, end_s, arms: [[name, lead_s], ...], tokens: [{id, outcome}]}
     timer_s: int = 1
+    exact_time: bool = False   # D1 (Nick card 7 Dec 05:35:25Z, paper variant only): decide at exactly end - lead (time alerts) instead of the 1 s timer
 
 
 class LateLeaderStrategy(Strategy):
@@ -39,7 +42,15 @@ class LateLeaderStrategy(Strategy):
     def on_start(self):
         for i in self.iid.values():
             self.subscribe_order_book_deltas(i)
-        self.clock.set_timer('late-' + self.ev['slug'], dt.timedelta(seconds=self.config.timer_s), callback=self.on_tick)
+        if self.config.exact_time:
+            now_ns = self.clock.timestamp_ns()
+            for name, lead in self.arms:
+                t_ns = int((self.ev['end_s'] - lead) * 1e9)
+                if t_ns > now_ns:
+                    self.clock.set_time_alert_ns('late-%s-%s' % (self.ev['slug'], name), t_ns, callback=self.on_tick)
+            self.on_tick()      # arms already due at start: decide now or log MISSED, as the timer would
+        else:
+            self.clock.set_timer('late-' + self.ev['slug'], dt.timedelta(seconds=self.config.timer_s), callback=self.on_tick)
 
     def on_order_book_deltas(self, deltas):
         # 3 Dec: record own book (top 5 levels, on change) from 60 s before the earliest arm to the end; recording only
@@ -67,7 +78,23 @@ class LateLeaderStrategy(Strategy):
     def _closed(self, event):
         PENDING.pop(str(event.client_order_id), None)
 
-    on_order_canceled = on_order_expired = on_order_rejected = on_order_denied = _closed
+    on_order_canceled = on_order_expired = on_order_denied = _closed
+
+    def on_order_rejected(self, event):
+        cid = str(event.client_order_id)
+        res = PENDING.pop(cid, None)
+        if not RESEND[0] or cid in RESENT or cid not in ORDER_ARM:
+            return
+        o = self.cache.order(event.client_order_id)
+        if o is None or float(o.filled_qty) > 0:
+            return
+        n = self.order_factory.limit(instrument_id=o.instrument_id, order_side=o.side, quantity=o.quantity, price=o.price, time_in_force=TimeInForce.IOC)
+        nid = str(n.client_order_id)
+        RESENT.add(nid); ORDER_ARM[nid] = ORDER_ARM[cid]
+        PENDING[nid] = res if res is not None else (self.ev['end_s'], float(o.price) * float(o.quantity))
+        self.submit_order(n)
+        self.log_rows.append(dict(t=self.clock.timestamp_ns() / 1e9, slug=self.ev['slug'], arm=ORDER_ARM[cid], action='resend after reject',
+                                  reason=str(getattr(event, 'reason', '')), order=nid, first=cid))
 
     def books(self):
         out = {}
@@ -86,7 +113,7 @@ class LateLeaderStrategy(Strategy):
             self.done.add(a); self.log_rows.append(dict(t=now, slug=self.ev['slug'], arm=a, action='MISSED'))
         for a in go:
             self.done.add(a); self.decide(a, now)
-        if len(self.done) == len(self.arms):
+        if len(self.done) == len(self.arms) and not self.config.exact_time:
             self.clock.cancel_timer('late-' + self.ev['slug'])
 
     def decide(self, arm, now):
