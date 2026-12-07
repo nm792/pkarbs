@@ -48,13 +48,24 @@ def mentions_universe(state, now):
     return out
 
 
+def start_ts(m, e):
+    """Game start (unix s) as in paper-score/mece_rescore.py: market gameStartTime, else event startTime; None if neither parses."""
+    for v in (m.get('gameStartTime'), e.get('startTime')):
+        if v:
+            try:
+                return dt.datetime.fromisoformat(v.replace('Z', '+00:00').replace(' ', 'T', 1) if 'T' not in v else v.replace('Z', '+00:00')).timestamp()
+            except ValueError:
+                pass
+    return None
+
+
 def mece_sets(evs):
     """Gamma events -> MECE sets (neg-risk, 3..MAXLEGS active two-token legs)."""
     out = []
     for e in evs:
         if not (e.get('negRisk') or e.get('enableNegRisk')):
             continue
-        legs = []
+        legs = []; starts = []
         for m in e.get('markets', []):
             if m.get('closed') or not m.get('active') or not m.get('acceptingOrders', True):
                 continue
@@ -67,8 +78,10 @@ def mece_sets(evs):
             fs = m.get('feeSchedule') or {}
             legs.append(dict(cond=m['conditionId'], title=m.get('groupItemTitle') or m.get('question'), yes_id=iid(m['conditionId'], toks[0]), no_id=iid(m['conditionId'], toks[1]),
                              fee=float(fs.get('rate') or 0)))
+            starts.append(start_ts(m, e))
         if 3 <= len(legs) <= MAXLEGS and len(legs) == sum(1 for m in e.get('markets', []) if not m.get('closed')):
-            out.append(dict(slug=e['slug'], vol=float(e.get('volume24hr') or 0), legs=legs))
+            known = [x for x in starts if x is not None]
+            out.append(dict(slug=e['slug'], vol=float(e.get('volume24hr') or 0), legs=legs, start=min(known) if known else None))
     return out
 
 
@@ -115,6 +128,7 @@ def main(argv):
     ap.add_argument('--mece-hours', type=int, default=72); ap.add_argument('--mece-max', type=int, default=80)
     ap.add_argument('--no-mentions', action='store_true'); ap.add_argument('--no-mece', action='store_true'); ap.add_argument('--preflight', type=int, default=0)
     ap.add_argument('--fair-mode', choices=['frozen', 'time_left'], default='frozen')  # time_left = DRAFT FIX, needs Nick's yes
+    ap.add_argument('--no-inplay', action='store_true')  # MECE: no buys at or after game start (Nick card 7 Dec 00:47:59Z 'Yes, stop in-play buys'); unknown start still trades
     a = ap.parse_args(argv)
     os.makedirs(a.logdir, exist_ok=True)
     for _n in ('fills.csv', 'decisions.jsonl'):      # 3 Dec: a crash restart into the same logdir used to overwrite these; keep the earlier run's copy
@@ -137,7 +151,7 @@ def main(argv):
     rec = Recorder(a.logdir); S.RECORDER[0] = rec
     DF, XF = PL.build_factories()
     strats = [S.MentionsStrategy(S.MentionsConfig(strategy_id=f'MENTIONS-{i:03d}', event_json=json.dumps(e), fair_mode=a.fair_mode)) for i, e in enumerate(men)] + \
-             [S.MeceStrategy(S.MeceConfig(strategy_id=f'MECE-{i:03d}', set_json=json.dumps(s))) for i, s in enumerate(mec)]
+             [S.MeceStrategy(S.MeceConfig(strategy_id=f'MECE-{i:03d}', set_json=json.dumps(s), no_inplay=a.no_inplay)) for i, s in enumerate(mec)]
     data = dict(POLYMARKET=PolymarketDataClientConfig(instrument_config=PolymarketInstrumentProviderConfig(event_slug_builder='pickoff_live:slugs_for_provider'),
                                                       auto_load_missing_instruments=False))
     execc = dict(POLYMARKET=SandboxExecutionClientConfig(venue='POLYMARKET', starting_balances=[f'{PL.WALLET_PUSD} pUSD'], base_currency='pUSD', oms_type='NETTING',

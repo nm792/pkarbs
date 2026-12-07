@@ -81,7 +81,8 @@ class MentionsStrategy(Strategy):
 
 
 class MeceConfig(StrategyConfig, frozen=True):
-    set_json: str          # {slug, legs: [{cond, title, no_id, yes_id, fee}]}
+    set_json: str          # {slug, legs: [{cond, title, no_id, yes_id, fee}], start: unix s or None}
+    no_inplay: bool = False  # True: no MECE buys at or after the set's game start (Nick card 7 Dec 00:47:59Z); start None = unknown, still trades
 
 
 class MeceStrategy(Strategy):
@@ -106,6 +107,12 @@ class MeceStrategy(Strategy):
             return
         now = self.clock.timestamp_ns() / 1e9
         if now - self.last_fire < M.MECE_COOLDOWN_S:
+            return
+        st0 = self.st.get('start')
+        if self.config.no_inplay and st0 is not None and now >= st0:
+            if not getattr(self, '_inplay_logged', False):
+                self._inplay_logged = True
+                self.log_rows.append(dict(t=now, slug=self.st['slug'], action='in-play, no buys', start=st0))
             return
         legs = []
         for l, i in zip(self.st['legs'], self.no):
