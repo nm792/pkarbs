@@ -5,6 +5,7 @@ Vendor-neutral (Claude, Codex, Gemini CLI or any other agent). Written 2026-11-2
 ## 1. Hard rules (Nick's; only Nick changes them)
 
 1. **Paper only. Never trade, never stage orders,** never touch a real-money wallet or key.
+   - **Single exception: the A2-L1 live probe**, approved by Nick on 7 Dec 2026 at 01:11Z (re-confirmed 8 Dec 00:31Z): Houston daily-high NO, 5 shares and a $10 cap per order and per market, from the one $49.99 wallet only, through Nautilus only, halted at $35 equity. Keys are held only by Hermes and never by any Claude. Everything else stays paper only. Full terms: nm792/trading-test `reviewer/golive/TRADING-AUTHORISATION-20261207.md`.
 2. **Never stop, delete, replace or restart a running cell, node or recorder without Nick's explicit yes.** Never stop a node silently. Ask before any code, bot or server change. Read health before any stop.
 3. **P&L is read directly from Nautilus reports**, never recomputed by our own code. Every P&L figure carries its code SHA and the error count for its window; a window with errors, a code change, or a leg that did not fire as defined is stamped INVALID.
 4. **Forward test = unmodified NautilusTrader + real data + results straight from Nautilus.** Native Nautilus options are allowed (queue_position, compute_effective_deltas, 250 ms latency, settlement, Polymarket fee model). Custom replay, faked fills or post-processing make it not a forward test. History screens only through the Nautilus backtest engine.
