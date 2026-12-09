@@ -1,0 +1,9 @@
+{"source":"IBKR connector get_price_snapshot, conids 9233543xx..9454, taken ~12:25Z 2026-12-09 by hand; HK entity account",
+ "event":"CPIC Nov'26 (core CPI YoY), resolves 2026-12-10 13:30Z",
+ "strikes":{
+  "2.6":{"yes":{"bid":0.96,"bid_size":1000},"no":{"ask":0.04,"ask_size":1000}},
+  "2.7":{"yes":{"bid":0.92,"bid_size":1000,"ask":0.98,"ask_size":5},"no":{"ask":0.08,"ask_size":1000,"bid":0.02,"bid_size":5}},
+  "2.8":{"yes":{"bid":0.61,"bid_size":1000,"ask":0.69,"ask_size":1},"no":{"ask":0.39,"ask_size":1000,"bid":0.31,"bid_size":1}},
+  "2.9":{"yes":{"bid":0.14,"bid_size":355,"ask":0.18,"ask_size":1000},"no":{"ask":0.86,"ask_size":355,"bid":0.82,"bid_size":1000}},
+  "3.0":{"yes":{"ask":0.04,"ask_size":1000},"no":{"bid":0.96,"bid_size":1000}},
+  "3.1":{"yes":{"ask":0.04,"ask_size":1000},"no":{"bid":0.96,"bid_size":1000}}}}

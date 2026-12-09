@@ -1,0 +1,13 @@
+# PM books 2026-12-09T12:11Z; semantics=>=X; pm_rate=0.0
+2.6 {'dir': 'A_fxYES+pm<=X', 'net': None, 'size': 0, 'why': 'missing ask'}
+2.6 {'dir': 'B_fxNO+pm>X', 'net': -0.162, 'size': 0.0, 'gross': -0.152, 'usd': 0.0}
+2.7 {'dir': 'A_fxYES+pm<=X', 'net': -0.002, 'size': 0.0, 'gross': 0.008, 'usd': 0.0}
+2.7 {'dir': 'B_fxNO+pm>X', 'net': -0.193, 'size': 0.0, 'gross': -0.183, 'usd': 0.0}
+2.8 {'dir': 'A_fxYES+pm<=X', 'net': 0.225, 'size': 0.0, 'gross': 0.235, 'usd': 0.0}
+2.8 {'dir': 'B_fxNO+pm>X', 'net': -0.44, 'size': 0.0, 'gross': -0.43, 'usd': 0.0}
+2.9 {'dir': 'A_fxYES+pm<=X', 'net': 0.385, 'size': 0.0, 'gross': 0.395, 'usd': 0.0}
+2.9 {'dir': 'B_fxNO+pm>X', 'net': -0.56, 'size': 0.0, 'gross': -0.55, 'usd': 0.0}
+3.0 {'dir': 'A_fxYES+pm<=X', 'net': 0.075, 'size': 0.0, 'gross': 0.085, 'usd': 0.0}
+3.0 {'dir': 'B_fxNO+pm>X', 'net': None, 'size': 0, 'why': 'missing ask'}
+3.1 {'dir': 'A_fxYES+pm<=X', 'net': -0.135, 'size': 0.0, 'gross': -0.125, 'usd': 0.0}
+3.1 {'dir': 'B_fxNO+pm>X', 'net': None, 'size': 0, 'why': 'missing ask'}
