@@ -11,8 +11,12 @@ PF = "https://api.predict.fun/v1"
 GAMMA = "https://gamma-api.polymarket.com"
 CLOB = "https://clob.polymarket.com"
 
+UA = "pkarbs-readonly/1.0"   # Cloudflare error 1010 blocks urllib's default UA on api.predict.fun (403); an honest custom UA gets 401/200
+
 def http(url, headers=None, data=None, timeout=15):
-    req = urllib.request.Request(url, headers=headers or {}, data=data)
+    h = {"User-Agent": UA}
+    h.update(headers or {})
+    req = urllib.request.Request(url, headers=h, data=data)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read())
 

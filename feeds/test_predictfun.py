@@ -36,6 +36,21 @@ def test_extract_books_shapes():
     b = {"marketId": 7, "asks": [[0.5, 1]], "bids": [[0.4, 1]]}
     assert 7 in L.extract_books({"data": [b]}) and 7 in L.extract_books({"data": b}) and 7 in L.extract_books({"data": {"7": b}})
 
+def test_http_sets_honest_user_agent():
+    import predictfun_capture as C, urllib.request as U
+    seen = {}
+    class R:
+        def read(self): return b"{}"
+        def __enter__(self): return self
+        def __exit__(self, *a): pass
+    orig = U.urlopen
+    U.urlopen = lambda req, timeout=0: (seen.update(dict(req.header_items())), R())[1]
+    try:
+        C.http("https://example.invalid/", {"x-api-key": "k"})
+    finally:
+        U.urlopen = orig
+    assert seen.get("User-agent") == "pkarbs-readonly/1.0" and seen.get("X-api-key") == "k", seen
+
 def mk_dir(lag_s, n_markets=3, seed=1):
     """Synthetic capture: PM mid does a step every 120 s; predict follows after lag_s. 2 s sampling over 1 h."""
     import random
