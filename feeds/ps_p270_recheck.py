@@ -15,7 +15,7 @@ WHAT IT ADDS TO P270 (each is a question P270 cannot answer):
 Every number is a count/mean over the files given; cite run, output file, commit and inputs when relaying."""
 import sys, os, re, json, gzip, glob, bisect, random, calendar, time, statistics as st
 
-H = 15.0; MAXLVL = 20; MAXAGE = 900.0; TAIL_ISO = 30.0
+H = 15.0; MAXLVL = 12; MAXAGE = 900.0; TAIL_ISO = 30.0
 
 
 def norm(s): return re.sub(r"[^a-z0-9]", "", (s or "").lower())
@@ -112,13 +112,13 @@ def row_of(r):
     return t, bids, asks, known
 
 
-def stream_states(pd, queries, t0, t1):
+def stream_states(pd, queries, t0, t1, lite=frozenset()):
     """queries {token: [times]} -> {(token, q): (row_t, bids, asks, known) or None}. One pass over books-*.jsonl[.gz], state = last row at/before q. Rows older than MAXAGE before q give None."""
     pend = {tk: sorted(set(v)) for tk, v in queries.items()}; ptr = {tk: 0 for tk in pend}; last = {}; res = {}; ooo = [0]
     def settle(tk, upto):
         qs = pend[tk]; i = ptr[tk]
         while i < len(qs) and qs[i] < upto:
-            L = last.get(tk); res[(tk, qs[i])] = L if (L and qs[i] - L[0] <= MAXAGE) else None; i += 1
+            L = last.get(tk); res[(tk, qs[i])] = (None if not (L and qs[i] - L[0] <= MAXAGE) else ((L[0], L[1][:1], L[2][:1], L[3]) if (tk, qs[i]) in lite else L)); i += 1
         ptr[tk] = i
     for p in sorted(glob.glob(os.path.join(pd, "books-*.jsonl*"))):
         mh = re.match(r"books-(\d{10})\.jsonl", os.path.basename(p))
@@ -188,7 +188,7 @@ def evaluate(entry, exit_, usd):
 
 
 # ---------------------------------------------------------------- match preparation
-def prepare(sd, pd_markets):
+def prepare(sd, pd_markets, keep_rows=True):
     fs = sorted(glob.glob(os.path.join(sd, "ps_sample_*.jsonl.gz"))); matches = []
     for f in fs:
         rows = []
@@ -205,7 +205,7 @@ def prepare(sd, pd_markets):
         sn = snaps_of(rows); K, E = kills_and_round_ends(sn); kept = keep15(K); ordn, mid = ordinals(rows)
         ts = [r["recv_ns"] / 1e9 for r in rows if "recv_ns" in r]
         mid_id = re.search(r"ps_sample_(.+)\.jsonl\.gz", os.path.basename(f)).group(1)
-        matches.append(dict(id=mid_id, rows=rows, hn=hn, an=an, K=K, kept=kept, E=E, ordn=ordn, midgame=mid, t0=min(ts), t1=max(ts), mk=map_tokens(pd_markets, hn, an, mid)))
+        matches.append(dict(id=mid_id, rows=rows if keep_rows else None, hn=hn, an=an, K=K, kept=kept, E=E, ordn=ordn, midgame=mid, t0=min(ts), t1=max(ts), mk=map_tokens(pd_markets, hn, an, mid)))
     return matches
 
 
@@ -245,7 +245,7 @@ def placebo_times(m, rnd, n):
 
 
 def run(sd, pd, L=0.5, delay=1.0, usd=200.0, nplacebo=20, use_ooo=False):
-    mk = read_markets(pd); M = prepare(sd, mk); M = [m for m in M if m["mk"] and m["kept"]]
+    mk = read_markets(pd); M = prepare(sd, mk, keep_rows=use_ooo); M = [m for m in M if m["mk"] and m["kept"]]
     rnd = random.Random(7)
     # which kills each market uses (Map N: events of the N-th game)
     jobs = []   # (match, kind, t, fav, market, flags)
@@ -254,6 +254,9 @@ def run(sd, pd, L=0.5, delay=1.0, usd=200.0, nplacebo=20, use_ooo=False):
         import ps_ooo_audit as ooo
         for m in M:
             fl = ooo.audit_match(m["rows"]).get("_flags", []); flags[m["id"]] = {round(f["t"], 4): f for f in fl}
+        from audit_ps_inround import events as sev
+        run.parity = dict(matches_mismatch=sum(1 for m in M if [e[0] for e in sev(m["rows"]) if e[1] == "K"] != [x[0] for x in m["K"]]), own_raw_kills=sum(len(m["K"]) for m in M))
+        for m in M: m["rows"] = None   # free memory; raw rows no longer needed
     for m in M:
         for k in m["kept"]:
             for mkt in m["mk"]:
@@ -263,12 +266,13 @@ def run(sd, pd, L=0.5, delay=1.0, usd=200.0, nplacebo=20, use_ooo=False):
         for r in range(nplacebo):
             for (t, fav) in placebo_times(m, rnd, len(m["kept"])):
                 for mkt in m["mk"]: jobs.append(dict(m=m["id"], kind="pl%d" % r, t=t, fav=fav, mkt=mkt, ends=False, fl=None))
-    q = {}
+    q = {}; lite = set(); full = set()
     for j in jobs:
         tk = j["mkt"]["tok"][j["fav"]]; T = j["t"] + delay + L; j["T"] = T
-        q.setdefault(tk, []).extend([T, T + H, T + H + delay + L])
+        qs = [T, T + H, T + H + delay + L]; q.setdefault(tk, []).extend(qs)
+        (full if j["kind"] == "real" else lite).update((tk, x) for x in qs)   # placebo needs top of book only (memory); a time shared with a real job keeps the ladder
     t0 = min(m["t0"] for m in M); t1 = max(m["t1"] for m in M)
-    S = stream_states(pd, q, t0, t1); book_ooo = S.pop("_book_rows_out_of_order")
+    S = stream_states(pd, q, t0, t1, lite - full); book_ooo = S.pop("_book_rows_out_of_order")
     for j in jobs:
         tk = j["mkt"]["tok"][j["fav"]]; T = j["T"]
         j["en"] = S.get((tk, T)); j["ex_top"] = S.get((tk, T + H)); j["ex_exe"] = S.get((tk, T + H + delay + L))
@@ -386,13 +390,7 @@ def main(argv):
     L = g("--L", 0.5); delay = g("--delay", 1.0); usd = g("--usd", 200.0); npl = g("--nplacebo", 20)
     M, jobs, bo = run(a[0], a[1], L, delay, usd, npl, "--ooo" in a)
     res = report(M, jobs, bo, L, delay, usd)
-    if "--ooo" in a:
-        from audit_ps_inround import events as sev
-        mism = 0; nk = 0
-        for m in M:
-            theirs = [e[0] for e in sev(m["rows"]) if e[1] == "K"]; mine = [k[0] for k in m["K"]]; nk += len(mine)
-            if theirs != mine: mism += 1
-        res["kill_parity_with_audit_ps_inround"] = dict(matches_mismatch=mism, own_raw_kills=nk)
+    if "--ooo" in a: res["kill_parity_with_audit_ps_inround"] = run.parity
     print(json.dumps(res, indent=1, default=str))
     if "--out" in a: json.dump(res, open(a[a.index("--out") + 1], "w"), indent=1, default=str)
     return 0
