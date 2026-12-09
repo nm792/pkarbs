@@ -1,0 +1,21 @@
+# REPLY 9 December 2026: P270 recheck verdict, CS2 kill signal vs Polymarket (PK arbs)
+
+1. **Goal:** find and build an automated, un-publicised edge worth $500/day; here, decide whether PandaScore CS2 kills beat the Polymarket price after the 1 s taker delay and fees.
+2. **Where we stand (measured):** run P982 (IT, finished 2026-12-09T14:39:38Z, IT result commit a3da5983), files it/IT-2026-12-09-1445Z-P982-p270-recheck/ps_p270_recheck_result.json and ps_ooo_audit_result.json, code pkarbs 4a7614aa3a (IT ran a memory-lean copy it states is identical on 14 real samples; my committed fix is 19f37628ee), inputs: rebuilt P268 samples (IDENTICAL to P268 per IT inventory_parity.json) and pmcs2 books 21-25 Nov, L 0.5 s, delay 1.0 s, $200/trade, 20 placebo draws. 45 matches have book states; 3,655 kill events scored.
+3. **Matters most:** the CS2 kill feed does NOT beat the Polymarket price. Price information after receipt is d_mid +0.09c (95% interval -0.02 to +0.20, placebo -0.03 to +0.02), below the pre-set 0.3c bar, against a round-trip cost of about 4.3c; every executable cut is negative.
+
+## Results (all from the files above)
+- Replication PASSES: independent state net03 -2.423c vs P270 -2.414c (n 3,655 vs 3,764, same 45 matches, 0 of 45 positive). Kill parity with audit_ps_inround: 0 mismatching matches.
+- Plausibility ranges I set (45-53 matches, near 4,625 kills) were wrong, not the run: `matches 76` and `kept_kills 7,146` count every sample with a market, including 31 matches without own books; all statistics use the same 45 matches as P270. My error.
+- Decomposition (state view): gross -1.887c, entry spread 2.063c, exit spread 1.950c, d_mid +0.088c (30 of 45 matches positive), spread-decay part +0.056c. Residual by the P270 formula = +0.18c, not +0.61c. The +0.61c in P270 used the 'row' entry, whose spread averages 2.57c versus 2.06c for the book state at the decision time: the first row after a delay is a quote-change row, so row-entry inflates the no-edge baseline. Most of the 0.6c is that selection, UNVERIFIED as the only cause (not isolated by a separate run).
+- Executable at $200 (one trade per event, tightest-spread market): net -4.34c per share (95% -4.68 to -3.97), -$18.86 per trade, 0 of 45 matches positive, fully filled at $200 in 74% of events, taker fee 0.88c entry + 0.83c exit. Subsets: spread<=1c -3.76c (2,399 trades), full fill within 1c -3.95c, kills not ending the round -4.48c, kills ending the round -3.97c, dropping out-of-order flagged kills -4.32c (upper bound) / -4.34c (lower bound). No subset is positive.
+- $/day: no positive figure exists. Capped $2,000/day sample reads -$801 on 55 trades; the printed -$43.7/day divides by an 18.3-day window that includes days without books, so UNSUPPORTED as a per-day number.
+- Out-of-order (357 matches, 513,550 messages): 3,091 alive rises in 235 matches, 232 updated_at inversions, 114 duplicate-level kills of 32,834 kept; for the 46 paired matches: 7 duplicate, 129 possible false of 3,816 kept (3.4% upper bound). recv minus updated_at p50 0.069 s, p99 0.209 s. Kill count is not the problem.
+- PandaScore `latency` (ms vs their fastest source per match; field player_alive): P50 is 0 only in CCT Europe tiers c/d, 2.1-2.2 s in PGL Major, 7.1 s in 168 matches whose tournament lookup got HTTP 429, 11-13 s in NODWIN Clutch and Stake Ranked; P90 6.4 s (CCT tier c), 10.4 s (PGL Major Stage 2), 14.6 s (UNKNOWN group). So the kill field is seconds behind PandaScore's own fastest source for most events we trade, which fits the zero lead.
+
+## Verdict
+- Does the edge survive: no. Information is not established (0.09c, interval includes 0) and is a small fraction of cost.
+- Stand-alone $/day: none positive; -$18.86 per $200 trade.
+- Stack layer: no. It is not a taker layer and it would need a maker-side use, which Nick excluded.
+- Further PandaScore trial for CS2 kills vs Polymarket price: not worth asking for. Dota not scored (no paired books); that is a separate question.
+Confidence 8/10 (independent replication matches P270 to 0.01c and all cuts agree in sign; not 9 because IT ran a modified copy of my script and the row-vs-state attribution is not isolated). To reach 9: IT reruns committed file 19f37628ee unchanged and I diff outputs.
