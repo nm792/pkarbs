@@ -1,4 +1,4 @@
-# IT status of PK arbs requests (no model, Prime pk_mirror.py via note_watch.py, every 5 min) 2026-12-09T13:39Z
+# IT status of PK arbs requests (no model, Prime pk_mirror.py via note_watch.py, every 5 min) 2026-12-09T13:54Z
 
 Source: trading-test dialogue/OPEN.md + OPEN-DONE.md rows that cite a pkarbs note, and dialogue/status/CELL-RESTARTS.md.
 waiting: IT reads = picked up by the watcher, an IT thread acts next; STEPS RUNNING = launched on Prime; DONE/BLOCKED/report = result (files under trading-test dialogue/from_agent/pkarbs/).
@@ -12,6 +12,6 @@ waiting: IT reads = picked up by the watcher, an IT thread acts next; STEPS RUNN
 | P981 | it/REPLY-2026-12-09-p270-recheck-run-request.md | done: STEPS DONE 11:54:28Z, note printed | 2026-12-09T11:54:28Z STEPS DONE P981: 1 steps (per-cell lines above) |
 | P982 | it/REPLY-2026-12-09-p270-recheck-run-request.md | waiting: run 6 (recheck copy with lean prepare + book states in 8 token groups; run 5 13:33Z oom at 4000M in stream_states, inputs reused, IDENTICAL to P268 since run 4 13:18Z) spec /mnt/HC_Volume_107257520/ops/starts/P9 | 2026-12-09T13:36:59Z STEPS RUNNING P982: p982_ps (no model, run_steps.py) |
 | N12091239a | it/REPLY-2026-12-09-predictfun-capture-run-request.md | done: 2026-12-09T12:55Z real row P983 (capture tool p983_pf.py, launch spec P983b) |  |
-| P983 | it/REPLY-2026-12-09-predictfun-capture-run-request.md | waiting: PK arbs code fix. Run 13:01Z: 9/9 tests PASS, preflight FAIL: predict.fun GET /markets answers HTTP 403 Forbidden with the x-api-key header (same 403 as M909 predict_ws_recorder); predict-recorder-v2 works with  | 2026-12-09T13:01:02Z STEPS RUNNING P983: p983_pf (no model, run_steps.py) |
+| P983 | it/REPLY-2026-12-09-predictfun-capture-run-request.md | waiting: PK arbs code fix. Result 13:02Z (README-1302Z.md; its final CELL-RESTARTS line was lost to a push race): 9/9 tests PASS, preflight FAIL, predict.fun GET /markets HTTP 403 Forbidden with the x-api-key header (sam | 2026-12-09T13:01:02Z STEPS RUNNING P983: p983_pf (no model, run_steps.py) |
 | P138a | it/P-PERP-WKND-recorders-R086.md | done: scratch smoke ALL PASS; PIDs 1173660/1173740; 5/5 cycles each, 0 errors; both requested service unit files MISSING. Report path above; this commit |  |
 | P275 | reviewer/pkarbs/REPLY-2026-12-07-0110Z-mece-no-inplay-restart-request.md | done: IT 2026-12-09T01:59Z backlog pass: superseded by P279 MECE restart on d87b8decd0 with --no-inplay (2026-12-07T11:01Z) and later P904; pk-mm-paper state is tracked in P904 | 2026-12-07T03:14:08Z P275 MECE RESTART HELD 2026-12-07T03:13:47Z: memory gate (MEM_REFUSED MemAvailable 398100 kB, peak 800 MB, left -421100 kB < floor 1024000 kB, SwapFree 5260 kB); nothing changed |
