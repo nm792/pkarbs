@@ -16,6 +16,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 INSERT_LATENCY_NS = 250_000_000
 WALLET_PUSD = 100_000
+NOBID_FIX = True   # Nick 9 Dec 13:49Z: paper buys fill against ASK depth when the book never showed a bid (nobid_prime.py)
+import nobid_prime as NBP
 
 
 def gamma_event(slug):
@@ -102,6 +104,12 @@ def build_factories(insert_latency_ns=None, net_latency_ns=0, settle_px=None, ho
             s._clock.set_timer('paper-venue-clock', dt.timedelta(milliseconds=20), callback=lambda ev: loop.call_soon_threadsafe(s.pump))
         def pump(s):
             s.exchange.process(s._clock.timestamp_ns())
+        def on_data(s, data):   # Nick 9 Dec 13:49Z/13:50Z: buys fill against ASK depth even if the book never showed a bid (nobid_prime.py; Nautilus 1.231 engine.pyx:6773)
+            if NOBID_FIX:
+                iid = NBP.instrument_ids_of(data)
+                if iid is not None:
+                    NBP.prime_live(s.exchange, s._cache, iid, data.ts_init)
+            super().on_data(data)
         def submit_order(s, command):
             s.exchange.process(s._clock.timestamp_ns())
             if hold_table is not None:       # per-market hold: Nautilus reads insert latency synchronously at send time, so one swap per submit is exact (test_market_hold.py)
