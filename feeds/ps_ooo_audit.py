@@ -112,6 +112,7 @@ def audit_match(msgs):
     res["kills_raw"] = len(ks); res["ref_kills"] = len(kills_of(ref))
     keep = dedup([(f["t"], "K", i) for i, f in enumerate(flags)])
     kept = [flags[e[2]] for e in keep]
+    res["_flags"] = kept   # per kept kill: t, dup, not_in_ref, after_reg, late (used by ps_p270_recheck --ooo)
     res["kept"] = len(kept)
     res["kept_dup"] = sum(f["dup"] for f in kept); res["kept_not_in_ref"] = sum(f["not_in_ref"] for f in kept)
     res["kept_after_reg"] = sum(f["after_reg"] for f in kept); res["kept_late"] = sum(f["late"] for f in kept)
@@ -178,7 +179,7 @@ def run(sampledir, inventory=None, tour_map=None):
         per[mid] = audit_match(load_sample(f))
     tour = json.load(open(tour_map)) if tour_map else None
     all_t, all_l = summarise(per, tour)
-    res = dict(all=all_t, latency_by_tournament=all_l, per_match={m: {k: v for k, v in r.items() if k not in ("lag_s", "latency", "latency_max")} for m, r in per.items()})
+    res = dict(all=all_t, latency_by_tournament=all_l, per_match={m: {k: v for k, v in r.items() if k not in ("lag_s", "latency", "latency_max", "_flags")} for m, r in per.items()})
     if inventory:
         inv = json.load(open(inventory)); paired = set(str(m["match_id"]) for m in inv["matches"] if m.get("paired"))
         sub = {m: r for m, r in per.items() if m in paired}
