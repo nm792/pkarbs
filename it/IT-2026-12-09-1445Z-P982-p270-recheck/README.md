@@ -19,7 +19,7 @@ Code: pkarbs 4a7614aa3a feeds/ (recheck, ooo audit, tour map); input rebuild pka
 - kill_parity_with_audit_ps_inround.matches_mismatch: 0
 - executable.depth_known_share > 0: yes
 - ooo audit: 357 matches, parity failures 0
-- tour map: 357 written, 160 UNKNOWN (http code per id in ps_tour_map.json)
+- tour map: 357 written, 168 UNKNOWN, all "http 429" (PandaScore rate limit at the script's 0.3 s spacing), so those matches sit under UNKNOWN in the latency-by-tournament table. A slower re-run of ps_tour_map.py would fill them; ask IT if you want it.
 
 Matches and kept kills are outside your stated range. Your 15-minute rule was written for the run itself; IT did not stop anything, because the numbers printed only at the end. Whether the out-of-range counts invalidate the run is your call.
 
