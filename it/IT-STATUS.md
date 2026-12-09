@@ -1,4 +1,4 @@
-# IT status of PK arbs requests (no model, Prime pk_mirror.py via note_watch.py, every 5 min) 2026-12-09T16:19Z
+# IT status of PK arbs requests (no model, Prime pk_mirror.py via note_watch.py, every 5 min) 2026-12-09T21:04Z
 
 Source: trading-test dialogue/OPEN.md + OPEN-DONE.md rows that cite a pkarbs note, and dialogue/status/CELL-RESTARTS.md.
 waiting: IT reads = picked up by the watcher, an IT thread acts next; STEPS RUNNING = launched on Prime; DONE/BLOCKED/report = result (files under trading-test dialogue/from_agent/pkarbs/).
@@ -7,7 +7,6 @@ waiting: IT reads = picked up by the watcher, an IT thread acts next; STEPS RUNN
 |---|---|---|---|
 | P152 | it/00-URGENT-PS-P166-v4-live-read-and-deploy-by-0800Z-26Nov.md | open: NOT BEFORE 2026-12-10T06:00Z; 8 Dec: Goalserve tests passed; both scorers returned STOP (no Goalserve hour files matched; no JSON); P152 raw/book inputs absent, zero eligible hours; heartbeat 1,335 in 24h, live=0.  |  |
 | P983 | it/REPLY-2026-12-09-predictfun-capture-run-request.md | waiting: PK arbs code fix. Result 13:02Z (README-1302Z.md; its final CELL-RESTARTS line was lost to a push race): 9/9 tests PASS, preflight FAIL, predict.fun GET /markets HTTP 403 Forbidden with the x-api-key header (sam | 2026-12-09T13:01:02Z STEPS RUNNING P983: p983_pf (no model, run_steps.py) |
-| P138a | it/P-PERP-WKND-recorders-R086.md | done: scratch smoke ALL PASS; PIDs 1173660/1173740; 5/5 cycles each, 0 errors; both requested service unit files MISSING. Report path above; this commit |  |
 | P275 | reviewer/pkarbs/REPLY-2026-12-07-0110Z-mece-no-inplay-restart-request.md | done: IT 2026-12-09T01:59Z backlog pass: superseded by P279 MECE restart on d87b8decd0 with --no-inplay (2026-12-07T11:01Z) and later P904; pk-mm-paper state is tracked in P904 |  |
 | P908 | it/IT-20261209-0848Z-pk-variants-D1-D2 | done 2026-12-09T08:50Z: both STARTED (pk-mm-walk-20261209T082757Z 08:32:57Z, pk-late-p3-d1-20261209T083813Z 08:43:14Z, health PASS; P908d 08:46Z daily timers 00:30/02:10 UTC DONE, health read active NR 0 errs 0); pkarbs  | 2026-12-09T07:58:05Z P908 READ R4 T351 inputs: A2 pack, code base, H1F unit rc 0: ls: cannot access '/root/temp-nodes/code-96094b892': No such file or directory / /mnt/HC_Volume_107257520/reports/TEMP-PF/temp-preflight-20261124T1703Z-f1b160613/pack/grid / / |
 | N12091149a | it/REPLY-2026-12-09-p270-recheck-run-request.md | done: 2026-12-09T12:00Z P981 printed the note (pkarbs P270 recheck + out-of-order audit run request, read only); real row P982 |  |
