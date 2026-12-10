@@ -13,6 +13,8 @@ Why: one IT thread, "Carry on IT handover work", ran nonstop and never handed ov
 5. **Slow overnight** (Nick 7 Dec 01:40Z, card "Also slow overnight"): when Nick is away, do less, not more.
 6. **Read only diffs** (Nick 25 Nov 01:08Z): read only what changed since your last SHA; never re-read or re-derive settled material.
 
+7. **Known-faults gate before any start card** (Nick 10 Dec 2026 00:52:23Z, card "Yes, standing rule"; his words: "why do we have to keep learning the same lessons over and over?"). Every new or cloned cell, in any project, is replayed and run through `reviewer/known-faults/known_faults_check.py` (faults listed in `reviewer/known-faults/KNOWN-FAULTS.md`, copies in trading-test, mfw-clone, pkarbs and `/mnt/project-files/reviewer/`). **No start card without the pasted check output.** FAIL or MISSING on any line blocks the card, except a fault the cell has by its approved design, which the card must name with its measured size. A newly found fault gets a KF row, a check and a planted test in the same commit.
+
 ## What each project must do now
 
 - List every thread running in the project. End any thread that has run more than one job or has been running for hours: have it write its HANDOVER file first, then stop it.
