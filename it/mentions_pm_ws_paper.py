@@ -138,7 +138,7 @@ def universe(sc, state, now):
             if not raw_m.get(m['cond'], {}).get('acceptingOrders') or len(m['toks']) < 2: continue
             q = sc.q_for(hist, e, m); mk.append(dict(cond=m['cond'], label=m['label'], q=q, toks=m['toks'][:2], fee=m['fee']))
             for oi, t in enumerate(m['toks'][:2]): toks[t] = (e['id'], m['cond'], oi)
-        if mk: ev[e['id']] = dict(id=e['id'], slug=x['slug'], fam=e['fam'], t0=t0, T=T, markets=mk, slots=slots(t0, T))
+        if mk: ev[e['id']] = dict(id=e['id'], slug=x['slug'], fam=e['fam'], t0=t0, T=T, markets=mk, slots=slots(t0, T), desc=(x.get('description') or ''))
     return ev, toks
 
 

@@ -20,6 +20,7 @@ def _levels(book, side, n=5):
 class MentionsConfig(StrategyConfig, frozen=True):
     event_json: str        # {id, slug, t0, T, markets: [{cond, label, q, yes_id, no_id}]}
     timer_s: int = 5
+    event_gate: bool = False    # I-57 fix: buy only before the event start (mm_event_time); default False = registered behaviour
     fair_mode: str = 'frozen'   # 'frozen' = the registered rule (live default); 'time_left' = DRAFT FIX for window markets, needs Nick's yes
 
 
@@ -59,8 +60,18 @@ class MentionsStrategy(Strategy):
         for s in go:
             self.done.add(s); self.decide(s, now)
 
+    def gate_ok(self, now):
+        """I-57: True when buys are allowed now. Off = always True. On = only before the parsed event start; sched None = blocked."""
+        if not self.config.event_gate:
+            return True
+        import mm_event_time as E
+        s = self.ev.get('sched')
+        return s is not None and E.gate(E.Schedule(s['kind'], s['start'], None, s['time_known'], ''), now)
+
     def decide(self, slot, now):
         day = int(now // 86400)
+        if not self.gate_ok(now):
+            self.log_rows.append(dict(t=now, slot=slot, action='BLOCKED event-gate')); return
         window = self.config.fair_mode == 'time_left' and M.is_window_event(self.ev.get('slug'))
         for tok, (m, side, fair) in self.ids.items():
             if window:

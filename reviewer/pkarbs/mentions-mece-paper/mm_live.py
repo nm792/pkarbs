@@ -35,6 +35,13 @@ def iid(cond, tok):
     return f'{cond}-{tok}.POLYMARKET'
 
 
+def _sched_json(desc, T):
+    """I-57 event-time gate input: {'start': unix s, 'kind': ..., 'time_known': bool} from the rules text, or None (= gate blocks every buy)."""
+    import mm_event_time as E
+    sc = E.parse_schedule(desc, dt.datetime.fromtimestamp(T, dt.timezone.utc).isoformat())
+    return None if sc is None else dict(start=sc.start, kind=sc.kind, time_known=sc.time_known)
+
+
 def mentions_universe(state, now):
     sc = load_mod('mentions_pm_daily_scorer', os.path.join(ROOT, 'it', 'mentions_pm_daily_scorer.py'))
     wp = load_mod('mentions_pm_ws_paper', os.path.join(ROOT, 'it', 'mentions_pm_ws_paper.py'))
@@ -44,7 +51,7 @@ def mentions_universe(state, now):
         if e['T'] < now:
             continue
         mk = [dict(cond=m['cond'], label=m['label'], q=m['q'], yes_id=iid(m['cond'], m['toks'][0]), no_id=iid(m['cond'], m['toks'][1])) for m in e['markets']]
-        out.append(dict(id=e['id'], slug=e['slug'], t0=e['t0'], T=e['T'], markets=mk))
+        out.append(dict(id=e['id'], slug=e['slug'], t0=e['t0'], T=e['T'], markets=mk, sched=_sched_json(e.get('desc'), e['T'])))
     return out
 
 
@@ -128,6 +135,7 @@ def main(argv):
     ap.add_argument('--mece-hours', type=int, default=72); ap.add_argument('--mece-max', type=int, default=80)
     ap.add_argument('--no-mentions', action='store_true'); ap.add_argument('--no-mece', action='store_true'); ap.add_argument('--preflight', type=int, default=0)
     ap.add_argument('--fair-mode', choices=['frozen', 'time_left'], default='frozen')  # time_left = DRAFT FIX, needs Nick's yes
+    ap.add_argument('--event-gate', action='store_true', help='I-57 fix: mentions buys only BEFORE the event start parsed from the rules text (mm_event_time.py); no parsable start = no buy. Needs Nick approval to deploy')
     ap.add_argument('--depth-walk', action='store_true')  # D2 paper variant (Nick card 7 Dec 05:35:25Z): MECE walks deeper own NO asks; off = parent rule
     # X6 parity (Nick card 7 Dec 05:35:25Z), same flags and defaults as late-leader-paper/ll_live.py; defaults reproduce the earlier behaviour exactly
     ap.add_argument('--wallet-pusd', type=float, default=None, help='Nautilus sandbox starting cash (live design $500); default 100,000 as before')
@@ -170,7 +178,7 @@ def main(argv):
             _k = '%s ms (%s)' % (_r['hold_ms'], _r['source']); _c[_k] = _c.get(_k, 0) + 1
         print(json.dumps(dict(hold_mode='per-market', holds=_c)), flush=True)
     DF, XF = PL.build_factories(insert_latency_ns=a.hold_ms * 1_000_000, net_latency_ns=a.net_ms * 1_000_000, settle_px=SETTLE_PX if SETTLE_PX else None, hold_table=HT)
-    strats = [S.MentionsStrategy(S.MentionsConfig(strategy_id=f'MENTIONS-{i:03d}', event_json=json.dumps(e), fair_mode=a.fair_mode)) for i, e in enumerate(men)] + \
+    strats = [S.MentionsStrategy(S.MentionsConfig(strategy_id=f'MENTIONS-{i:03d}', event_json=json.dumps(e), fair_mode=a.fair_mode, event_gate=a.event_gate)) for i, e in enumerate(men)] + \
              [S.MeceStrategy(S.MeceConfig(strategy_id=f'MECE-{i:03d}', set_json=json.dumps(s), no_inplay=a.no_inplay, depth_walk=a.depth_walk)) for i, s in enumerate(mec)]
     data = dict(POLYMARKET=PolymarketDataClientConfig(instrument_config=PolymarketInstrumentProviderConfig(event_slug_builder='pickoff_live:slugs_for_provider'),
                                                       auto_load_missing_instruments=False))
