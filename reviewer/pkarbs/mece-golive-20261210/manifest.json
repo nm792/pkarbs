@@ -1,0 +1,6 @@
+{"cell":"pk-mm-paper MECE (live paper fills 4-9 Dec, not a replay)","live":false,
+ "price_source":"own_book","settlement_source":"own_outcome",
+ "score_tool_sha":"9dd1456e23","reported_pnl":132.17,
+ "score_keys":["file","strategy_id"],"window_start":"2026-12-04T02:11:00Z",
+ "taker_delay_ms":150,"network_ms":29,"latency_applied_by":"mm_live --hold-ms/--net-ms (9 Dec runs); 250 ms Nautilus insert latency before",
+ "delay_test":false,"live_hours_utc":"all","start_kind":"new","loss_seed":0,"account_seed":0}

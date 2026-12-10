@@ -1,0 +1,39 @@
+known_faults_check kfc-1.0 (10 Dec 2026)  script sha16 468aac08ae49b135
+cell pk-mm-paper MECE (live paper fills 4-9 Dec, not a replay)  types ['mece']  manifest manifest.json
+  input data/mm-20261204-fills-prev-1796414757.csv sha16 4d19e0a3386aa3c6
+  input data/mm-20261204-fills.csv sha16 78d713da096611c9
+  input data/mm-20261205-fills-prev-1796451884.csv sha16 d803943a5c7ff136
+  input data/mm-20261205-fills-prev-1796485127.csv sha16 4587090cde7fecec
+  input data/mm-20261205-fills-prev-1796493087.csv sha16 34c4b3e6dae3f0e9
+  input data/mm-20261205-fills-prev-1796499471.csv sha16 a15fc449b9f9cbcf
+  input data/mm-20261205-fills-prev-1796505366.csv sha16 4a8174ce20b3226d
+  input data/mm-20261205-fills-prev-1796513721.csv sha16 40837be594717443
+  input data/mm-20261205-fills-prev-1796559539.csv sha16 051a06bba9abc46f
+  input data/mm-20261205-fills-prev-1796564816.csv sha16 f78081fb69b72825
+  input data/mm-20261205-fills-prev-1796571701.csv sha16 0e2c2acf0f876a93
+  input data/mm-20261205-fills-prev-1796577552.csv sha16 88301f14833dab77
+  input data/mm-20261205-fills-prev-1796594832.csv sha16 f455359f8d3ed155
+  input data/mm-20261205-fills-prev-1796607288.csv sha16 6bdbc00ad696c9d9
+  input data/mm-20261205-fills.csv sha16 c2b687810db9b5dd
+  input data/mm-20261207-ni-fills.csv sha16 5634e742ed0cd0c5
+  input data/mm-20261209-fills-prev-1796833249.csv sha16 f0c4fe14339142f2
+  input data/mm-20261209-fills.csv sha16 bd85bcdb8d4e613a
+  input dec_4to9.jsonl sha16 64d87dbbc76c2215
+KF-01 N/A     pair cost over $1 on two-sided cells: not this cell type
+KF-02 N/A     one-sided leftovers: not this cell type
+KF-03 MISSING no-bid fills (Nautilus core bid/ask never set): 620 IOC/FOK buys; 0 tokens where every IOC buy got 0 fill; 0 zero-fill buys with own ask <= limit (books not given); manifest nobid_fix=None (state nobid_fix true/false)
+KF-04 FAIL    resting remainder overfill / fill bigger than depth: 41 IOC/FOK orders filled as MAKER (resting remainder); 0 fills above order size; 0 taker buys above shown ask size (no ask_size column)
+KF-05 MISSING worst-case loss guard: present, counted, sized to room: guard_hard=None guard_floor=None guard_in_code_sha=None; realized path seed +0.00 low +0.00 end +0.00; loss_stop events in decisions: 0; bids sized below 0.01-share grid (room-sized): 0 (manifest lacks guard_floor, guard_hard, guard_in_code_sha)
+KF-06 MISSING decision parity, replay vs live code (no substitution): manifest needs replay_code_sha, live_code_sha and substitutions ([] if none)
+KF-07 FAIL    backtest hours vs live entry hours: live entry hours UTC [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]; replay decisions cover 4 days 2026-12-04..2026-12-09, weekdays ['Fri', 'Mon', 'Sat', 'Wed']; live hours with < 1 replay events: [1, 6, 7, 9]
+KF-08 PASS    each token priced from its own asks, settled on its own outcome: manifest price_source=own_book settlement_source=own_outcome; no --books (fill-vs-own-ask not checked)
+KF-09 N/A     SPECI truth rule declared and checked: not this cell type
+KF-10 N/A     Exchange V3 signing for live orders: not this cell type
+KF-11 MISSING duplicate daily-restart units: no --units listing (systemctl list-units of the target host)
+KF-12 PASS    sells scored as buys: 157 SELL fills; score_tool_sha=9dd1456e23; trading cash side-aware -7759.06 vs SELL-as-BUY -10777.01
+KF-13 PASS    restarts merged / double counted in scoring: duplicate non-snapshot position_id rows: 0; orders files 17, strategy ids found in more than one file: 19; score_keys=['file', 'strategy_id']; fills before window_start 2026-12-04T02:11:00Z: 0
+KF-14 PASS    loss seed carried wrong on restart or clone: start_kind=new; loss_seed=0.0 (new/clone count starts at 0)
+KF-15 PASS    latency: 150 ms taker + 29 ms network, actually applied: taker_delay_ms=150.0 network_ms=29.0 latency_applied_by=mm_live --hold-ms/--net-ms (9 Dec runs); 250 ms Nautilus insert latency before
+KF-16 PASS    delay test at a resolution coarser than the delay: no delay claim in this replay
+KF-17 MISSING approved on in-sample days (no fresh out-of-sample window): manifest needs fit_window_end, oos_window_start, oos_window_end (YYYY-MM-DD)
+GATE FAIL (7 of 13 applicable not PASS)

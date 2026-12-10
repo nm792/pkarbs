@@ -1,0 +1,2 @@
+4Dec-9Dec window {'total': 132.17, 'leftover_obs': 197.04, 'fixed_part': -64.87, 'n_leftover_positions': 46, 'p_leftover': 0.04887, 'p_total_gt0': 0.29598, 'sd': 119.29}
+29Nov-9Dec all {'total': 162.82, 'leftover_obs': 223.51, 'fixed_part': -60.69, 'n_leftover_positions': 104, 'p_leftover': 0.03489, 'p_total_gt0': 0.31683, 'sd': 124.96}
