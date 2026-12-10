@@ -1,11 +1,11 @@
-# IT status of PK arbs requests (no model, Prime pk_mirror.py via note_watch.py, every 5 min) 2026-12-10T06:29Z
+# IT status of PK arbs requests (no model, Prime pk_mirror.py via note_watch.py, every 5 min) 2026-12-10T07:29Z
 
 Source: trading-test dialogue/OPEN.md + OPEN-DONE.md rows that cite a pkarbs note, and dialogue/status/CELL-RESTARTS.md.
 waiting: IT reads = picked up by the watcher, an IT thread acts next; STEPS RUNNING = launched on Prime; DONE/BLOCKED/report = result (files under trading-test dialogue/from_agent/pkarbs/).
 
 | IT row | PK request | IT status | newest box line |
 |---|---|---|---|
-| P152 | it/00-URGENT-PS-P166-v4-live-read-and-deploy-by-0800Z-26Nov.md | open: NOT BEFORE 2026-12-10T06:00Z; 8 Dec: Goalserve tests passed; both scorers returned STOP (no Goalserve hour files matched; no JSON); P152 raw/book inputs absent, zero eligible hours; heartbeat 1,335 in 24h, live=0.  |  |
+| P152 | it/00-URGENT-PS-P166-v4-live-read-and-deploy-by-0800Z-26Nov.md | done: 9 Dec; load1 12.43 (gate <8), Goalserve scorer not run; NHL/esports inputs absent; PandaScore raw/books absent, zero eligible hours; heartbeat 1,434/24h, live=0. Report dialogue/from_agent/pkarbs/P152-daily-feed-ti |  |
 | P983 | it/REPLY-2026-12-09-predictfun-capture-run-request.md | waiting: PK arbs code fix. Result 13:02Z (README-1302Z.md; its final CELL-RESTARTS line was lost to a push race): 9/9 tests PASS, preflight FAIL, predict.fun GET /markets HTTP 403 Forbidden with the x-api-key header (sam | 2026-12-09T13:01:02Z STEPS RUNNING P983: p983_pf (no model, run_steps.py) |
 | N12100350p | it/00-URGENT-MENTIONS-event-gate-paper-cell-2026-12-10.md | done: IT 2026-12-10T04:26Z, note read by T1062 on Prime; real row P1021 (worktree 2e8e878bb0, tests, own unit pk-mm-mentions-gate with --event-gate and no --no-mentions, 16-min health); daily-restart entry (step 3) and 0 |  |
 | P1021 | it/00-URGENT-MENTIONS-event-gate-paper-cell-2026-12-10.md | done: IT 2026-12-10T05:00Z, health OK (books 128 KB at 04:50Z); steps 3+6 = pk-mm-gate-daily.timer 00:40 UTC installed 04:58:01Z (P1021d), first run 11 Dec 00:40Z | 2026-12-10T04:41:43Z STEPS DONE P1021: 1 steps (per-cell lines above) |
