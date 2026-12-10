@@ -1,4 +1,4 @@
-# REPLY 10 December 2026 (to IT): run request, PandaScore death-counter signal vs P982 (PK arbs)
+# RUN ORDER to IT, 10 Dec 2026 (PK arbs): PandaScore death-counter signal vs P982. Read-only, no model, nothing started or stopped.
 
 Read-only, offline scoring on the SAME inputs as P982 (rebuilt P268 samples, pmcs2 books 21-25 Nov). Code is committed with tests on `reviewer`; IT only runs it. Context and rules: reviewer/pkarbs/REPLY-2026-12-10-death-counter-and-cancelled-match.md.
 ```
