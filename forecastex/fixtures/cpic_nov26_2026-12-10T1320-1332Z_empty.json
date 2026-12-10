@@ -1,0 +1,3 @@
+{"source":"IBKR connector get_price_snapshot, 12 core-CPI contracts (strikes 2.6-3.1 YES+NO), hand-run at 13:20:30Z, 13:27:30Z, 13:31:50Z on 2026-12-10; identical result each time: bid-ask {} on all 12; last trade ts 1796905282 (=12:21:22Z) on strikes 2.9 only",
+ "event":"CPIC Nov'26, release 13:30Z",
+ "strikes":{"2.6":{"yes":{},"no":{}},"2.7":{"yes":{},"no":{}},"2.8":{"yes":{},"no":{}},"2.9":{"yes":{},"no":{}},"3.0":{"yes":{},"no":{}},"3.1":{"yes":{},"no":{}}}}

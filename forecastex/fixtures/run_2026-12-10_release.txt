@@ -1,0 +1,13 @@
+# PM books 2026-12-10T13:31Z; semantics=>X; pm_rate=0.0
+2.6 {'dir': 'A_fxYES+pm<=X', 'net': None, 'size': 0, 'why': 'missing ask'}
+2.6 {'dir': 'B_fxNO+pm>X', 'net': None, 'size': 0, 'why': 'missing ask'}
+2.7 {'dir': 'A_fxYES+pm<=X', 'net': None, 'size': 0, 'why': 'missing ask'}
+2.7 {'dir': 'B_fxNO+pm>X', 'net': None, 'size': 0, 'why': 'missing ask'}
+2.8 {'dir': 'A_fxYES+pm<=X', 'net': None, 'size': 0, 'why': 'missing ask'}
+2.8 {'dir': 'B_fxNO+pm>X', 'net': None, 'size': 0, 'why': 'missing ask'}
+2.9 {'dir': 'A_fxYES+pm<=X', 'net': None, 'size': 0, 'why': 'missing ask'}
+2.9 {'dir': 'B_fxNO+pm>X', 'net': None, 'size': 0, 'why': 'missing ask'}
+3.0 {'dir': 'A_fxYES+pm<=X', 'net': None, 'size': 0, 'why': 'missing ask'}
+3.0 {'dir': 'B_fxNO+pm>X', 'net': None, 'size': 0, 'why': 'missing ask'}
+3.1 {'dir': 'A_fxYES+pm<=X', 'net': None, 'size': 0, 'why': 'missing ask'}
+3.1 {'dir': 'B_fxNO+pm>X', 'net': None, 'size': 0, 'why': 'missing ask'}
