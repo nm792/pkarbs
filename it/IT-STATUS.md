@@ -1,4 +1,4 @@
-# IT status of PK arbs requests (no model, Prime pk_mirror.py via note_watch.py, every 5 min) 2026-12-11T05:54Z
+# IT status of PK arbs requests (no model, Prime pk_mirror.py via note_watch.py, every 5 min) 2026-12-11T05:59Z
 
 Source: trading-test dialogue/OPEN.md + OPEN-DONE.md rows that cite a pkarbs note, and dialogue/status/CELL-RESTARTS.md.
 waiting: IT reads = picked up by the watcher, an IT thread acts next; STEPS RUNNING = launched on Prime; DONE/BLOCKED/report = result (files under trading-test dialogue/from_agent/pkarbs/).
@@ -6,7 +6,7 @@ waiting: IT reads = picked up by the watcher, an IT thread acts next; STEPS RUNN
 | IT row | PK request | IT status | newest box line |
 |---|---|---|---|
 | P983 | it/REPLY-2026-12-09-predictfun-capture-run-request.md | waiting: PK arbs code fix. Result 13:02Z (README-1302Z.md; its final CELL-RESTARTS line was lost to a push race): 9/9 tests PASS, preflight FAIL, predict.fun GET /markets HTTP 403 Forbidden with the x-api-key header (sam |  |
-| P1022 | it/00-RUN-ORDER-PS-death-signal-2026-12-10.md | waiting: IT relaunched 2026-12-11T05:50Z as run_request P1022-20261211T0550Z (Prime MemAvailable 8447 MB at 05:41Z; mem_gate decides; IT closes on the STEPS DONE line) (earlier: STEPS BLOCKED 2026-12-10T06:28:17Z step 1: | 2026-12-11T05:49:36Z STEPS BLOCKED P1022 step 1 p1022_death rc 1: 0 BLOCKED (capacity): mem_gate refused the 6500M run; nothing run, retry when Prime has room; later steps not run |
+| P1022 | it/00-RUN-ORDER-PS-death-signal-2026-12-10.md | waiting: queued by itself via held_run (run_request P1022-20261211T0558Z, Nick card 05:55Z 'Wait for room'): starts when Prime MemAvailable >= 9800 MB, waits up to 24 h, then IT closes on the STEPS DONE line; no unit sto | 2026-12-11T05:57:09Z GATE WAITING P1022 until 2026-12-12T05:57:09Z: p1022_death on Prime needs CPU busy <= 80 pct over 300 s and 9800 MB free RAM, one held job at a time on Prime (held_run queue, no model) |
 | P1031 | it/00-RUN-ORDER-PS-capture-v5-swap-when-idle-2026-12-10.md | waiting: IT live session (routed by IT check 10:05Z; not yet picked up, note_watch.py does not read pkarbs it/) |  |
 | P1032 | it/00-RUN-ORDER-WATCH-DIGEST-cron-on-Prime-2026-12-10.md | waiting: IT live session (routed by IT check 10:05Z) |  |
 | P275 | reviewer/pkarbs/REPLY-2026-12-07-0110Z-mece-no-inplay-restart-request.md | done: IT 2026-12-09T01:59Z backlog pass: superseded by P279 MECE restart on d87b8decd0 with --no-inplay (2026-12-07T11:01Z) and later P904; pk-mm-paper state is tracked in P904 |  |
