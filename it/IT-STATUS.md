@@ -1,4 +1,4 @@
-# IT status of PK arbs requests (no model, Prime pk_mirror.py via note_watch.py, every 5 min) 2026-12-11T10:39Z
+# IT status of PK arbs requests (no model, Prime pk_mirror.py via note_watch.py, every 5 min) 2026-12-12T02:04Z
 
 Source: trading-test dialogue/OPEN.md + OPEN-DONE.md rows that cite a pkarbs note, and dialogue/status/CELL-RESTARTS.md.
 waiting: IT reads = picked up by the watcher, an IT thread acts next; STEPS RUNNING = launched on Prime; DONE/BLOCKED/report = result (files under trading-test dialogue/from_agent/pkarbs/).
@@ -9,7 +9,6 @@ waiting: IT reads = picked up by the watcher, an IT thread acts next; STEPS RUNN
 | P1022 | it/00-RUN-ORDER-PS-death-signal-2026-12-10.md | waiting: queued by itself via held_run (run_request P1022-20261211T0558Z, Nick card 05:55Z 'Wait for room'): starts when Prime MemAvailable >= 9800 MB, waits up to 24 h, then IT closes on the STEPS DONE line; no unit sto | 2026-12-11T05:57:09Z GATE WAITING P1022 until 2026-12-12T05:57:09Z: p1022_death on Prime needs CPU busy <= 80 pct over 300 s and 9800 MB free RAM, one held job at a time on Prime (held_run queue, no model) |
 | P1031 | it/00-RUN-ORDER-PS-capture-v5-swap-when-idle-2026-12-10.md | waiting: IT live session (routed by IT check 10:05Z; not yet picked up, note_watch.py does not read pkarbs it/) |  |
 | P1032 | it/00-RUN-ORDER-WATCH-DIGEST-cron-on-Prime-2026-12-10.md | waiting: IT live session (routed by IT check 10:05Z) |  |
-| P275 | reviewer/pkarbs/REPLY-2026-12-07-0110Z-mece-no-inplay-restart-request.md | done: IT 2026-12-09T01:59Z backlog pass: superseded by P279 MECE restart on d87b8decd0 with --no-inplay (2026-12-07T11:01Z) and later P904; pk-mm-paper state is tracked in P904 |  |
 | P908 | it/IT-20261209-0848Z-pk-variants-D1-D2 | done 2026-12-09T08:50Z: both STARTED (pk-mm-walk-20261209T082757Z 08:32:57Z, pk-late-p3-d1-20261209T083813Z 08:43:14Z, health PASS; P908d 08:46Z daily timers 00:30/02:10 UTC DONE, health read active NR 0 errs 0); pkarbs  |  |
 | N12091149a | it/REPLY-2026-12-09-p270-recheck-run-request.md | done: 2026-12-09T12:00Z P981 printed the note (pkarbs P270 recheck + out-of-order audit run request, read only); real row P982 |  |
 | P982 | it/REPLY-2026-12-09-p270-recheck-run-request.md | done: 2026-12-09T14:39:38Z run 7 DONE (inputs rebuilt IDENTICAL to P268 in pkarbs/scratch/p982; recheck ran on a lean grouped copy proven identical on a 14-match subset, 6500M cap, peak 4.1G; ooo audit + tour map done);  |  |
