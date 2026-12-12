@@ -1,4 +1,4 @@
-# IT status of PK arbs requests (no model, Prime pk_mirror.py via note_watch.py, every 5 min) 2026-12-12T12:59Z
+# IT status of PK arbs requests (no model, Prime pk_mirror.py via note_watch.py, every 5 min) 2026-12-12T14:44Z
 
 Source: trading-test dialogue/OPEN.md + OPEN-DONE.md rows that cite a pkarbs note, and dialogue/status/CELL-RESTARTS.md.
 waiting: IT reads = picked up by the watcher, an IT thread acts next; STEPS RUNNING = launched on Prime; DONE/BLOCKED/report = result (files under trading-test dialogue/from_agent/pkarbs/).
@@ -9,7 +9,6 @@ waiting: IT reads = picked up by the watcher, an IT thread acts next; STEPS RUNN
 | P1022 | it/00-RUN-ORDER-PS-death-signal-2026-12-10.md | waiting: held_run EXPIRED 2026-12-12T06:02:40Z, Prime gate never passed in 24 h (MemAvailable 6308 MB vs 9800 min; CELL-RESTARTS.md); nothing started; requeue needs the PK project or Nick (IT check 09:57Z) | 2026-12-12T06:03:03Z STEPS DONE P1022: 1 steps (per-cell lines above) |
 | P1031 | it/00-RUN-ORDER-PS-capture-v5-swap-when-idle-2026-12-10.md | waiting: IT live session (routed by IT check 10:05Z; not yet picked up, note_watch.py does not read pkarbs it/) |  |
 | P1032 | it/00-RUN-ORDER-WATCH-DIGEST-cron-on-Prime-2026-12-10.md | waiting: IT live session (routed by IT check 10:05Z) |  |
-| P982 | it/REPLY-2026-12-09-p270-recheck-run-request.md | done: 2026-12-09T14:39:38Z run 7 DONE (inputs rebuilt IDENTICAL to P268 in pkarbs/scratch/p982; recheck ran on a lean grouped copy proven identical on a 14-match subset, 6500M cap, peak 4.1G; ooo audit + tour map done);  |  |
 | N12100350p | it/00-URGENT-MENTIONS-event-gate-paper-cell-2026-12-10.md | done: IT 2026-12-10T04:26Z, note read by T1062 on Prime; real row P1021 (worktree 2e8e878bb0, tests, own unit pk-mm-mentions-gate with --event-gate and no --no-mentions, 16-min health); daily-restart entry (step 3) and 0 |  |
 | P1021 | it/00-URGENT-MENTIONS-event-gate-paper-cell-2026-12-10.md | done: IT 2026-12-10T05:00Z, health OK (books 128 KB at 04:50Z); steps 3+6 = pk-mm-gate-daily.timer 00:40 UTC installed 04:58:01Z (P1021d), first run 11 Dec 00:40Z |  |
 | N12100554a | it/REPLY-2026-12-10-death-signal-run-request.md | done: IT 2026-12-10T06:46Z, same ask (PK death-counter run order it/00-RUN-ORDER-PS-death-signal-2026-12-10.md, code 5f01b1ee29); real row P1022 opened (tool p1022_death.py: tests, probe first, STOP if with_deaths 0, the |  |
