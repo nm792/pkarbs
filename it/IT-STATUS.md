@@ -1,4 +1,4 @@
-# IT status of PK arbs requests (no model, Prime pk_mirror.py via note_watch.py, every 5 min) 2026-12-13T04:29Z
+# IT status of PK arbs requests (no model, Prime pk_mirror.py via note_watch.py, every 5 min) 2026-12-13T05:04Z
 
 Source: trading-test dialogue/OPEN.md + OPEN-DONE.md rows that cite a pkarbs note, and dialogue/status/CELL-RESTARTS.md.
 waiting: IT reads = picked up by the watcher, an IT thread acts next; STEPS RUNNING = launched on Prime; DONE/BLOCKED/report = result (files under trading-test dialogue/from_agent/pkarbs/).
@@ -9,6 +9,5 @@ waiting: IT reads = picked up by the watcher, an IT thread acts next; STEPS RUNN
 | P1022 | it/00-RUN-ORDER-PS-death-signal-2026-12-10.md | waiting: held_run EXPIRED 2026-12-12T06:02:40Z, Prime gate never passed in 24 h (MemAvailable 6308 MB vs 9800 min; CELL-RESTARTS.md); nothing started; requeue needs the PK project or Nick (IT check 09:57Z) | 2026-12-12T06:03:03Z STEPS DONE P1022: 1 steps (per-cell lines above) |
 | P1031 | it/00-RUN-ORDER-PS-capture-v5-swap-when-idle-2026-12-10.md | waiting: IT live session (routed by IT check 10:05Z; not yet picked up, note_watch.py does not read pkarbs it/) |  |
 | P1032 | it/00-RUN-ORDER-WATCH-DIGEST-cron-on-Prime-2026-12-10.md | waiting: IT live session (routed by IT check 10:05Z) |  |
-| P1021 | it/00-URGENT-MENTIONS-event-gate-paper-cell-2026-12-10.md | done: IT 2026-12-10T05:00Z, health OK (books 128 KB at 04:50Z); steps 3+6 = pk-mm-gate-daily.timer 00:40 UTC installed 04:58:01Z (P1021d), first run 11 Dec 00:40Z |  |
 | N12100554a | it/REPLY-2026-12-10-death-signal-run-request.md | done: IT 2026-12-10T06:46Z, same ask (PK death-counter run order it/00-RUN-ORDER-PS-death-signal-2026-12-10.md, code 5f01b1ee29); real row P1022 opened (tool p1022_death.py: tests, probe first, STOP if with_deaths 0, the |  |
 | N12100559a | reviewer/pkarbs/REPLY-2026-12-10-open-row-request-death-signal.md | done: IT 2026-12-10T06:46Z, same ask (PK death-counter run order it/00-RUN-ORDER-PS-death-signal-2026-12-10.md, code 5f01b1ee29); real row P1022 opened (tool p1022_death.py: tests, probe first, STOP if with_deaths 0, the |  |
