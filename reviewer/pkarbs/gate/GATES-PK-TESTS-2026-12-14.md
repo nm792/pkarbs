@@ -1,6 +1,6 @@
 # PK test gates and the earnings-beat lessons (14 Dec 2026)
 
-Authority: Nick, 14 Dec 14:04Z via Duet: "Drop it" and "but FFS let's learn from it". Gates are STANDING for every PK test before it reaches Nick or IT. Register: findings/pk.md (PK-001 to PK-008).
+Authority: Nick, 14 Dec 14:04Z via Duet: "Drop it" and "but FFS let's learn from it". Gates are STANDING for every PK test before it reaches Nick or IT. Register: findings/pk.md (PK-001 to PK-009). Amended 14 Dec (spec-entry rule, section 5; Nick via Duet: yes, all projects).
 
 ## 1. What went wrong (earnings-beat line, 25 Nov to 14 Dec)
 a. **Entry used the outcome (25 Nov).** The screen entered 30 min before J, where J is the first trade after which the price stays at or above 97c or at or below 3c. The entry was defined from the result: +58.7% per $ on 278 trades is INVALID (PK-001; rework-20261205/README.md section 1).
@@ -30,3 +30,23 @@ Figures: unit and sample size stated; "$" = paper dollars, "set" = one MECE bask
 **Reading:** no live line has a proven edge. All three pass G1 and mostly G2 by design; all three fail G3 (not enough settled events yet). G4 was the weak gate; the register now exists. The macro pickoff is the only line where one more release changes the picture cheaply (jobs 8 Jan).
 
 Confidence 7/10 for this file. Raised to 9 by: the source file for PK-004 (the 9 Dec ask check), a re-read of the macro and mentions entry code (I read the strategy rows and results, not the code today), and IT's count of settled recorded earnings markets (PK-005). Items mutually exclusive by line and gate; the list covers the three lines named, not late-WTI/P3 or perps.
+
+## 5. Spec-entry rule (added 14 Dec 2026; Nick via Duet, "yes, all projects")
+**Rule.** Every spec for IT opens with the four gates answered, in the header below. **IT refuses any spec whose header is missing or has an unanswered gate** (IT replies "REFUSED: gate header incomplete" in its status row; no run, no capture). Gate 3 must state the recorded-data count (number of qualifying markets or trades, from named files) against the minimum.
+**Reviewer check.** Before any spec runs, the Reviewer checks gates 1 and 2 (no look-ahead; executable price with fees and depth) on the spec and its code, and writes PASS or FAIL in a REVIEW or SIGNOFF file in reviewer/. A spec without that Reviewer line does not run.
+**Scope.** All projects. This file is PK's copy; the other projects adopt the same header in their own gate files.
+
+### Spec header template (paste at the top of every spec; all four lines required)
+```
+SPEC GATE HEADER  (spec id: ______  date: ______  author: ______)
+G1 No future info. Entry rule is a function of data timestamped <= entry time only. Rule in one line: ______
+   Planted check (shuffled outcomes must not win): file ______ commit ______  Result: ______
+G2 Executable price. Own-token ask, taker fee (feeSchedule), depth walked at $200/trade, $2,000/day cap, market delay ______ s.
+   Scorer file ______ commit ______.  Any last-trade figure labelled "SCREEN, not executable".
+G3 Recorded-data count. Qualifying markets/trades: ____ (unit: ______) from files ______, counted by ______ (commit ______).
+   Minimum: ____ (default 100 trades or 30 events).  Count >= minimum? YES / NO (if NO, do not file).
+G4 Register and documents. Register entries read: PK-___ ... Supersedes: ______ (or "none").
+   Documents to update in the same commit: ______
+Confidence 0-10: __   Units and sample size on every figure: yes
+```
+Reviewer line (added by Reviewer, not the author): `G1 PASS/FAIL, G2 PASS/FAIL, checked at commit ______ on ______`.
