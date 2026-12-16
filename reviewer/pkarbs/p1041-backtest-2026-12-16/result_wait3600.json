@@ -1,0 +1,3922 @@
+{
+ "universe": {
+  "markets_resolved": 1610,
+  "with_any_yes_buy": 1609,
+  "end_range": [
+   "2025-09-29",
+   "2026-12-02"
+  ]
+ },
+ "D-1 20Z | real": {
+  "entries": 483,
+  "bands": {
+   "rule 0.03-0.50": {
+    "all": {
+     "n": 59,
+     "wins": 22,
+     "mean_price": 0.3028,
+     "pct_per_dollar": 4.63,
+     "usd_per_trade": -2.41,
+     "usd_total": -142.46,
+     "cost_total": 1287.27,
+     "median_size_usd": 5.43,
+     "median_first_fill_usd": 3.4,
+     "median_delay_min": 32.5,
+     "period": [
+      "2025-10-20",
+      "2026-11-11"
+     ],
+     "ci95_pct_per_dollar": [
+      -32.7,
+      42.29
+     ],
+     "mc2_p": 0.39475
+    },
+    "early": {
+     "n": 29,
+     "wins": 11,
+     "mean_price": 0.3321,
+     "pct_per_dollar": 3.43,
+     "usd_per_trade": -9.27,
+     "usd_total": -268.88,
+     "cost_total": 950.92,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 4.3,
+     "median_delay_min": 29.4,
+     "period": [
+      "2025-10-20",
+      "2026-02-23"
+     ],
+     "ci95_pct_per_dollar": [
+      -44.49,
+      54.11
+     ],
+     "mc2_p": 0.44075
+    },
+    "later": {
+     "n": 30,
+     "wins": 11,
+     "mean_price": 0.2745,
+     "pct_per_dollar": 5.78,
+     "usd_per_trade": 4.21,
+     "usd_total": 126.42,
+     "cost_total": 336.35,
+     "median_size_usd": 4.02,
+     "median_first_fill_usd": 2.74,
+     "median_delay_min": 35.1,
+     "period": [
+      "2026-02-23",
+      "2026-11-11"
+     ],
+     "ci95_pct_per_dollar": [
+      -42.83,
+      63.83
+     ],
+     "mc2_p": 0.40245
+    },
+    "screen_same_markets": {
+     "n": 59,
+     "mean_screen_price": 0.2961,
+     "mean_entry_price": 0.3028,
+     "entry_minus_screen_c": 0.67
+    },
+    "split_date": "2026-02-23"
+   },
+   "0.03-0.20": {
+    "all": {
+     "n": 11,
+     "wins": 1,
+     "mean_price": 0.1299,
+     "pct_per_dollar": -52.56,
+     "usd_per_trade": -7.98,
+     "usd_total": -87.76,
+     "cost_total": 139.94,
+     "median_size_usd": 3.99,
+     "median_first_fill_usd": 3.0,
+     "median_delay_min": 33.4,
+     "period": [
+      "2026-02-11",
+      "2026-11-11"
+     ],
+     "ci95_pct_per_dollar": [
+      -100.66,
+      43.3
+     ]
+    },
+    "early": {
+     "n": 5,
+     "wins": 0,
+     "mean_price": 0.1492,
+     "pct_per_dollar": -100.0,
+     "usd_per_trade": -21.69,
+     "usd_total": -108.46,
+     "cost_total": 108.46,
+     "median_size_usd": 3.99,
+     "median_first_fill_usd": 1.0,
+     "median_delay_min": 20.5,
+     "period": [
+      "2026-02-11",
+      "2026-04-13"
+     ],
+     "ci95_pct_per_dollar": [
+      -100.0,
+      -100.0
+     ]
+    },
+    "later": {
+     "n": 6,
+     "wins": 1,
+     "mean_price": 0.1137,
+     "pct_per_dollar": -13.03,
+     "usd_per_trade": 3.45,
+     "usd_total": 20.7,
+     "cost_total": 31.48,
+     "median_size_usd": 4.51,
+     "median_first_fill_usd": 3.97,
+     "median_delay_min": 36.2,
+     "period": [
+      "2026-04-21",
+      "2026-11-11"
+     ],
+     "ci95_pct_per_dollar": [
+      -100.92,
+      162.71
+     ]
+    }
+   },
+   "0.20-0.35": {
+    "all": {
+     "n": 26,
+     "wins": 7,
+     "mean_price": 0.2739,
+     "pct_per_dollar": -8.36,
+     "usd_per_trade": -18.26,
+     "usd_total": -474.78,
+     "cost_total": 684.19,
+     "median_size_usd": 11.38,
+     "median_first_fill_usd": 5.41,
+     "median_delay_min": 29.9,
+     "period": [
+      "2025-10-28",
+      "2026-11-09"
+     ],
+     "ci95_pct_per_dollar": [
+      -63.78,
+      52.11
+     ]
+    },
+    "early": {
+     "n": 13,
+     "wins": 4,
+     "mean_price": 0.2673,
+     "pct_per_dollar": 4.94,
+     "usd_per_trade": -32.65,
+     "usd_total": -424.42,
+     "cost_total": 566.23,
+     "median_size_usd": 25.0,
+     "median_first_fill_usd": 10.0,
+     "median_delay_min": 25.1,
+     "period": [
+      "2025-10-28",
+      "2026-02-10"
+     ],
+     "ci95_pct_per_dollar": [
+      -75.96,
+      98.05
+     ]
+    },
+    "later": {
+     "n": 13,
+     "wins": 3,
+     "mean_price": 0.2806,
+     "pct_per_dollar": -21.67,
+     "usd_per_trade": -3.87,
+     "usd_total": -50.36,
+     "cost_total": 117.96,
+     "median_size_usd": 2.49,
+     "median_first_fill_usd": 2.49,
+     "median_delay_min": 33.2,
+     "period": [
+      "2026-02-11",
+      "2026-11-09"
+     ],
+     "ci95_pct_per_dollar": [
+      -100.27,
+      66.54
+     ]
+    }
+   },
+   "0.35-0.50": {
+    "all": {
+     "n": 22,
+     "wins": 14,
+     "mean_price": 0.4235,
+     "pct_per_dollar": 48.57,
+     "usd_per_trade": 19.09,
+     "usd_total": 420.09,
+     "cost_total": 463.14,
+     "median_size_usd": 4.02,
+     "median_first_fill_usd": 2.05,
+     "median_delay_min": 37.5,
+     "period": [
+      "2025-10-20",
+      "2026-11-03"
+     ],
+     "ci95_pct_per_dollar": [
+      -0.8,
+      96.35
+     ]
+    },
+    "early": {
+     "n": 11,
+     "wins": 5,
+     "mean_price": 0.428,
+     "pct_per_dollar": 4.29,
+     "usd_per_trade": 21.75,
+     "usd_total": 239.3,
+     "cost_total": 288.44,
+     "median_size_usd": 5.3,
+     "median_first_fill_usd": 4.3,
+     "median_delay_min": 29.9,
+     "period": [
+      "2025-10-20",
+      "2026-02-18"
+     ],
+     "ci95_pct_per_dollar": [
+      -59.16,
+      69.87
+     ]
+    },
+    "later": {
+     "n": 11,
+     "wins": 9,
+     "mean_price": 0.4189,
+     "pct_per_dollar": 92.85,
+     "usd_per_trade": 16.44,
+     "usd_total": 180.79,
+     "cost_total": 174.7,
+     "median_size_usd": 4.0,
+     "median_first_fill_usd": 2.0,
+     "median_delay_min": 48.0,
+     "period": [
+      "2026-02-18",
+      "2026-11-03"
+     ],
+     "ci95_pct_per_dollar": [
+      32.24,
+      141.05
+     ]
+    }
+   },
+   "0.50-0.80": {
+    "all": {
+     "n": 118,
+     "wins": 81,
+     "mean_price": 0.6879,
+     "pct_per_dollar": 0.08,
+     "usd_per_trade": 5.18,
+     "usd_total": 611.1,
+     "cost_total": 5737.39,
+     "median_size_usd": 19.24,
+     "median_first_fill_usd": 10.88,
+     "median_delay_min": 20.0,
+     "period": [
+      "2025-10-20",
+      "2026-11-17"
+     ],
+     "ci95_pct_per_dollar": [
+      -12.12,
+      12.54
+     ]
+    },
+    "early": {
+     "n": 59,
+     "wins": 42,
+     "mean_price": 0.6917,
+     "pct_per_dollar": 3.26,
+     "usd_per_trade": 6.56,
+     "usd_total": 386.98,
+     "cost_total": 3034.66,
+     "median_size_usd": 22.0,
+     "median_first_fill_usd": 17.64,
+     "median_delay_min": 20.1,
+     "period": [
+      "2025-10-20",
+      "2026-02-09"
+     ],
+     "ci95_pct_per_dollar": [
+      -14.65,
+      20.45
+     ]
+    },
+    "later": {
+     "n": 59,
+     "wins": 39,
+     "mean_price": 0.6841,
+     "pct_per_dollar": -3.1,
+     "usd_per_trade": 3.8,
+     "usd_total": 224.12,
+     "cost_total": 2702.72,
+     "median_size_usd": 11.34,
+     "median_first_fill_usd": 8.17,
+     "median_delay_min": 19.9,
+     "period": [
+      "2026-02-09",
+      "2026-11-17"
+     ],
+     "ci95_pct_per_dollar": [
+      -20.44,
+      15.38
+     ]
+    }
+   },
+   "0.80-0.97": {
+    "all": {
+     "n": 296,
+     "wins": 264,
+     "mean_price": 0.8903,
+     "pct_per_dollar": 0.28,
+     "usd_per_trade": 1.5,
+     "usd_total": 445.25,
+     "cost_total": 17837.65,
+     "median_size_usd": 27.18,
+     "median_first_fill_usd": 10.0,
+     "median_delay_min": 20.0,
+     "period": [
+      "2025-10-16",
+      "2026-11-16"
+     ],
+     "ci95_pct_per_dollar": [
+      -3.83,
+      4.25
+     ]
+    },
+    "early": {
+     "n": 148,
+     "wins": 134,
+     "mean_price": 0.8818,
+     "pct_per_dollar": 2.87,
+     "usd_per_trade": 2.52,
+     "usd_total": 372.25,
+     "cost_total": 10993.77,
+     "median_size_usd": 46.3,
+     "median_first_fill_usd": 13.8,
+     "median_delay_min": 18.9,
+     "period": [
+      "2025-10-16",
+      "2026-02-03"
+     ],
+     "ci95_pct_per_dollar": [
+      -2.89,
+      7.99
+     ]
+    },
+    "later": {
+     "n": 148,
+     "wins": 130,
+     "mean_price": 0.8989,
+     "pct_per_dollar": -2.31,
+     "usd_per_trade": 0.49,
+     "usd_total": 73.0,
+     "cost_total": 6843.88,
+     "median_size_usd": 10.02,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 20.3,
+     "period": [
+      "2026-02-04",
+      "2026-11-16"
+     ],
+     "ci95_pct_per_dollar": [
+      -8.12,
+      3.38
+     ]
+    }
+   },
+   "all 0.03-0.97": {
+    "all": {
+     "n": 473,
+     "wins": 367,
+     "mean_price": 0.7666,
+     "pct_per_dollar": 0.77,
+     "usd_per_trade": 1.93,
+     "usd_total": 913.9,
+     "cost_total": 24862.31,
+     "median_size_usd": 20.0,
+     "median_first_fill_usd": 9.29,
+     "median_delay_min": 20.9,
+     "period": [
+      "2025-10-16",
+      "2026-11-17"
+     ],
+     "ci95_pct_per_dollar": [
+      -5.02,
+      6.87
+     ]
+    },
+    "early": {
+     "n": 236,
+     "wins": 192,
+     "mean_price": 0.7855,
+     "pct_per_dollar": 4.15,
+     "usd_per_trade": 3.28,
+     "usd_total": 775.07,
+     "cost_total": 15146.35,
+     "median_size_usd": 37.49,
+     "median_first_fill_usd": 11.14,
+     "median_delay_min": 19.4,
+     "period": [
+      "2025-10-16",
+      "2026-02-09"
+     ],
+     "ci95_pct_per_dollar": [
+      -3.69,
+      11.87
+     ]
+    },
+    "later": {
+     "n": 237,
+     "wins": 175,
+     "mean_price": 0.7477,
+     "pct_per_dollar": -2.59,
+     "usd_per_trade": 0.59,
+     "usd_total": 138.83,
+     "cost_total": 9715.96,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 5.58,
+     "median_delay_min": 21.6,
+     "period": [
+      "2026-02-09",
+      "2026-11-17"
+     ],
+     "ci95_pct_per_dollar": [
+      -11.91,
+      6.87
+     ]
+    }
+   }
+  }
+ },
+ "D-1 20Z | placebo_day_before": {
+  "entries": 263,
+  "bands": {
+   "rule 0.03-0.50": {
+    "all": {
+     "n": 28,
+     "wins": 7,
+     "mean_price": 0.332,
+     "pct_per_dollar": -33.26,
+     "usd_per_trade": -19.14,
+     "usd_total": -536.03,
+     "cost_total": 671.52,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 10.0,
+     "median_delay_min": 28.1,
+     "period": [
+      "2025-10-20",
+      "2026-11-15"
+     ]
+    },
+    "early": {
+     "n": 14,
+     "wins": 5,
+     "mean_price": 0.3552,
+     "pct_per_dollar": 0.22,
+     "usd_per_trade": -3.53,
+     "usd_total": -49.45,
+     "cost_total": 172.52,
+     "median_size_usd": 9.9,
+     "median_first_fill_usd": 9.9,
+     "median_delay_min": 36.9,
+     "period": [
+      "2025-10-20",
+      "2026-02-10"
+     ]
+    },
+    "later": {
+     "n": 14,
+     "wins": 2,
+     "mean_price": 0.3089,
+     "pct_per_dollar": -66.74,
+     "usd_per_trade": -34.76,
+     "usd_total": -486.58,
+     "cost_total": 499.0,
+     "median_size_usd": 12.35,
+     "median_first_fill_usd": 12.35,
+     "median_delay_min": 22.0,
+     "period": [
+      "2026-02-15",
+      "2026-11-15"
+     ]
+    }
+   },
+   "0.03-0.20": {
+    "all": {
+     "n": 4,
+     "wins": 0,
+     "mean_price": 0.1278,
+     "pct_per_dollar": -100.21,
+     "usd_per_trade": -9.59,
+     "usd_total": -38.36,
+     "cost_total": 38.12,
+     "median_size_usd": 4.46,
+     "median_first_fill_usd": 3.12,
+     "median_delay_min": 20.9,
+     "period": [
+      "2025-11-10",
+      "2026-06-07"
+     ]
+    },
+    "early": {
+     "n": 2,
+     "wins": 0,
+     "mean_price": 0.1,
+     "pct_per_dollar": -100.0,
+     "usd_per_trade": -3.39,
+     "usd_total": -6.78,
+     "cost_total": 6.78,
+     "median_size_usd": 3.39,
+     "median_first_fill_usd": 1.56,
+     "median_delay_min": 7.1,
+     "period": [
+      "2025-11-10",
+      "2026-02-15"
+     ]
+    },
+    "later": {
+     "n": 2,
+     "wins": 0,
+     "mean_price": 0.1556,
+     "pct_per_dollar": -100.43,
+     "usd_per_trade": -15.79,
+     "usd_total": -31.57,
+     "cost_total": 31.34,
+     "median_size_usd": 15.67,
+     "median_first_fill_usd": 15.67,
+     "median_delay_min": 42.6,
+     "period": [
+      "2026-02-16",
+      "2026-06-07"
+     ]
+    }
+   },
+   "0.20-0.35": {
+    "all": {
+     "n": 10,
+     "wins": 2,
+     "mean_price": 0.2767,
+     "pct_per_dollar": -27.47,
+     "usd_per_trade": -33.72,
+     "usd_total": -337.17,
+     "cost_total": 381.88,
+     "median_size_usd": 12.35,
+     "median_first_fill_usd": 12.35,
+     "median_delay_min": 24.0,
+     "period": [
+      "2025-11-08",
+      "2026-11-02"
+     ]
+    },
+    "early": {
+     "n": 5,
+     "wins": 2,
+     "mean_price": 0.2966,
+     "pct_per_dollar": 45.5,
+     "usd_per_trade": -1.87,
+     "usd_total": -9.36,
+     "cost_total": 56.18,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 10.0,
+     "median_delay_min": 36.7,
+     "period": [
+      "2025-11-08",
+      "2026-02-02"
+     ]
+    },
+    "later": {
+     "n": 5,
+     "wins": 0,
+     "mean_price": 0.2569,
+     "pct_per_dollar": -100.43,
+     "usd_per_trade": -65.56,
+     "usd_total": -327.81,
+     "cost_total": 325.7,
+     "median_size_usd": 26.0,
+     "median_first_fill_usd": 26.0,
+     "median_delay_min": 22.7,
+     "period": [
+      "2026-02-24",
+      "2026-11-02"
+     ]
+    }
+   },
+   "0.35-0.50": {
+    "all": {
+     "n": 14,
+     "wins": 5,
+     "mean_price": 0.4299,
+     "pct_per_dollar": -18.27,
+     "usd_per_trade": -11.46,
+     "usd_total": -160.5,
+     "cost_total": 251.52,
+     "median_size_usd": 7.65,
+     "median_first_fill_usd": 7.4,
+     "median_delay_min": 36.7,
+     "period": [
+      "2025-10-20",
+      "2026-11-15"
+     ]
+    },
+    "early": {
+     "n": 7,
+     "wins": 2,
+     "mean_price": 0.4229,
+     "pct_per_dollar": -32.64,
+     "usd_per_trade": -6.52,
+     "usd_total": -45.63,
+     "cost_total": 101.88,
+     "median_size_usd": 19.0,
+     "median_first_fill_usd": 19.0,
+     "median_delay_min": 46.5,
+     "period": [
+      "2025-10-20",
+      "2026-02-09"
+     ]
+    },
+    "later": {
+     "n": 7,
+     "wins": 3,
+     "mean_price": 0.437,
+     "pct_per_dollar": -3.89,
+     "usd_per_trade": -16.41,
+     "usd_total": -114.87,
+     "cost_total": 149.64,
+     "median_size_usd": 5.0,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 17.4,
+     "period": [
+      "2026-02-10",
+      "2026-11-15"
+     ]
+    }
+   },
+   "0.50-0.80": {
+    "all": {
+     "n": 80,
+     "wins": 53,
+     "mean_price": 0.6886,
+     "pct_per_dollar": -4.37,
+     "usd_per_trade": 5.31,
+     "usd_total": 425.12,
+     "cost_total": 2397.77,
+     "median_size_usd": 9.7,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 28.0,
+     "period": [
+      "2025-10-20",
+      "2026-11-01"
+     ]
+    },
+    "early": {
+     "n": 40,
+     "wins": 23,
+     "mean_price": 0.6781,
+     "pct_per_dollar": -18.21,
+     "usd_per_trade": -5.09,
+     "usd_total": -203.56,
+     "cost_total": 1074.31,
+     "median_size_usd": 17.83,
+     "median_first_fill_usd": 9.34,
+     "median_delay_min": 31.5,
+     "period": [
+      "2025-10-20",
+      "2026-02-17"
+     ]
+    },
+    "later": {
+     "n": 40,
+     "wins": 30,
+     "mean_price": 0.699,
+     "pct_per_dollar": 9.47,
+     "usd_per_trade": 15.72,
+     "usd_total": 628.68,
+     "cost_total": 1323.46,
+     "median_size_usd": 6.61,
+     "median_first_fill_usd": 4.37,
+     "median_delay_min": 23.9,
+     "period": [
+      "2026-02-21",
+      "2026-11-01"
+     ]
+    }
+   },
+   "0.80-0.97": {
+    "all": {
+     "n": 153,
+     "wins": 132,
+     "mean_price": 0.8909,
+     "pct_per_dollar": -3.33,
+     "usd_per_trade": 1.28,
+     "usd_total": 195.25,
+     "cost_total": 4456.28,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 6.79,
+     "median_delay_min": 23.9,
+     "period": [
+      "2025-10-19",
+      "2026-09-26"
+     ]
+    },
+    "early": {
+     "n": 76,
+     "wins": 64,
+     "mean_price": 0.8873,
+     "pct_per_dollar": -5.08,
+     "usd_per_trade": 2.51,
+     "usd_total": 190.56,
+     "cost_total": 2789.28,
+     "median_size_usd": 12.0,
+     "median_first_fill_usd": 8.25,
+     "median_delay_min": 19.1,
+     "period": [
+      "2025-10-19",
+      "2026-02-01"
+     ]
+    },
+    "later": {
+     "n": 77,
+     "wins": 68,
+     "mean_price": 0.8944,
+     "pct_per_dollar": -1.6,
+     "usd_per_trade": 0.06,
+     "usd_total": 4.69,
+     "cost_total": 1667.0,
+     "median_size_usd": 8.15,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 29.4,
+     "period": [
+      "2026-02-02",
+      "2026-09-26"
+     ]
+    }
+   },
+   "all 0.03-0.97": {
+    "all": {
+     "n": 261,
+     "wins": 192,
+     "mean_price": 0.7689,
+     "pct_per_dollar": -6.86,
+     "usd_per_trade": 0.32,
+     "usd_total": 84.35,
+     "cost_total": 7525.58,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 5.68,
+     "median_delay_min": 26.1,
+     "period": [
+      "2025-10-19",
+      "2026-11-15"
+     ]
+    },
+    "early": {
+     "n": 130,
+     "wins": 95,
+     "mean_price": 0.7895,
+     "pct_per_dollar": -7.56,
+     "usd_per_trade": -0.37,
+     "usd_total": -48.55,
+     "cost_total": 4013.66,
+     "median_size_usd": 12.0,
+     "median_first_fill_usd": 8.59,
+     "median_delay_min": 25.6,
+     "period": [
+      "2025-10-19",
+      "2026-02-08"
+     ]
+    },
+    "later": {
+     "n": 131,
+     "wins": 97,
+     "mean_price": 0.7484,
+     "pct_per_dollar": -6.16,
+     "usd_per_trade": 1.01,
+     "usd_total": 132.9,
+     "cost_total": 3511.92,
+     "median_size_usd": 8.1,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 26.1,
+     "period": [
+      "2026-02-08",
+      "2026-11-15"
+     ]
+    }
+   }
+  }
+ },
+ "D 00Z | real": {
+  "entries": 510,
+  "bands": {
+   "rule 0.03-0.50": {
+    "all": {
+     "n": 65,
+     "wins": 24,
+     "mean_price": 0.3162,
+     "pct_per_dollar": 43.45,
+     "usd_per_trade": 9.52,
+     "usd_total": 618.78,
+     "cost_total": 1801.31,
+     "median_size_usd": 7.91,
+     "median_first_fill_usd": 4.2,
+     "median_delay_min": 17.6,
+     "period": [
+      "2025-10-21",
+      "2026-11-17"
+     ],
+     "ci95_pct_per_dollar": [
+      -14.69,
+      124.54
+     ],
+     "mc2_p": 0.0242
+    },
+    "early": {
+     "n": 32,
+     "wins": 11,
+     "mean_price": 0.3302,
+     "pct_per_dollar": 9.77,
+     "usd_per_trade": -6.79,
+     "usd_total": -217.37,
+     "cost_total": 771.85,
+     "median_size_usd": 13.13,
+     "median_first_fill_usd": 3.27,
+     "median_delay_min": 17.1,
+     "period": [
+      "2025-10-21",
+      "2026-02-12"
+     ],
+     "ci95_pct_per_dollar": [
+      -45.14,
+      76.92
+     ],
+     "mc2_p": 0.3502
+    },
+    "later": {
+     "n": 33,
+     "wins": 13,
+     "mean_price": 0.3025,
+     "pct_per_dollar": 76.11,
+     "usd_per_trade": 25.34,
+     "usd_total": 836.15,
+     "cost_total": 1029.45,
+     "median_size_usd": 7.0,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 18.1,
+     "period": [
+      "2026-02-17",
+      "2026-11-17"
+     ],
+     "ci95_pct_per_dollar": [
+      -22.41,
+      220.68
+     ],
+     "mc2_p": 0.01785
+    },
+    "screen_same_markets": {
+     "n": 65,
+     "mean_screen_price": 0.3057,
+     "mean_entry_price": 0.3162,
+     "entry_minus_screen_c": 1.05
+    },
+    "split_date": "2026-02-17"
+   },
+   "0.03-0.20": {
+    "all": {
+     "n": 9,
+     "wins": 4,
+     "mean_price": 0.1415,
+     "pct_per_dollar": 321.15,
+     "usd_per_trade": 88.29,
+     "usd_total": 794.57,
+     "cost_total": 344.5,
+     "median_size_usd": 4.2,
+     "median_first_fill_usd": 2.68,
+     "median_delay_min": 18.1,
+     "period": [
+      "2025-11-04",
+      "2026-10-22"
+     ],
+     "ci95_pct_per_dollar": [
+      -20.93,
+      769.17
+     ]
+    },
+    "early": {
+     "n": 4,
+     "wins": 1,
+     "mean_price": 0.1435,
+     "pct_per_dollar": 78.57,
+     "usd_per_trade": -21.49,
+     "usd_total": -85.96,
+     "cost_total": 115.96,
+     "median_size_usd": 12.37,
+     "median_first_fill_usd": 2.6,
+     "median_delay_min": 20.0,
+     "period": [
+      "2025-11-04",
+      "2026-03-05"
+     ],
+     "ci95_pct_per_dollar": null
+    },
+    "later": {
+     "n": 5,
+     "wins": 3,
+     "mean_price": 0.1399,
+     "pct_per_dollar": 515.21,
+     "usd_per_trade": 176.11,
+     "usd_total": 880.53,
+     "cost_total": 228.53,
+     "median_size_usd": 2.68,
+     "median_first_fill_usd": 2.68,
+     "median_delay_min": 5.9,
+     "period": [
+      "2026-03-12",
+      "2026-10-22"
+     ],
+     "ci95_pct_per_dollar": [
+      4.11,
+      1210.54
+     ]
+    }
+   },
+   "0.20-0.35": {
+    "all": {
+     "n": 30,
+     "wins": 8,
+     "mean_price": 0.2821,
+     "pct_per_dollar": -11.01,
+     "usd_per_trade": -3.47,
+     "usd_total": -104.19,
+     "cost_total": 549.12,
+     "median_size_usd": 6.06,
+     "median_first_fill_usd": 4.26,
+     "median_delay_min": 17.9,
+     "period": [
+      "2025-10-28",
+      "2026-10-29"
+     ],
+     "ci95_pct_per_dollar": [
+      -63.49,
+      45.56
+     ]
+    },
+    "early": {
+     "n": 15,
+     "wins": 4,
+     "mean_price": 0.2848,
+     "pct_per_dollar": -4.55,
+     "usd_per_trade": 6.53,
+     "usd_total": 97.98,
+     "cost_total": 306.11,
+     "median_size_usd": 7.91,
+     "median_first_fill_usd": 2.5,
+     "median_delay_min": 10.4,
+     "period": [
+      "2025-10-28",
+      "2026-02-11"
+     ],
+     "ci95_pct_per_dollar": [
+      -77.78,
+      85.1
+     ]
+    },
+    "later": {
+     "n": 15,
+     "wins": 4,
+     "mean_price": 0.2795,
+     "pct_per_dollar": -17.47,
+     "usd_per_trade": -13.48,
+     "usd_total": -202.17,
+     "cost_total": 243.0,
+     "median_size_usd": 5.0,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 22.5,
+     "period": [
+      "2026-02-12",
+      "2026-10-29"
+     ],
+     "ci95_pct_per_dollar": [
+      -81.2,
+      57.38
+     ]
+    }
+   },
+   "0.35-0.50": {
+    "all": {
+     "n": 26,
+     "wins": 12,
+     "mean_price": 0.4159,
+     "pct_per_dollar": 10.17,
+     "usd_per_trade": -2.75,
+     "usd_total": -71.6,
+     "cost_total": 907.69,
+     "median_size_usd": 21.32,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 13.7,
+     "period": [
+      "2025-10-21",
+      "2026-11-17"
+     ],
+     "ci95_pct_per_dollar": [
+      -35.89,
+      58.07
+     ]
+    },
+    "early": {
+     "n": 13,
+     "wins": 6,
+     "mean_price": 0.4327,
+     "pct_per_dollar": 5.14,
+     "usd_per_trade": -16.51,
+     "usd_total": -214.63,
+     "cost_total": 335.02,
+     "median_size_usd": 16.96,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 16.1,
+     "period": [
+      "2025-10-21",
+      "2026-02-12"
+     ],
+     "ci95_pct_per_dollar": [
+      -52.24,
+      70.72
+     ]
+    },
+    "later": {
+     "n": 13,
+     "wins": 6,
+     "mean_price": 0.3991,
+     "pct_per_dollar": 15.21,
+     "usd_per_trade": 11.0,
+     "usd_total": 143.03,
+     "cost_total": 572.68,
+     "median_size_usd": 28.16,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 10.2,
+     "period": [
+      "2026-02-17",
+      "2026-11-17"
+     ],
+     "ci95_pct_per_dollar": [
+      -45.38,
+      84.46
+     ]
+    }
+   },
+   "0.50-0.80": {
+    "all": {
+     "n": 109,
+     "wins": 78,
+     "mean_price": 0.6862,
+     "pct_per_dollar": 5.58,
+     "usd_per_trade": -3.58,
+     "usd_total": -390.06,
+     "cost_total": 4653.81,
+     "median_size_usd": 11.55,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 15.4,
+     "period": [
+      "2025-10-21",
+      "2026-11-12"
+     ],
+     "ci95_pct_per_dollar": [
+      -7.32,
+      18.71
+     ]
+    },
+    "early": {
+     "n": 54,
+     "wins": 40,
+     "mean_price": 0.6949,
+     "pct_per_dollar": 6.95,
+     "usd_per_trade": -1.67,
+     "usd_total": -90.22,
+     "cost_total": 3251.04,
+     "median_size_usd": 35.16,
+     "median_first_fill_usd": 10.0,
+     "median_delay_min": 22.9,
+     "period": [
+      "2025-10-21",
+      "2026-02-04"
+     ],
+     "ci95_pct_per_dollar": [
+      -11.07,
+      23.04
+     ]
+    },
+    "later": {
+     "n": 55,
+     "wins": 38,
+     "mean_price": 0.6777,
+     "pct_per_dollar": 4.23,
+     "usd_per_trade": -5.45,
+     "usd_total": -299.84,
+     "cost_total": 1402.76,
+     "median_size_usd": 6.49,
+     "median_first_fill_usd": 2.28,
+     "median_delay_min": 13.3,
+     "period": [
+      "2026-02-04",
+      "2026-11-12"
+     ],
+     "ci95_pct_per_dollar": [
+      -13.78,
+      22.77
+     ]
+    }
+   },
+   "0.80-0.97": {
+    "all": {
+     "n": 323,
+     "wins": 282,
+     "mean_price": 0.8928,
+     "pct_per_dollar": -2.39,
+     "usd_per_trade": -1.0,
+     "usd_total": -323.21,
+     "cost_total": 17620.77,
+     "median_size_usd": 20.28,
+     "median_first_fill_usd": 9.0,
+     "median_delay_min": 16.4,
+     "period": [
+      "2025-10-21",
+      "2026-11-24"
+     ],
+     "ci95_pct_per_dollar": [
+      -6.5,
+      1.61
+     ]
+    },
+    "early": {
+     "n": 161,
+     "wins": 139,
+     "mean_price": 0.8862,
+     "pct_per_dollar": -2.73,
+     "usd_per_trade": 1.1,
+     "usd_total": 176.35,
+     "cost_total": 10465.94,
+     "median_size_usd": 29.54,
+     "median_first_fill_usd": 10.0,
+     "median_delay_min": 17.1,
+     "period": [
+      "2025-10-21",
+      "2026-02-09"
+     ],
+     "ci95_pct_per_dollar": [
+      -9.0,
+      2.95
+     ]
+    },
+    "later": {
+     "n": 162,
+     "wins": 143,
+     "mean_price": 0.8993,
+     "pct_per_dollar": -2.05,
+     "usd_per_trade": -3.08,
+     "usd_total": -499.56,
+     "cost_total": 7154.83,
+     "median_size_usd": 12.04,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 16.1,
+     "period": [
+      "2026-02-09",
+      "2026-11-24"
+     ],
+     "ci95_pct_per_dollar": [
+      -7.93,
+      3.2
+     ]
+    }
+   },
+   "all 0.03-0.97": {
+    "all": {
+     "n": 497,
+     "wins": 384,
+     "mean_price": 0.7721,
+     "pct_per_dollar": 5.35,
+     "usd_per_trade": -0.19,
+     "usd_total": -94.49,
+     "cost_total": 24075.88,
+     "median_size_usd": 15.76,
+     "median_first_fill_usd": 6.0,
+     "median_delay_min": 16.5,
+     "period": [
+      "2025-10-21",
+      "2026-11-24"
+     ],
+     "ci95_pct_per_dollar": [
+      -3.4,
+      16.62
+     ]
+    },
+    "early": {
+     "n": 248,
+     "wins": 190,
+     "mean_price": 0.7756,
+     "pct_per_dollar": 0.65,
+     "usd_per_trade": -0.95,
+     "usd_total": -236.6,
+     "cost_total": 14555.05,
+     "median_size_usd": 25.03,
+     "median_first_fill_usd": 9.95,
+     "median_delay_min": 17.2,
+     "period": [
+      "2025-10-21",
+      "2026-02-06"
+     ],
+     "ci95_pct_per_dollar": [
+      -8.47,
+      10.36
+     ]
+    },
+    "later": {
+     "n": 249,
+     "wins": 194,
+     "mean_price": 0.7686,
+     "pct_per_dollar": 10.03,
+     "usd_per_trade": 0.57,
+     "usd_total": 142.11,
+     "cost_total": 9520.83,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 4.98,
+     "median_delay_min": 16.0,
+     "period": [
+      "2026-02-09",
+      "2026-11-24"
+     ],
+     "ci95_pct_per_dollar": [
+      -4.56,
+      30.37
+     ]
+    }
+   }
+  }
+ },
+ "D 00Z | placebo_day_before": {
+  "entries": 280,
+  "bands": {
+   "rule 0.03-0.50": {
+    "all": {
+     "n": 31,
+     "wins": 10,
+     "mean_price": 0.3183,
+     "pct_per_dollar": 25.97,
+     "usd_per_trade": -7.14,
+     "usd_total": -221.23,
+     "cost_total": 485.68,
+     "median_size_usd": 7.99,
+     "median_first_fill_usd": 4.0,
+     "median_delay_min": 25.9,
+     "period": [
+      "2025-10-28",
+      "2026-11-17"
+     ]
+    },
+    "early": {
+     "n": 15,
+     "wins": 6,
+     "mean_price": 0.3511,
+     "pct_per_dollar": 9.7,
+     "usd_per_trade": 1.83,
+     "usd_total": 27.44,
+     "cost_total": 185.48,
+     "median_size_usd": 5.0,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 21.2,
+     "period": [
+      "2025-10-28",
+      "2026-02-03"
+     ]
+    },
+    "later": {
+     "n": 16,
+     "wins": 4,
+     "mean_price": 0.2876,
+     "pct_per_dollar": 41.22,
+     "usd_per_trade": -15.54,
+     "usd_total": -248.68,
+     "cost_total": 300.19,
+     "median_size_usd": 8.0,
+     "median_first_fill_usd": 3.49,
+     "median_delay_min": 44.5,
+     "period": [
+      "2026-02-03",
+      "2026-11-17"
+     ]
+    }
+   },
+   "0.03-0.20": {
+    "all": {
+     "n": 6,
+     "wins": 1,
+     "mean_price": 0.1424,
+     "pct_per_dollar": 137.79,
+     "usd_per_trade": -8.32,
+     "usd_total": -49.91,
+     "cost_total": 79.6,
+     "median_size_usd": 9.0,
+     "median_first_fill_usd": 8.06,
+     "median_delay_min": 18.4,
+     "period": [
+      "2025-11-04",
+      "2026-05-05"
+     ]
+    },
+    "early": {
+     "n": 3,
+     "wins": 0,
+     "mean_price": 0.1719,
+     "pct_per_dollar": -100.0,
+     "usd_per_trade": -12.27,
+     "usd_total": -36.81,
+     "cost_total": 36.81,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 8.12,
+     "median_delay_min": 2.3,
+     "period": [
+      "2025-11-04",
+      "2026-02-16"
+     ]
+    },
+    "later": {
+     "n": 3,
+     "wins": 1,
+     "mean_price": 0.1128,
+     "pct_per_dollar": 375.58,
+     "usd_per_trade": -4.37,
+     "usd_total": -13.1,
+     "cost_total": 42.79,
+     "median_size_usd": 7.99,
+     "median_first_fill_usd": 7.99,
+     "median_delay_min": 25.9,
+     "period": [
+      "2026-03-04",
+      "2026-05-05"
+     ]
+    }
+   },
+   "0.20-0.35": {
+    "all": {
+     "n": 13,
+     "wins": 4,
+     "mean_price": 0.3054,
+     "pct_per_dollar": -0.44,
+     "usd_per_trade": -11.67,
+     "usd_total": -151.65,
+     "cost_total": 290.8,
+     "median_size_usd": 4.0,
+     "median_first_fill_usd": 4.0,
+     "median_delay_min": 19.0,
+     "period": [
+      "2025-10-28",
+      "2026-11-17"
+     ]
+    },
+    "early": {
+     "n": 6,
+     "wins": 3,
+     "mean_price": 0.3139,
+     "pct_per_dollar": 54.11,
+     "usd_per_trade": 1.94,
+     "usd_total": 11.67,
+     "cost_total": 112.7,
+     "median_size_usd": 17.5,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 17.6,
+     "period": [
+      "2025-10-28",
+      "2026-01-27"
+     ]
+    },
+    "later": {
+     "n": 7,
+     "wins": 1,
+     "mean_price": 0.2981,
+     "pct_per_dollar": -47.19,
+     "usd_per_trade": -23.33,
+     "usd_total": -163.31,
+     "cost_total": 178.09,
+     "median_size_usd": 1.95,
+     "median_first_fill_usd": 1.95,
+     "median_delay_min": 19.0,
+     "period": [
+      "2026-01-28",
+      "2026-11-17"
+     ]
+    }
+   },
+   "0.35-0.50": {
+    "all": {
+     "n": 12,
+     "wins": 5,
+     "mean_price": 0.4203,
+     "pct_per_dollar": -1.34,
+     "usd_per_trade": -1.64,
+     "usd_total": -19.68,
+     "cost_total": 115.28,
+     "median_size_usd": 6.99,
+     "median_first_fill_usd": 2.54,
+     "median_delay_min": 45.2,
+     "period": [
+      "2025-10-28",
+      "2026-10-12"
+     ]
+    },
+    "early": {
+     "n": 6,
+     "wins": 2,
+     "mean_price": 0.4122,
+     "pct_per_dollar": -17.74,
+     "usd_per_trade": 1.48,
+     "usd_total": 8.86,
+     "cost_total": 31.98,
+     "median_size_usd": 2.99,
+     "median_first_fill_usd": 2.0,
+     "median_delay_min": 41.0,
+     "period": [
+      "2025-10-28",
+      "2026-01-27"
+     ]
+    },
+    "later": {
+     "n": 6,
+     "wins": 3,
+     "mean_price": 0.4283,
+     "pct_per_dollar": 15.06,
+     "usd_per_trade": -4.76,
+     "usd_total": -28.53,
+     "cost_total": 83.3,
+     "median_size_usd": 18.1,
+     "median_first_fill_usd": 2.54,
+     "median_delay_min": 45.2,
+     "period": [
+      "2026-02-03",
+      "2026-10-12"
+     ]
+    }
+   },
+   "0.50-0.80": {
+    "all": {
+     "n": 83,
+     "wins": 64,
+     "mean_price": 0.6818,
+     "pct_per_dollar": 13.43,
+     "usd_per_trade": 5.58,
+     "usd_total": 463.26,
+     "cost_total": 2496.85,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 6.0,
+     "median_delay_min": 21.9,
+     "period": [
+      "2025-10-16",
+      "2026-11-04"
+     ]
+    },
+    "early": {
+     "n": 41,
+     "wins": 31,
+     "mean_price": 0.6807,
+     "pct_per_dollar": 10.55,
+     "usd_per_trade": 2.71,
+     "usd_total": 110.94,
+     "cost_total": 1576.59,
+     "median_size_usd": 8.0,
+     "median_first_fill_usd": 6.4,
+     "median_delay_min": 24.4,
+     "period": [
+      "2025-10-16",
+      "2026-01-21"
+     ]
+    },
+    "later": {
+     "n": 42,
+     "wins": 33,
+     "mean_price": 0.6829,
+     "pct_per_dollar": 16.25,
+     "usd_per_trade": 8.39,
+     "usd_total": 352.33,
+     "cost_total": 920.26,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 4.5,
+     "median_delay_min": 19.0,
+     "period": [
+      "2026-01-26",
+      "2026-11-04"
+     ]
+    }
+   },
+   "0.80-0.97": {
+    "all": {
+     "n": 161,
+     "wins": 141,
+     "mean_price": 0.8887,
+     "pct_per_dollar": -1.71,
+     "usd_per_trade": -1.68,
+     "usd_total": -269.82,
+     "cost_total": 7866.76,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 21.0,
+     "period": [
+      "2025-10-20",
+      "2026-11-16"
+     ]
+    },
+    "early": {
+     "n": 80,
+     "wins": 67,
+     "mean_price": 0.8845,
+     "pct_per_dollar": -5.63,
+     "usd_per_trade": -6.99,
+     "usd_total": -559.11,
+     "cost_total": 5017.86,
+     "median_size_usd": 12.0,
+     "median_first_fill_usd": 4.72,
+     "median_delay_min": 20.8,
+     "period": [
+      "2025-10-20",
+      "2026-01-29"
+     ]
+    },
+    "later": {
+     "n": 81,
+     "wins": 74,
+     "mean_price": 0.8928,
+     "pct_per_dollar": 2.15,
+     "usd_per_trade": 3.57,
+     "usd_total": 289.29,
+     "cost_total": 2848.9,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 7.65,
+     "median_delay_min": 24.2,
+     "period": [
+      "2026-01-29",
+      "2026-11-16"
+     ]
+    }
+   },
+   "all 0.03-0.97": {
+    "all": {
+     "n": 275,
+     "wins": 215,
+     "mean_price": 0.7619,
+     "pct_per_dollar": 5.98,
+     "usd_per_trade": -0.1,
+     "usd_total": -27.79,
+     "cost_total": 10849.29,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 21.6,
+     "period": [
+      "2025-10-16",
+      "2026-11-17"
+     ]
+    },
+    "early": {
+     "n": 137,
+     "wins": 105,
+     "mean_price": 0.7646,
+     "pct_per_dollar": 0.88,
+     "usd_per_trade": -2.73,
+     "usd_total": -373.4,
+     "cost_total": 6879.93,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 21.6,
+     "period": [
+      "2025-10-16",
+      "2026-01-29"
+     ]
+    },
+    "later": {
+     "n": 138,
+     "wins": 110,
+     "mean_price": 0.7593,
+     "pct_per_dollar": 11.04,
+     "usd_per_trade": 2.5,
+     "usd_total": 345.61,
+     "cost_total": 3969.36,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 6.11,
+     "median_delay_min": 23.8,
+     "period": [
+      "2026-01-29",
+      "2026-11-17"
+     ]
+    }
+   }
+  }
+ },
+ "D 08Z | real": {
+  "entries": 631,
+  "bands": {
+   "rule 0.03-0.50": {
+    "all": {
+     "n": 71,
+     "wins": 27,
+     "mean_price": 0.3125,
+     "pct_per_dollar": 44.04,
+     "usd_per_trade": 19.54,
+     "usd_total": 1387.13,
+     "cost_total": 1788.28,
+     "median_size_usd": 8.0,
+     "median_first_fill_usd": 3.2,
+     "median_delay_min": 24.4,
+     "period": [
+      "2025-10-29",
+      "2026-11-09"
+     ],
+     "ci95_pct_per_dollar": [
+      -12.54,
+      110.05
+     ],
+     "mc2_p": 0.0294
+    },
+    "early": {
+     "n": 35,
+     "wins": 16,
+     "mean_price": 0.3353,
+     "pct_per_dollar": 64.55,
+     "usd_per_trade": 36.03,
+     "usd_total": 1261.17,
+     "cost_total": 1217.74,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 4.0,
+     "median_delay_min": 18.9,
+     "period": [
+      "2025-10-29",
+      "2026-02-12"
+     ],
+     "ci95_pct_per_dollar": [
+      -6.05,
+      145.98
+     ],
+     "mc2_p": 0.0098
+    },
+    "later": {
+     "n": 36,
+     "wins": 11,
+     "mean_price": 0.2904,
+     "pct_per_dollar": 24.1,
+     "usd_per_trade": 3.5,
+     "usd_total": 125.96,
+     "cost_total": 570.53,
+     "median_size_usd": 4.15,
+     "median_first_fill_usd": 3.1,
+     "median_delay_min": 33.3,
+     "period": [
+      "2026-02-12",
+      "2026-11-09"
+     ],
+     "ci95_pct_per_dollar": [
+      -50.79,
+      130.35
+     ],
+     "mc2_p": 0.20545
+    },
+    "screen_same_markets": {
+     "n": 71,
+     "mean_screen_price": 0.2909,
+     "mean_entry_price": 0.3125,
+     "entry_minus_screen_c": 2.16
+    },
+    "split_date": "2026-02-12"
+   },
+   "0.03-0.20": {
+    "all": {
+     "n": 14,
+     "wins": 4,
+     "mean_price": 0.134,
+     "pct_per_dollar": 174.48,
+     "usd_per_trade": 98.71,
+     "usd_total": 1381.92,
+     "cost_total": 208.85,
+     "median_size_usd": 1.95,
+     "median_first_fill_usd": 1.95,
+     "median_delay_min": 27.7,
+     "period": [
+      "2025-11-04",
+      "2026-07-30"
+     ],
+     "ci95_pct_per_dollar": [
+      -55.74,
+      460.0
+     ]
+    },
+    "early": {
+     "n": 7,
+     "wins": 3,
+     "mean_price": 0.1643,
+     "pct_per_dollar": 211.51,
+     "usd_per_trade": 196.3,
+     "usd_total": 1374.13,
+     "cost_total": 196.73,
+     "median_size_usd": 8.91,
+     "median_first_fill_usd": 2.0,
+     "median_delay_min": 26.7,
+     "period": [
+      "2025-11-04",
+      "2026-02-26"
+     ],
+     "ci95_pct_per_dollar": [
+      -20.63,
+      513.1
+     ]
+    },
+    "later": {
+     "n": 7,
+     "wins": 1,
+     "mean_price": 0.1037,
+     "pct_per_dollar": 137.45,
+     "usd_per_trade": 1.11,
+     "usd_total": 7.8,
+     "cost_total": 12.12,
+     "median_size_usd": 1.7,
+     "median_first_fill_usd": 1.7,
+     "median_delay_min": 33.9,
+     "period": [
+      "2026-03-05",
+      "2026-07-30"
+     ],
+     "ci95_pct_per_dollar": [
+      -100.8,
+      613.63
+     ]
+    }
+   },
+   "0.20-0.35": {
+    "all": {
+     "n": 28,
+     "wins": 7,
+     "mean_price": 0.2928,
+     "pct_per_dollar": -11.96,
+     "usd_per_trade": -18.14,
+     "usd_total": -507.79,
+     "cost_total": 669.13,
+     "median_size_usd": 6.39,
+     "median_first_fill_usd": 3.4,
+     "median_delay_min": 18.7,
+     "period": [
+      "2025-10-29",
+      "2026-11-05"
+     ],
+     "ci95_pct_per_dollar": [
+      -65.62,
+      50.17
+     ]
+    },
+    "early": {
+     "n": 14,
+     "wins": 5,
+     "mean_price": 0.2941,
+     "pct_per_dollar": 22.34,
+     "usd_per_trade": -13.61,
+     "usd_total": -190.47,
+     "cost_total": 292.04,
+     "median_size_usd": 2.0,
+     "median_first_fill_usd": 2.0,
+     "median_delay_min": 19.6,
+     "period": [
+      "2025-10-29",
+      "2026-01-16"
+     ],
+     "ci95_pct_per_dollar": [
+      -58.23,
+      114.61
+     ]
+    },
+    "later": {
+     "n": 14,
+     "wins": 2,
+     "mean_price": 0.2914,
+     "pct_per_dollar": -46.27,
+     "usd_per_trade": -22.67,
+     "usd_total": -317.32,
+     "cost_total": 377.08,
+     "median_size_usd": 13.49,
+     "median_first_fill_usd": 4.9,
+     "median_delay_min": 14.8,
+     "period": [
+      "2026-01-29",
+      "2026-11-05"
+     ],
+     "ci95_pct_per_dollar": [
+      -100.24,
+      35.08
+     ]
+    }
+   },
+   "0.35-0.50": {
+    "all": {
+     "n": 29,
+     "wins": 16,
+     "mean_price": 0.4178,
+     "pct_per_dollar": 35.14,
+     "usd_per_trade": 17.69,
+     "usd_total": 513.0,
+     "cost_total": 910.29,
+     "median_size_usd": 11.31,
+     "median_first_fill_usd": 8.0,
+     "median_delay_min": 24.7,
+     "period": [
+      "2025-10-31",
+      "2026-11-09"
+     ],
+     "ci95_pct_per_dollar": [
+      -11.4,
+      80.06
+     ]
+    },
+    "early": {
+     "n": 14,
+     "wins": 8,
+     "mean_price": 0.4349,
+     "pct_per_dollar": 33.27,
+     "usd_per_trade": 22.61,
+     "usd_total": 316.51,
+     "cost_total": 489.97,
+     "median_size_usd": 32.64,
+     "median_first_fill_usd": 10.0,
+     "median_delay_min": 24.0,
+     "period": [
+      "2025-10-31",
+      "2026-02-03"
+     ],
+     "ci95_pct_per_dollar": [
+      -29.27,
+      92.99
+     ]
+    },
+    "later": {
+     "n": 15,
+     "wins": 8,
+     "mean_price": 0.4018,
+     "pct_per_dollar": 36.87,
+     "usd_per_trade": 13.1,
+     "usd_total": 196.49,
+     "cost_total": 420.33,
+     "median_size_usd": 8.0,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 48.0,
+     "period": [
+      "2026-02-17",
+      "2026-11-09"
+     ],
+     "ci95_pct_per_dollar": [
+      -29.86,
+      101.99
+     ]
+    }
+   },
+   "0.50-0.80": {
+    "all": {
+     "n": 140,
+     "wins": 100,
+     "mean_price": 0.6953,
+     "pct_per_dollar": 2.46,
+     "usd_per_trade": 1.29,
+     "usd_total": 181.22,
+     "cost_total": 4870.91,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 25.6,
+     "period": [
+      "2025-10-21",
+      "2026-11-16"
+     ],
+     "ci95_pct_per_dollar": [
+      -8.96,
+      13.2
+     ]
+    },
+    "early": {
+     "n": 70,
+     "wins": 53,
+     "mean_price": 0.7063,
+     "pct_per_dollar": 6.29,
+     "usd_per_trade": 3.37,
+     "usd_total": 235.68,
+     "cost_total": 3117.29,
+     "median_size_usd": 16.62,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 24.7,
+     "period": [
+      "2025-10-21",
+      "2026-02-10"
+     ],
+     "ci95_pct_per_dollar": [
+      -9.64,
+      20.65
+     ]
+    },
+    "later": {
+     "n": 70,
+     "wins": 47,
+     "mean_price": 0.6843,
+     "pct_per_dollar": -1.37,
+     "usd_per_trade": -0.78,
+     "usd_total": -54.46,
+     "cost_total": 1753.62,
+     "median_size_usd": 7.95,
+     "median_first_fill_usd": 4.75,
+     "median_delay_min": 28.7,
+     "period": [
+      "2026-02-10",
+      "2026-11-16"
+     ],
+     "ci95_pct_per_dollar": [
+      -18.36,
+      15.05
+     ]
+    }
+   },
+   "0.80-0.97": {
+    "all": {
+     "n": 374,
+     "wins": 331,
+     "mean_price": 0.8975,
+     "pct_per_dollar": -1.28,
+     "usd_per_trade": 1.21,
+     "usd_total": 454.19,
+     "cost_total": 20644.95,
+     "median_size_usd": 21.52,
+     "median_first_fill_usd": 7.1,
+     "median_delay_min": 16.4,
+     "period": [
+      "2025-10-17",
+      "2026-11-12"
+     ],
+     "ci95_pct_per_dollar": [
+      -4.98,
+      2.35
+     ]
+    },
+    "early": {
+     "n": 187,
+     "wins": 163,
+     "mean_price": 0.893,
+     "pct_per_dollar": -2.22,
+     "usd_per_trade": 1.04,
+     "usd_total": 194.51,
+     "cost_total": 13064.08,
+     "median_size_usd": 33.2,
+     "median_first_fill_usd": 9.05,
+     "median_delay_min": 10.2,
+     "period": [
+      "2025-10-17",
+      "2026-02-10"
+     ],
+     "ci95_pct_per_dollar": [
+      -8.06,
+      2.96
+     ]
+    },
+    "later": {
+     "n": 187,
+     "wins": 168,
+     "mean_price": 0.902,
+     "pct_per_dollar": -0.34,
+     "usd_per_trade": 1.39,
+     "usd_total": 259.67,
+     "cost_total": 7580.88,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 20.9,
+     "period": [
+      "2026-02-10",
+      "2026-11-12"
+     ],
+     "ci95_pct_per_dollar": [
+      -5.42,
+      4.45
+     ]
+    }
+   },
+   "all 0.03-0.97": {
+    "all": {
+     "n": 585,
+     "wins": 458,
+     "mean_price": 0.7781,
+     "pct_per_dollar": 5.11,
+     "usd_per_trade": 3.46,
+     "usd_total": 2022.54,
+     "cost_total": 27304.14,
+     "median_size_usd": 15.87,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 18.6,
+     "period": [
+      "2025-10-17",
+      "2026-11-16"
+     ],
+     "ci95_pct_per_dollar": [
+      -2.36,
+      13.82
+     ]
+    },
+    "early": {
+     "n": 292,
+     "wins": 235,
+     "mean_price": 0.7878,
+     "pct_per_dollar": 9.03,
+     "usd_per_trade": 6.64,
+     "usd_total": 1939.46,
+     "cost_total": 17235.93,
+     "median_size_usd": 26.1,
+     "median_first_fill_usd": 8.45,
+     "median_delay_min": 14.2,
+     "period": [
+      "2025-10-17",
+      "2026-02-10"
+     ],
+     "ci95_pct_per_dollar": [
+      -0.93,
+      20.16
+     ]
+    },
+    "later": {
+     "n": 293,
+     "wins": 223,
+     "mean_price": 0.7684,
+     "pct_per_dollar": 1.21,
+     "usd_per_trade": 0.28,
+     "usd_total": 83.08,
+     "cost_total": 10068.21,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 4.8,
+     "median_delay_min": 24.0,
+     "period": [
+      "2026-02-10",
+      "2026-11-16"
+     ],
+     "ci95_pct_per_dollar": [
+      -9.49,
+      15.0
+     ]
+    }
+   }
+  }
+ },
+ "D 08Z | placebo_day_before": {
+  "entries": 443,
+  "bands": {
+   "rule 0.03-0.50": {
+    "all": {
+     "n": 54,
+     "wins": 17,
+     "mean_price": 0.341,
+     "pct_per_dollar": -14.8,
+     "usd_per_trade": -8.64,
+     "usd_total": -466.44,
+     "cost_total": 837.21,
+     "median_size_usd": 5.09,
+     "median_first_fill_usd": 4.4,
+     "median_delay_min": 21.1,
+     "period": [
+      "2025-10-20",
+      "2026-11-17"
+     ]
+    },
+    "early": {
+     "n": 27,
+     "wins": 7,
+     "mean_price": 0.3584,
+     "pct_per_dollar": -32.76,
+     "usd_per_trade": -13.56,
+     "usd_total": -366.1,
+     "cost_total": 579.59,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 21.6,
+     "period": [
+      "2025-10-20",
+      "2026-03-02"
+     ]
+    },
+    "later": {
+     "n": 27,
+     "wins": 10,
+     "mean_price": 0.3236,
+     "pct_per_dollar": 3.16,
+     "usd_per_trade": -3.72,
+     "usd_total": -100.35,
+     "cost_total": 257.62,
+     "median_size_usd": 4.0,
+     "median_first_fill_usd": 3.49,
+     "median_delay_min": 20.3,
+     "period": [
+      "2026-03-03",
+      "2026-11-17"
+     ]
+    }
+   },
+   "0.03-0.20": {
+    "all": {
+     "n": 7,
+     "wins": 0,
+     "mean_price": 0.1319,
+     "pct_per_dollar": -100.51,
+     "usd_per_trade": -3.09,
+     "usd_total": -21.66,
+     "cost_total": 21.57,
+     "median_size_usd": 3.0,
+     "median_first_fill_usd": 3.0,
+     "median_delay_min": 20.3,
+     "period": [
+      "2026-02-16",
+      "2026-05-06"
+     ]
+    },
+    "early": {
+     "n": 3,
+     "wins": 0,
+     "mean_price": 0.1533,
+     "pct_per_dollar": -100.0,
+     "usd_per_trade": -3.93,
+     "usd_total": -11.8,
+     "cost_total": 11.8,
+     "median_size_usd": 4.0,
+     "median_first_fill_usd": 4.0,
+     "median_delay_min": 14.5,
+     "period": [
+      "2026-02-16",
+      "2026-03-11"
+     ]
+    },
+    "later": {
+     "n": 4,
+     "wins": 0,
+     "mean_price": 0.1157,
+     "pct_per_dollar": -100.88,
+     "usd_per_trade": -2.46,
+     "usd_total": -9.86,
+     "cost_total": 9.77,
+     "median_size_usd": 2.88,
+     "median_first_fill_usd": 2.88,
+     "median_delay_min": 34.7,
+     "period": [
+      "2026-05-04",
+      "2026-05-06"
+     ]
+    }
+   },
+   "0.20-0.35": {
+    "all": {
+     "n": 18,
+     "wins": 5,
+     "mean_price": 0.2801,
+     "pct_per_dollar": 1.19,
+     "usd_per_trade": -14.03,
+     "usd_total": -252.46,
+     "cost_total": 291.8,
+     "median_size_usd": 7.5,
+     "median_first_fill_usd": 3.75,
+     "median_delay_min": 24.2,
+     "period": [
+      "2025-10-20",
+      "2026-11-17"
+     ]
+    },
+    "early": {
+     "n": 9,
+     "wins": 2,
+     "mean_price": 0.3,
+     "pct_per_dollar": -25.84,
+     "usd_per_trade": -22.43,
+     "usd_total": -201.86,
+     "cost_total": 208.53,
+     "median_size_usd": 5.0,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 23.7,
+     "period": [
+      "2025-10-20",
+      "2026-02-11"
+     ]
+    },
+    "later": {
+     "n": 9,
+     "wins": 3,
+     "mean_price": 0.2601,
+     "pct_per_dollar": 28.22,
+     "usd_per_trade": -5.62,
+     "usd_total": -50.61,
+     "cost_total": 83.27,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 2.5,
+     "median_delay_min": 24.7,
+     "period": [
+      "2026-02-24",
+      "2026-11-17"
+     ]
+    }
+   },
+   "0.35-0.50": {
+    "all": {
+     "n": 29,
+     "wins": 12,
+     "mean_price": 0.4293,
+     "pct_per_dollar": -4.04,
+     "usd_per_trade": -6.63,
+     "usd_total": -192.33,
+     "cost_total": 523.84,
+     "median_size_usd": 7.8,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 20.4,
+     "period": [
+      "2025-10-20",
+      "2026-10-28"
+     ]
+    },
+    "early": {
+     "n": 14,
+     "wins": 4,
+     "mean_price": 0.4298,
+     "pct_per_dollar": -33.87,
+     "usd_per_trade": -12.04,
+     "usd_total": -168.62,
+     "cost_total": 306.31,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 6.3,
+     "median_delay_min": 22.8,
+     "period": [
+      "2025-10-20",
+      "2026-02-25"
+     ]
+    },
+    "later": {
+     "n": 15,
+     "wins": 8,
+     "mean_price": 0.4289,
+     "pct_per_dollar": 23.8,
+     "usd_per_trade": -1.58,
+     "usd_total": -23.7,
+     "cost_total": 217.53,
+     "median_size_usd": 5.18,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 18.9,
+     "period": [
+      "2026-03-02",
+      "2026-10-28"
+     ]
+    }
+   },
+   "0.50-0.80": {
+    "all": {
+     "n": 118,
+     "wins": 80,
+     "mean_price": 0.6883,
+     "pct_per_dollar": -1.91,
+     "usd_per_trade": -2.75,
+     "usd_total": -324.79,
+     "cost_total": 3848.92,
+     "median_size_usd": 5.25,
+     "median_first_fill_usd": 4.0,
+     "median_delay_min": 27.3,
+     "period": [
+      "2025-10-20",
+      "2026-11-16"
+     ]
+    },
+    "early": {
+     "n": 59,
+     "wins": 43,
+     "mean_price": 0.688,
+     "pct_per_dollar": 5.16,
+     "usd_per_trade": 1.54,
+     "usd_total": 90.82,
+     "cost_total": 2312.9,
+     "median_size_usd": 19.6,
+     "median_first_fill_usd": 5.47,
+     "median_delay_min": 27.4,
+     "period": [
+      "2025-10-20",
+      "2026-02-18"
+     ]
+    },
+    "later": {
+     "n": 59,
+     "wins": 37,
+     "mean_price": 0.6886,
+     "pct_per_dollar": -8.98,
+     "usd_per_trade": -7.04,
+     "usd_total": -415.61,
+     "cost_total": 1536.03,
+     "median_size_usd": 4.0,
+     "median_first_fill_usd": 4.0,
+     "median_delay_min": 26.3,
+     "period": [
+      "2026-02-18",
+      "2026-11-16"
+     ]
+    }
+   },
+   "0.80-0.97": {
+    "all": {
+     "n": 262,
+     "wins": 232,
+     "mean_price": 0.8886,
+     "pct_per_dollar": -0.43,
+     "usd_per_trade": 0.84,
+     "usd_total": 219.5,
+     "cost_total": 7951.39,
+     "median_size_usd": 8.15,
+     "median_first_fill_usd": 4.67,
+     "median_delay_min": 20.3,
+     "period": [
+      "2025-10-16",
+      "2026-09-02"
+     ]
+    },
+    "early": {
+     "n": 131,
+     "wins": 112,
+     "mean_price": 0.884,
+     "pct_per_dollar": -3.5,
+     "usd_per_trade": 1.49,
+     "usd_total": 195.37,
+     "cost_total": 5201.88,
+     "median_size_usd": 16.2,
+     "median_first_fill_usd": 8.5,
+     "median_delay_min": 16.8,
+     "period": [
+      "2025-10-16",
+      "2026-02-09"
+     ]
+    },
+    "later": {
+     "n": 131,
+     "wins": 120,
+     "mean_price": 0.8933,
+     "pct_per_dollar": 2.63,
+     "usd_per_trade": 0.18,
+     "usd_total": 24.13,
+     "cost_total": 2749.52,
+     "median_size_usd": 4.6,
+     "median_first_fill_usd": 4.0,
+     "median_delay_min": 26.4,
+     "period": [
+      "2026-02-09",
+      "2026-09-02"
+     ]
+    }
+   },
+   "all 0.03-0.97": {
+    "all": {
+     "n": 434,
+     "wins": 329,
+     "mean_price": 0.766,
+     "pct_per_dollar": -2.62,
+     "usd_per_trade": -1.32,
+     "usd_total": -571.73,
+     "cost_total": 12637.53,
+     "median_size_usd": 7.0,
+     "median_first_fill_usd": 4.6,
+     "median_delay_min": 21.6,
+     "period": [
+      "2025-10-16",
+      "2026-11-17"
+     ]
+    },
+    "early": {
+     "n": 217,
+     "wins": 167,
+     "mean_price": 0.7832,
+     "pct_per_dollar": -2.85,
+     "usd_per_trade": 0.12,
+     "usd_total": 26.88,
+     "cost_total": 8259.2,
+     "median_size_usd": 15.55,
+     "median_first_fill_usd": 8.1,
+     "median_delay_min": 20.6,
+     "period": [
+      "2025-10-16",
+      "2026-02-11"
+     ]
+    },
+    "later": {
+     "n": 217,
+     "wins": 162,
+     "mean_price": 0.7488,
+     "pct_per_dollar": -2.39,
+     "usd_per_trade": -2.76,
+     "usd_total": -598.61,
+     "cost_total": 4378.33,
+     "median_size_usd": 4.0,
+     "median_first_fill_usd": 4.0,
+     "median_delay_min": 24.7,
+     "period": [
+      "2026-02-12",
+      "2026-11-17"
+     ]
+    }
+   }
+  }
+ },
+ "D 11Z | real": {
+  "entries": 698,
+  "bands": {
+   "rule 0.03-0.50": {
+    "all": {
+     "n": 80,
+     "wins": 25,
+     "mean_price": 0.2773,
+     "pct_per_dollar": 18.04,
+     "usd_per_trade": 23.75,
+     "usd_total": 1900.2,
+     "cost_total": 3857.33,
+     "median_size_usd": 20.0,
+     "median_first_fill_usd": 8.72,
+     "median_delay_min": 12.6,
+     "period": [
+      "2025-10-21",
+      "2026-11-09"
+     ],
+     "ci95_pct_per_dollar": [
+      -31.02,
+      74.35
+     ],
+     "mc2_p": 0.2078
+    },
+    "early": {
+     "n": 40,
+     "wins": 10,
+     "mean_price": 0.2769,
+     "pct_per_dollar": 15.52,
+     "usd_per_trade": 33.26,
+     "usd_total": 1330.58,
+     "cost_total": 2083.59,
+     "median_size_usd": 20.0,
+     "median_first_fill_usd": 8.72,
+     "median_delay_min": 11.6,
+     "period": [
+      "2025-10-21",
+      "2026-02-18"
+     ],
+     "ci95_pct_per_dollar": [
+      -62.82,
+      123.08
+     ],
+     "mc2_p": 0.274
+    },
+    "later": {
+     "n": 40,
+     "wins": 15,
+     "mean_price": 0.2777,
+     "pct_per_dollar": 20.56,
+     "usd_per_trade": 14.24,
+     "usd_total": 569.62,
+     "cost_total": 1773.73,
+     "median_size_usd": 16.18,
+     "median_first_fill_usd": 9.01,
+     "median_delay_min": 15.5,
+     "period": [
+      "2026-02-19",
+      "2026-11-09"
+     ],
+     "ci95_pct_per_dollar": [
+      -29.63,
+      78.05
+     ],
+     "mc2_p": 0.22725
+    },
+    "screen_same_markets": {
+     "n": 80,
+     "mean_screen_price": 0.2749,
+     "mean_entry_price": 0.2773,
+     "entry_minus_screen_c": 0.24
+    },
+    "split_date": "2026-02-19"
+   },
+   "0.03-0.20": {
+    "all": {
+     "n": 20,
+     "wins": 4,
+     "mean_price": 0.1199,
+     "pct_per_dollar": 74.35,
+     "usd_per_trade": 41.36,
+     "usd_total": 827.19,
+     "cost_total": 1000.29,
+     "median_size_usd": 18.09,
+     "median_first_fill_usd": 7.76,
+     "median_delay_min": 10.4,
+     "period": [
+      "2025-10-21",
+      "2026-11-05"
+     ],
+     "ci95_pct_per_dollar": [
+      -70.85,
+      279.53
+     ]
+    },
+    "early": {
+     "n": 10,
+     "wins": 2,
+     "mean_price": 0.1094,
+     "pct_per_dollar": 134.59,
+     "usd_per_trade": 75.94,
+     "usd_total": 759.41,
+     "cost_total": 402.93,
+     "median_size_usd": 21.56,
+     "median_first_fill_usd": 8.0,
+     "median_delay_min": 7.5,
+     "period": [
+      "2025-10-21",
+      "2026-02-12"
+     ],
+     "ci95_pct_per_dollar": [
+      -100.0,
+      544.93
+     ]
+    },
+    "later": {
+     "n": 10,
+     "wins": 2,
+     "mean_price": 0.1304,
+     "pct_per_dollar": 14.12,
+     "usd_per_trade": 6.78,
+     "usd_total": 67.78,
+     "cost_total": 597.37,
+     "median_size_usd": 11.8,
+     "median_first_fill_usd": 6.71,
+     "median_delay_min": 10.5,
+     "period": [
+      "2026-02-18",
+      "2026-11-05"
+     ],
+     "ci95_pct_per_dollar": [
+      -100.27,
+      180.96
+     ]
+    }
+   },
+   "0.20-0.35": {
+    "all": {
+     "n": 35,
+     "wins": 7,
+     "mean_price": 0.2715,
+     "pct_per_dollar": -25.7,
+     "usd_per_trade": 3.73,
+     "usd_total": 130.38,
+     "cost_total": 1424.21,
+     "median_size_usd": 17.52,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 12.4,
+     "period": [
+      "2025-10-29",
+      "2026-11-09"
+     ],
+     "ci95_pct_per_dollar": [
+      -71.96,
+      25.88
+     ]
+    },
+    "early": {
+     "n": 17,
+     "wins": 2,
+     "mean_price": 0.2729,
+     "pct_per_dollar": -46.22,
+     "usd_per_trade": 11.63,
+     "usd_total": 197.79,
+     "cost_total": 868.55,
+     "median_size_usd": 20.0,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 10.2,
+     "period": [
+      "2025-10-29",
+      "2026-02-19"
+     ],
+     "ci95_pct_per_dollar": [
+      -100.0,
+      36.97
+     ]
+    },
+    "later": {
+     "n": 18,
+     "wins": 5,
+     "mean_price": 0.2701,
+     "pct_per_dollar": -6.32,
+     "usd_per_trade": -3.75,
+     "usd_total": -67.41,
+     "cost_total": 555.66,
+     "median_size_usd": 11.23,
+     "median_first_fill_usd": 7.5,
+     "median_delay_min": 13.9,
+     "period": [
+      "2026-02-19",
+      "2026-11-09"
+     ],
+     "ci95_pct_per_dollar": [
+      -78.15,
+      69.07
+     ]
+    }
+   },
+   "0.35-0.50": {
+    "all": {
+     "n": 25,
+     "wins": 14,
+     "mean_price": 0.4113,
+     "pct_per_dollar": 34.23,
+     "usd_per_trade": 37.71,
+     "usd_total": 942.63,
+     "cost_total": 1432.82,
+     "median_size_usd": 20.97,
+     "median_first_fill_usd": 20.0,
+     "median_delay_min": 17.9,
+     "period": [
+      "2025-10-22",
+      "2026-11-09"
+     ],
+     "ci95_pct_per_dollar": [
+      -14.02,
+      80.94
+     ]
+    },
+    "early": {
+     "n": 12,
+     "wins": 5,
+     "mean_price": 0.4125,
+     "pct_per_dollar": -3.57,
+     "usd_per_trade": 21.7,
+     "usd_total": 260.41,
+     "cost_total": 708.83,
+     "median_size_usd": 20.08,
+     "median_first_fill_usd": 15.0,
+     "median_delay_min": 13.5,
+     "period": [
+      "2025-10-22",
+      "2026-02-04"
+     ],
+     "ci95_pct_per_dollar": [
+      -62.98,
+      59.02
+     ]
+    },
+    "later": {
+     "n": 13,
+     "wins": 9,
+     "mean_price": 0.4102,
+     "pct_per_dollar": 69.12,
+     "usd_per_trade": 52.48,
+     "usd_total": 682.21,
+     "cost_total": 723.99,
+     "median_size_usd": 24.05,
+     "median_first_fill_usd": 24.05,
+     "median_delay_min": 18.2,
+     "period": [
+      "2026-02-12",
+      "2026-11-09"
+     ],
+     "ci95_pct_per_dollar": [
+      6.87,
+      127.77
+     ]
+    }
+   },
+   "0.50-0.80": {
+    "all": {
+     "n": 97,
+     "wins": 70,
+     "mean_price": 0.692,
+     "pct_per_dollar": 4.16,
+     "usd_per_trade": 2.5,
+     "usd_total": 242.97,
+     "cost_total": 5867.75,
+     "median_size_usd": 34.4,
+     "median_first_fill_usd": 10.0,
+     "median_delay_min": 25.3,
+     "period": [
+      "2025-10-21",
+      "2026-11-09"
+     ],
+     "ci95_pct_per_dollar": [
+      -8.85,
+      17.47
+     ]
+    },
+    "early": {
+     "n": 48,
+     "wins": 31,
+     "mean_price": 0.6963,
+     "pct_per_dollar": -8.35,
+     "usd_per_trade": -7.82,
+     "usd_total": -375.42,
+     "cost_total": 2941.48,
+     "median_size_usd": 35.01,
+     "median_first_fill_usd": 10.0,
+     "median_delay_min": 21.2,
+     "period": [
+      "2025-10-21",
+      "2026-02-05"
+     ],
+     "ci95_pct_per_dollar": [
+      -27.93,
+      11.63
+     ]
+    },
+    "later": {
+     "n": 49,
+     "wins": 39,
+     "mean_price": 0.6877,
+     "pct_per_dollar": 16.41,
+     "usd_per_trade": 12.62,
+     "usd_total": 618.4,
+     "cost_total": 2926.26,
+     "median_size_usd": 33.86,
+     "median_first_fill_usd": 12.0,
+     "median_delay_min": 30.1,
+     "period": [
+      "2026-02-06",
+      "2026-11-09"
+     ],
+     "ci95_pct_per_dollar": [
+      -1.16,
+      32.15
+     ]
+    }
+   },
+   "0.80-0.97": {
+    "all": {
+     "n": 315,
+     "wins": 277,
+     "mean_price": 0.9034,
+     "pct_per_dollar": -2.5,
+     "usd_per_trade": -1.11,
+     "usd_total": -349.68,
+     "cost_total": 24680.09,
+     "median_size_usd": 46.93,
+     "median_first_fill_usd": 9.99,
+     "median_delay_min": 16.4,
+     "period": [
+      "2025-10-17",
+      "2026-11-17"
+     ],
+     "ci95_pct_per_dollar": [
+      -6.76,
+      1.38
+     ]
+    },
+    "early": {
+     "n": 157,
+     "wins": 139,
+     "mean_price": 0.8976,
+     "pct_per_dollar": -1.23,
+     "usd_per_trade": -1.76,
+     "usd_total": -276.15,
+     "cost_total": 12855.77,
+     "median_size_usd": 57.0,
+     "median_first_fill_usd": 10.0,
+     "median_delay_min": 16.1,
+     "period": [
+      "2025-10-17",
+      "2026-02-05"
+     ],
+     "ci95_pct_per_dollar": [
+      -7.1,
+      3.99
+     ]
+    },
+    "later": {
+     "n": 158,
+     "wins": 138,
+     "mean_price": 0.9093,
+     "pct_per_dollar": -3.76,
+     "usd_per_trade": -0.47,
+     "usd_total": -73.53,
+     "cost_total": 11824.32,
+     "median_size_usd": 35.73,
+     "median_first_fill_usd": 9.09,
+     "median_delay_min": 17.9,
+     "period": [
+      "2026-02-09",
+      "2026-11-17"
+     ],
+     "ci95_pct_per_dollar": [
+      -9.82,
+      1.83
+     ]
+    }
+   },
+   "all 0.03-0.97": {
+    "all": {
+     "n": 492,
+     "wins": 372,
+     "mean_price": 0.7599,
+     "pct_per_dollar": 2.15,
+     "usd_per_trade": 3.65,
+     "usd_total": 1793.49,
+     "cost_total": 34405.17,
+     "median_size_usd": 33.38,
+     "median_first_fill_usd": 10.0,
+     "median_delay_min": 16.4,
+     "period": [
+      "2025-10-17",
+      "2026-11-17"
+     ],
+     "ci95_pct_per_dollar": [
+      -6.16,
+      12.69
+     ]
+    },
+    "early": {
+     "n": 246,
+     "wins": 189,
+     "mean_price": 0.7765,
+     "pct_per_dollar": 3.91,
+     "usd_per_trade": 3.25,
+     "usd_total": 799.09,
+     "cost_total": 18271.8,
+     "median_size_usd": 36.33,
+     "median_first_fill_usd": 10.0,
+     "median_delay_min": 14.6,
+     "period": [
+      "2025-10-17",
+      "2026-02-10"
+     ],
+     "ci95_pct_per_dollar": [
+      -9.42,
+      22.13
+     ]
+    },
+    "later": {
+     "n": 246,
+     "wins": 183,
+     "mean_price": 0.7434,
+     "pct_per_dollar": 0.4,
+     "usd_per_trade": 4.04,
+     "usd_total": 994.4,
+     "cost_total": 16133.37,
+     "median_size_usd": 25.29,
+     "median_first_fill_usd": 10.0,
+     "median_delay_min": 18.6,
+     "period": [
+      "2026-02-10",
+      "2026-11-17"
+     ],
+     "ci95_pct_per_dollar": [
+      -9.16,
+      10.7
+     ]
+    }
+   }
+  }
+ },
+ "D 11Z | placebo_day_before": {
+  "entries": 394,
+  "bands": {
+   "rule 0.03-0.50": {
+    "all": {
+     "n": 36,
+     "wins": 13,
+     "mean_price": 0.3547,
+     "pct_per_dollar": 37.76,
+     "usd_per_trade": 2.0,
+     "usd_total": 72.13,
+     "cost_total": 1138.55,
+     "median_size_usd": 14.65,
+     "median_first_fill_usd": 9.81,
+     "median_delay_min": 36.1,
+     "period": [
+      "2025-10-20",
+      "2026-11-09"
+     ]
+    },
+    "early": {
+     "n": 18,
+     "wins": 6,
+     "mean_price": 0.367,
+     "pct_per_dollar": -15.08,
+     "usd_per_trade": -1.73,
+     "usd_total": -31.17,
+     "cost_total": 578.47,
+     "median_size_usd": 12.79,
+     "median_first_fill_usd": 4.57,
+     "median_delay_min": 21.8,
+     "period": [
+      "2025-10-20",
+      "2026-02-24"
+     ]
+    },
+    "later": {
+     "n": 18,
+     "wins": 7,
+     "mean_price": 0.3424,
+     "pct_per_dollar": 90.6,
+     "usd_per_trade": 5.74,
+     "usd_total": 103.3,
+     "cost_total": 560.09,
+     "median_size_usd": 14.65,
+     "median_first_fill_usd": 14.65,
+     "median_delay_min": 45.3,
+     "period": [
+      "2026-02-25",
+      "2026-11-09"
+     ]
+    }
+   },
+   "0.03-0.20": {
+    "all": {
+     "n": 1,
+     "wins": 1,
+     "mean_price": 0.07,
+     "pct_per_dollar": 1327.64,
+     "usd_per_trade": 2.79,
+     "usd_total": 2.79,
+     "cost_total": 0.21,
+     "median_size_usd": 0.21,
+     "median_first_fill_usd": 0.21,
+     "median_delay_min": 50.0,
+     "period": [
+      "2026-05-03",
+      "2026-05-03"
+     ]
+    },
+    "early": {
+     "n": 0
+    },
+    "later": {
+     "n": 1,
+     "wins": 1,
+     "mean_price": 0.07,
+     "pct_per_dollar": 1327.64,
+     "usd_per_trade": 2.79,
+     "usd_total": 2.79,
+     "cost_total": 0.21,
+     "median_size_usd": 0.21,
+     "median_first_fill_usd": 0.21,
+     "median_delay_min": 50.0,
+     "period": [
+      "2026-05-03",
+      "2026-05-03"
+     ]
+    }
+   },
+   "0.20-0.35": {
+    "all": {
+     "n": 16,
+     "wins": 6,
+     "mean_price": 0.2828,
+     "pct_per_dollar": 31.65,
+     "usd_per_trade": 1.39,
+     "usd_total": 22.29,
+     "cost_total": 231.95,
+     "median_size_usd": 11.6,
+     "median_first_fill_usd": 9.81,
+     "median_delay_min": 41.6,
+     "period": [
+      "2025-10-20",
+      "2026-11-09"
+     ]
+    },
+    "early": {
+     "n": 8,
+     "wins": 2,
+     "mean_price": 0.2767,
+     "pct_per_dollar": -8.48,
+     "usd_per_trade": 6.12,
+     "usd_total": 48.98,
+     "cost_total": 82.12,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 7.31,
+     "median_delay_min": 31.6,
+     "period": [
+      "2025-10-20",
+      "2026-04-22"
+     ]
+    },
+    "later": {
+     "n": 8,
+     "wins": 4,
+     "mean_price": 0.2889,
+     "pct_per_dollar": 71.77,
+     "usd_per_trade": -3.34,
+     "usd_total": -26.69,
+     "cost_total": 149.83,
+     "median_size_usd": 14.65,
+     "median_first_fill_usd": 14.65,
+     "median_delay_min": 48.0,
+     "period": [
+      "2026-04-22",
+      "2026-11-09"
+     ]
+    }
+   },
+   "0.35-0.50": {
+    "all": {
+     "n": 19,
+     "wins": 6,
+     "mean_price": 0.4303,
+     "pct_per_dollar": -24.97,
+     "usd_per_trade": 2.48,
+     "usd_total": 47.05,
+     "cost_total": 906.39,
+     "median_size_usd": 42.3,
+     "median_first_fill_usd": 20.0,
+     "median_delay_min": 33.3,
+     "period": [
+      "2025-10-22",
+      "2026-11-04"
+     ]
+    },
+    "early": {
+     "n": 9,
+     "wins": 3,
+     "mean_price": 0.4189,
+     "pct_per_dollar": -22.4,
+     "usd_per_trade": -27.26,
+     "usd_total": -245.34,
+     "cost_total": 349.48,
+     "median_size_usd": 4.24,
+     "median_first_fill_usd": 1.0,
+     "median_delay_min": 17.7,
+     "period": [
+      "2025-10-22",
+      "2025-11-10"
+     ]
+    },
+    "later": {
+     "n": 10,
+     "wins": 3,
+     "mean_price": 0.4405,
+     "pct_per_dollar": -27.29,
+     "usd_per_trade": 29.24,
+     "usd_total": 292.39,
+     "cost_total": 556.91,
+     "median_size_usd": 44.13,
+     "median_first_fill_usd": 35.75,
+     "median_delay_min": 34.2,
+     "period": [
+      "2026-01-15",
+      "2026-11-04"
+     ]
+    }
+   },
+   "0.50-0.80": {
+    "all": {
+     "n": 95,
+     "wins": 61,
+     "mean_price": 0.6845,
+     "pct_per_dollar": -6.82,
+     "usd_per_trade": -6.2,
+     "usd_total": -589.38,
+     "cost_total": 3603.72,
+     "median_size_usd": 15.0,
+     "median_first_fill_usd": 7.5,
+     "median_delay_min": 23.3,
+     "period": [
+      "2025-10-16",
+      "2026-11-03"
+     ]
+    },
+    "early": {
+     "n": 47,
+     "wins": 32,
+     "mean_price": 0.6933,
+     "pct_per_dollar": -1.25,
+     "usd_per_trade": -7.07,
+     "usd_total": -332.38,
+     "cost_total": 1941.68,
+     "median_size_usd": 11.0,
+     "median_first_fill_usd": 10.0,
+     "median_delay_min": 25.9,
+     "period": [
+      "2025-10-16",
+      "2026-02-04"
+     ]
+    },
+    "later": {
+     "n": 48,
+     "wins": 29,
+     "mean_price": 0.6758,
+     "pct_per_dollar": -12.28,
+     "usd_per_trade": -5.35,
+     "usd_total": -257.0,
+     "cost_total": 1662.04,
+     "median_size_usd": 17.48,
+     "median_first_fill_usd": 5.75,
+     "median_delay_min": 23.0,
+     "period": [
+      "2026-02-08",
+      "2026-11-03"
+     ]
+    }
+   },
+   "0.80-0.97": {
+    "all": {
+     "n": 255,
+     "wins": 223,
+     "mean_price": 0.8851,
+     "pct_per_dollar": -1.03,
+     "usd_per_trade": 1.1,
+     "usd_total": 281.57,
+     "cost_total": 10334.34,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 24.9,
+     "period": [
+      "2025-10-20",
+      "2026-11-16"
+     ]
+    },
+    "early": {
+     "n": 127,
+     "wins": 109,
+     "mean_price": 0.8801,
+     "pct_per_dollar": -2.44,
+     "usd_per_trade": 1.44,
+     "usd_total": 182.32,
+     "cost_total": 6072.74,
+     "median_size_usd": 18.77,
+     "median_first_fill_usd": 6.0,
+     "median_delay_min": 25.9,
+     "period": [
+      "2025-10-20",
+      "2026-02-01"
+     ]
+    },
+    "later": {
+     "n": 128,
+     "wins": 114,
+     "mean_price": 0.8902,
+     "pct_per_dollar": 0.38,
+     "usd_per_trade": 0.78,
+     "usd_total": 99.25,
+     "cost_total": 4261.6,
+     "median_size_usd": 8.59,
+     "median_first_fill_usd": 4.7,
+     "median_delay_min": 22.5,
+     "period": [
+      "2026-02-02",
+      "2026-11-16"
+     ]
+    }
+   },
+   "all 0.03-0.97": {
+    "all": {
+     "n": 386,
+     "wins": 297,
+     "mean_price": 0.7863,
+     "pct_per_dollar": 1.16,
+     "usd_per_trade": -0.61,
+     "usd_total": -235.68,
+     "cost_total": 15076.62,
+     "median_size_usd": 11.24,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 24.9,
+     "period": [
+      "2025-10-16",
+      "2026-11-16"
+     ]
+    },
+    "early": {
+     "n": 193,
+     "wins": 150,
+     "mean_price": 0.7983,
+     "pct_per_dollar": -3.63,
+     "usd_per_trade": -1.34,
+     "usd_total": -258.73,
+     "cost_total": 8443.8,
+     "median_size_usd": 13.85,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 25.9,
+     "period": [
+      "2025-10-16",
+      "2026-02-03"
+     ]
+    },
+    "later": {
+     "n": 193,
+     "wins": 147,
+     "mean_price": 0.7743,
+     "pct_per_dollar": 5.96,
+     "usd_per_trade": 0.12,
+     "usd_total": 23.05,
+     "cost_total": 6632.82,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 4.99,
+     "median_delay_min": 24.3,
+     "period": [
+      "2026-02-03",
+      "2026-11-16"
+     ]
+    }
+   }
+  }
+ },
+ "report +300s | real": {
+  "entries": 185,
+  "bands": {
+   "rule 0.03-0.50": {
+    "all": {
+     "n": 3,
+     "wins": 0,
+     "mean_price": 0.2093,
+     "pct_per_dollar": -100.0,
+     "usd_per_trade": -24.77,
+     "usd_total": -74.31,
+     "cost_total": 74.31,
+     "median_size_usd": 20.0,
+     "median_first_fill_usd": 2.0,
+     "median_delay_min": 13.4,
+     "period": [
+      "2025-10-23",
+      "2025-11-05"
+     ],
+     "ci95_pct_per_dollar": null,
+     "mc2_p": 1.0
+    },
+    "early": {
+     "n": 1,
+     "wins": 0,
+     "mean_price": 0.4,
+     "pct_per_dollar": -100.0,
+     "usd_per_trade": -15.33,
+     "usd_total": -15.33,
+     "cost_total": 15.33,
+     "median_size_usd": 15.33,
+     "median_first_fill_usd": 2.0,
+     "median_delay_min": 2.1,
+     "period": [
+      "2025-10-23",
+      "2025-10-23"
+     ],
+     "ci95_pct_per_dollar": null,
+     "mc2_p": 1.0
+    },
+    "later": {
+     "n": 2,
+     "wins": 0,
+     "mean_price": 0.114,
+     "pct_per_dollar": -100.0,
+     "usd_per_trade": -29.49,
+     "usd_total": -58.98,
+     "cost_total": 58.98,
+     "median_size_usd": 29.49,
+     "median_first_fill_usd": 11.0,
+     "median_delay_min": 18.5,
+     "period": [
+      "2025-11-05",
+      "2025-11-05"
+     ],
+     "ci95_pct_per_dollar": null,
+     "mc2_p": 1.0
+    },
+    "screen_same_markets": {
+     "n": 3,
+     "mean_screen_price": 0.0309,
+     "mean_entry_price": 0.2093,
+     "entry_minus_screen_c": 17.85
+    }
+   },
+   "0.03-0.20": {
+    "all": {
+     "n": 2,
+     "wins": 0,
+     "mean_price": 0.114,
+     "pct_per_dollar": -100.0,
+     "usd_per_trade": -29.49,
+     "usd_total": -58.98,
+     "cost_total": 58.98,
+     "median_size_usd": 29.49,
+     "median_first_fill_usd": 11.0,
+     "median_delay_min": 18.5,
+     "period": [
+      "2025-11-05",
+      "2025-11-05"
+     ],
+     "ci95_pct_per_dollar": null
+    },
+    "early": {
+     "n": 1,
+     "wins": 0,
+     "mean_price": 0.068,
+     "pct_per_dollar": -100.0,
+     "usd_per_trade": -38.98,
+     "usd_total": -38.98,
+     "cost_total": 38.98,
+     "median_size_usd": 38.98,
+     "median_first_fill_usd": 2.0,
+     "median_delay_min": 13.4,
+     "period": [
+      "2025-11-05",
+      "2025-11-05"
+     ],
+     "ci95_pct_per_dollar": null
+    },
+    "later": {
+     "n": 1,
+     "wins": 0,
+     "mean_price": 0.16,
+     "pct_per_dollar": -100.0,
+     "usd_per_trade": -20.0,
+     "usd_total": -20.0,
+     "cost_total": 20.0,
+     "median_size_usd": 20.0,
+     "median_first_fill_usd": 20.0,
+     "median_delay_min": 23.6,
+     "period": [
+      "2025-11-05",
+      "2025-11-05"
+     ],
+     "ci95_pct_per_dollar": null
+    }
+   },
+   "0.20-0.35": {
+    "all": {
+     "n": 0
+    },
+    "early": {
+     "n": 0
+    },
+    "later": {
+     "n": 0
+    }
+   },
+   "0.35-0.50": {
+    "all": {
+     "n": 1,
+     "wins": 0,
+     "mean_price": 0.4,
+     "pct_per_dollar": -100.0,
+     "usd_per_trade": -15.33,
+     "usd_total": -15.33,
+     "cost_total": 15.33,
+     "median_size_usd": 15.33,
+     "median_first_fill_usd": 2.0,
+     "median_delay_min": 2.1,
+     "period": [
+      "2025-10-23",
+      "2025-10-23"
+     ],
+     "ci95_pct_per_dollar": null
+    },
+    "early": {
+     "n": 0,
+     "ci95_pct_per_dollar": null
+    },
+    "later": {
+     "n": 1,
+     "wins": 0,
+     "mean_price": 0.4,
+     "pct_per_dollar": -100.0,
+     "usd_per_trade": -15.33,
+     "usd_total": -15.33,
+     "cost_total": 15.33,
+     "median_size_usd": 15.33,
+     "median_first_fill_usd": 2.0,
+     "median_delay_min": 2.1,
+     "period": [
+      "2025-10-23",
+      "2025-10-23"
+     ],
+     "ci95_pct_per_dollar": null
+    }
+   },
+   "0.50-0.80": {
+    "all": {
+     "n": 11,
+     "wins": 8,
+     "mean_price": 0.6512,
+     "pct_per_dollar": 12.46,
+     "usd_per_trade": -10.0,
+     "usd_total": -109.99,
+     "cost_total": 366.82,
+     "median_size_usd": 21.0,
+     "median_first_fill_usd": 3.0,
+     "median_delay_min": 22.9,
+     "period": [
+      "2025-09-29",
+      "2026-08-24"
+     ],
+     "ci95_pct_per_dollar": [
+      -30.93,
+      53.17
+     ]
+    },
+    "early": {
+     "n": 5,
+     "wins": 3,
+     "mean_price": 0.6526,
+     "pct_per_dollar": -8.0,
+     "usd_per_trade": -30.94,
+     "usd_total": -154.7,
+     "cost_total": 263.31,
+     "median_size_usd": 21.59,
+     "median_first_fill_usd": 2.0,
+     "median_delay_min": 22.9,
+     "period": [
+      "2025-09-29",
+      "2026-02-10"
+     ],
+     "ci95_pct_per_dollar": [
+      -74.68,
+      58.68
+     ]
+    },
+    "later": {
+     "n": 6,
+     "wins": 5,
+     "mean_price": 0.65,
+     "pct_per_dollar": 29.52,
+     "usd_per_trade": 7.45,
+     "usd_total": 44.71,
+     "cost_total": 103.51,
+     "median_size_usd": 13.27,
+     "median_first_fill_usd": 4.0,
+     "median_delay_min": 21.8,
+     "period": [
+      "2026-02-18",
+      "2026-08-24"
+     ],
+     "ci95_pct_per_dollar": [
+      -24.98,
+      74.8
+     ]
+    }
+   },
+   "0.80-0.97": {
+    "all": {
+     "n": 28,
+     "wins": 21,
+     "mean_price": 0.8783,
+     "pct_per_dollar": -14.59,
+     "usd_per_trade": -15.62,
+     "usd_total": -437.45,
+     "cost_total": 2278.11,
+     "median_size_usd": 50.17,
+     "median_first_fill_usd": 17.79,
+     "median_delay_min": 12.5,
+     "period": [
+      "2025-09-29",
+      "2026-04-22"
+     ],
+     "ci95_pct_per_dollar": [
+      -33.42,
+      2.99
+     ]
+    },
+    "early": {
+     "n": 14,
+     "wins": 12,
+     "mean_price": 0.8734,
+     "pct_per_dollar": -2.82,
+     "usd_per_trade": -3.24,
+     "usd_total": -45.43,
+     "cost_total": 1374.91,
+     "median_size_usd": 84.6,
+     "median_first_fill_usd": 37.75,
+     "median_delay_min": 10.3,
+     "period": [
+      "2025-09-29",
+      "2025-10-17"
+     ],
+     "ci95_pct_per_dollar": [
+      -27.06,
+      14.49
+     ]
+    },
+    "later": {
+     "n": 14,
+     "wins": 9,
+     "mean_price": 0.8831,
+     "pct_per_dollar": -26.35,
+     "usd_per_trade": -28.0,
+     "usd_total": -392.03,
+     "cost_total": 903.21,
+     "median_size_usd": 17.28,
+     "median_first_fill_usd": 15.18,
+     "median_delay_min": 19.7,
+     "period": [
+      "2025-10-21",
+      "2026-04-22"
+     ],
+     "ci95_pct_per_dollar": [
+      -57.81,
+      0.34
+     ]
+    }
+   },
+   "all 0.03-0.97": {
+    "all": {
+     "n": 42,
+     "wins": 29,
+     "mean_price": 0.771,
+     "pct_per_dollar": -13.6,
+     "usd_per_trade": -14.8,
+     "usd_total": -621.76,
+     "cost_total": 2719.25,
+     "median_size_usd": 26.51,
+     "median_first_fill_usd": 12.38,
+     "median_delay_min": 15.1,
+     "period": [
+      "2025-09-29",
+      "2026-08-24"
+     ],
+     "ci95_pct_per_dollar": [
+      -32.14,
+      4.13
+     ]
+    },
+    "early": {
+     "n": 21,
+     "wins": 17,
+     "mean_price": 0.8133,
+     "pct_per_dollar": -1.41,
+     "usd_per_trade": -10.24,
+     "usd_total": -215.07,
+     "cost_total": 1683.16,
+     "median_size_usd": 45.92,
+     "median_first_fill_usd": 16.2,
+     "median_delay_min": 12.7,
+     "period": [
+      "2025-09-29",
+      "2025-10-28"
+     ],
+     "ci95_pct_per_dollar": [
+      -24.42,
+      18.52
+     ]
+    },
+    "later": {
+     "n": 21,
+     "wins": 12,
+     "mean_price": 0.7287,
+     "pct_per_dollar": -25.8,
+     "usd_per_trade": -19.37,
+     "usd_total": -406.69,
+     "cost_total": 1036.09,
+     "median_size_usd": 20.55,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 16.7,
+     "period": [
+      "2025-11-03",
+      "2026-08-24"
+     ],
+     "ci95_pct_per_dollar": [
+      -53.62,
+      4.8
+     ]
+    }
+   }
+  }
+ },
+ "report +300s | placebo_day_before": {
+  "entries": 585,
+  "bands": {
+   "rule 0.03-0.50": {
+    "all": {
+     "n": 63,
+     "wins": 23,
+     "mean_price": 0.3273,
+     "pct_per_dollar": 8.7,
+     "usd_per_trade": -13.56,
+     "usd_total": -854.46,
+     "cost_total": 1808.33,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 20.3,
+     "period": [
+      "2025-10-22",
+      "2026-11-16"
+     ]
+    },
+    "early": {
+     "n": 31,
+     "wins": 13,
+     "mean_price": 0.3643,
+     "pct_per_dollar": 18.87,
+     "usd_per_trade": -19.48,
+     "usd_total": -603.84,
+     "cost_total": 1273.01,
+     "median_size_usd": 11.38,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 20.3,
+     "period": [
+      "2025-10-22",
+      "2026-02-17"
+     ]
+    },
+    "later": {
+     "n": 32,
+     "wins": 10,
+     "mean_price": 0.2916,
+     "pct_per_dollar": -1.15,
+     "usd_per_trade": -7.83,
+     "usd_total": -250.63,
+     "cost_total": 535.32,
+     "median_size_usd": 7.89,
+     "median_first_fill_usd": 5.82,
+     "median_delay_min": 20.1,
+     "period": [
+      "2026-02-24",
+      "2026-11-16"
+     ]
+    }
+   },
+   "0.03-0.20": {
+    "all": {
+     "n": 11,
+     "wins": 1,
+     "mean_price": 0.1487,
+     "pct_per_dollar": -52.61,
+     "usd_per_trade": -14.65,
+     "usd_total": -161.1,
+     "cost_total": 171.41,
+     "median_size_usd": 9.5,
+     "median_first_fill_usd": 4.36,
+     "median_delay_min": 24.6,
+     "period": [
+      "2026-02-17",
+      "2026-11-10"
+     ]
+    },
+    "early": {
+     "n": 5,
+     "wins": 0,
+     "mean_price": 0.137,
+     "pct_per_dollar": -100.0,
+     "usd_per_trade": -26.11,
+     "usd_total": -130.56,
+     "cost_total": 130.56,
+     "median_size_usd": 20.21,
+     "median_first_fill_usd": 6.65,
+     "median_delay_min": 24.6,
+     "period": [
+      "2026-02-17",
+      "2026-04-13"
+     ]
+    },
+    "later": {
+     "n": 6,
+     "wins": 1,
+     "mean_price": 0.1584,
+     "pct_per_dollar": -13.12,
+     "usd_per_trade": -5.09,
+     "usd_total": -30.54,
+     "cost_total": 40.86,
+     "median_size_usd": 6.25,
+     "median_first_fill_usd": 3.19,
+     "median_delay_min": 22.3,
+     "period": [
+      "2026-04-22",
+      "2026-11-10"
+     ]
+    }
+   },
+   "0.20-0.35": {
+    "all": {
+     "n": 21,
+     "wins": 8,
+     "mean_price": 0.283,
+     "pct_per_dollar": 42.09,
+     "usd_per_trade": -16.59,
+     "usd_total": -348.31,
+     "cost_total": 928.64,
+     "median_size_usd": 21.17,
+     "median_first_fill_usd": 10.0,
+     "median_delay_min": 19.1,
+     "period": [
+      "2025-10-28",
+      "2026-11-09"
+     ]
+    },
+    "early": {
+     "n": 10,
+     "wins": 5,
+     "mean_price": 0.3017,
+     "pct_per_dollar": 78.62,
+     "usd_per_trade": -6.16,
+     "usd_total": -61.63,
+     "cost_total": 516.44,
+     "median_size_usd": 21.12,
+     "median_first_fill_usd": 10.54,
+     "median_delay_min": 20.4,
+     "period": [
+      "2025-10-28",
+      "2026-02-02"
+     ]
+    },
+    "later": {
+     "n": 11,
+     "wins": 3,
+     "mean_price": 0.2659,
+     "pct_per_dollar": 8.88,
+     "usd_per_trade": -26.06,
+     "usd_total": -286.67,
+     "cost_total": 412.19,
+     "median_size_usd": 21.17,
+     "median_first_fill_usd": 10.0,
+     "median_delay_min": 18.5,
+     "period": [
+      "2026-02-03",
+      "2026-11-09"
+     ]
+    }
+   },
+   "0.35-0.50": {
+    "all": {
+     "n": 31,
+     "wins": 14,
+     "mean_price": 0.4208,
+     "pct_per_dollar": 7.84,
+     "usd_per_trade": -11.13,
+     "usd_total": -345.06,
+     "cost_total": 708.29,
+     "median_size_usd": 7.78,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 19.6,
+     "period": [
+      "2025-10-22",
+      "2026-11-16"
+     ]
+    },
+    "early": {
+     "n": 15,
+     "wins": 6,
+     "mean_price": 0.417,
+     "pct_per_dollar": -3.69,
+     "usd_per_trade": -24.46,
+     "usd_total": -366.87,
+     "cost_total": 542.58,
+     "median_size_usd": 10.0,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 17.1,
+     "period": [
+      "2025-10-22",
+      "2025-11-24"
+     ]
+    },
+    "later": {
+     "n": 16,
+     "wins": 8,
+     "mean_price": 0.4244,
+     "pct_per_dollar": 18.66,
+     "usd_per_trade": 1.36,
+     "usd_total": 21.81,
+     "cost_total": 165.71,
+     "median_size_usd": 7.49,
+     "median_first_fill_usd": 6.39,
+     "median_delay_min": 21.3,
+     "period": [
+      "2026-01-13",
+      "2026-11-16"
+     ]
+    }
+   },
+   "0.50-0.80": {
+    "all": {
+     "n": 142,
+     "wins": 98,
+     "mean_price": 0.6932,
+     "pct_per_dollar": 0.08,
+     "usd_per_trade": -2.68,
+     "usd_total": -380.33,
+     "cost_total": 4406.06,
+     "median_size_usd": 9.92,
+     "median_first_fill_usd": 5.0,
+     "median_delay_min": 20.0,
+     "period": [
+      "2025-10-12",
+      "2026-11-22"
+     ]
+    },
+    "early": {
+     "n": 71,
+     "wins": 45,
+     "mean_price": 0.695,
+     "pct_per_dollar": -8.42,
+     "usd_per_trade": -6.47,
+     "usd_total": -459.03,
+     "cost_total": 2788.19,
+     "median_size_usd": 12.0,
+     "median_first_fill_usd": 4.08,
+     "median_delay_min": 18.5,
+     "period": [
+      "2025-10-12",
+      "2026-02-11"
+     ]
+    },
+    "later": {
+     "n": 71,
+     "wins": 53,
+     "mean_price": 0.6913,
+     "pct_per_dollar": 8.57,
+     "usd_per_trade": 1.11,
+     "usd_total": 78.7,
+     "cost_total": 1617.87,
+     "median_size_usd": 8.0,
+     "median_first_fill_usd": 6.7,
+     "median_delay_min": 25.3,
+     "period": [
+      "2026-02-11",
+      "2026-11-22"
+     ]
+    }
+   },
+   "0.80-0.97": {
+    "all": {
+     "n": 368,
+     "wins": 325,
+     "mean_price": 0.8914,
+     "pct_per_dollar": -0.89,
+     "usd_per_trade": 1.59,
+     "usd_total": 584.14,
+     "cost_total": 19894.67,
+     "median_size_usd": 20.0,
+     "median_first_fill_usd": 7.0,
+     "median_delay_min": 18.6,
+     "period": [
+      "2025-09-29",
+      "2026-11-16"
+     ]
+    },
+    "early": {
+     "n": 184,
+     "wins": 159,
+     "mean_price": 0.8862,
+     "pct_per_dollar": -2.53,
+     "usd_per_trade": 0.53,
+     "usd_total": 96.74,
+     "cost_total": 11168.95,
+     "median_size_usd": 24.75,
+     "median_first_fill_usd": 7.25,
+     "median_delay_min": 15.0,
+     "period": [
+      "2025-09-29",
+      "2026-02-08"
+     ]
+    },
+    "later": {
+     "n": 184,
+     "wins": 166,
+     "mean_price": 0.8966,
+     "pct_per_dollar": 0.75,
+     "usd_per_trade": 2.65,
+     "usd_total": 487.4,
+     "cost_total": 8725.72,
+     "median_size_usd": 17.0,
+     "median_first_fill_usd": 6.84,
+     "median_delay_min": 20.8,
+     "period": [
+      "2026-02-08",
+      "2026-11-16"
+     ]
+    }
+   },
+   "all 0.03-0.97": {
+    "all": {
+     "n": 573,
+     "wins": 446,
+     "mean_price": 0.7803,
+     "pct_per_dollar": 0.4,
+     "usd_per_trade": -1.14,
+     "usd_total": -650.65,
+     "cost_total": 26109.06,
+     "median_size_usd": 15.0,
+     "median_first_fill_usd": 6.0,
+     "median_delay_min": 19.4,
+     "period": [
+      "2025-09-29",
+      "2026-11-22"
+     ]
+    },
+    "early": {
+     "n": 286,
+     "wins": 219,
+     "mean_price": 0.791,
+     "pct_per_dollar": -1.77,
+     "usd_per_trade": -2.91,
+     "usd_total": -832.44,
+     "cost_total": 15305.06,
+     "median_size_usd": 20.46,
+     "median_first_fill_usd": 5.53,
+     "median_delay_min": 15.8,
+     "period": [
+      "2025-09-29",
+      "2026-02-09"
+     ]
+    },
+    "later": {
+     "n": 287,
+     "wins": 227,
+     "mean_price": 0.7696,
+     "pct_per_dollar": 2.57,
+     "usd_per_trade": 0.63,
+     "usd_total": 181.79,
+     "cost_total": 10803.99,
+     "median_size_usd": 10.19,
+     "median_first_fill_usd": 6.65,
+     "median_delay_min": 21.5,
+     "period": [
+      "2026-02-09",
+      "2026-11-22"
+     ]
+    }
+   }
+  }
+ }
+}
