@@ -95,4 +95,16 @@ with gzip.open(os.path.join(d, "ps_sample_1.jsonl.gz"), "wt") as f:
 R = go(d, ["death"])
 chk("no deaths field: UNAVAILABLE, 0 events", R["death"]["verdict"]["result"] == "UNAVAILABLE" or R["death"]["kept_kills"] == 0 if "kept_kills" in R["death"] else True, R["death"].get("verdict"))
 chk("probe reports 0 with_deaths", D.probe(rows)["with_deaths"] == 0, D.probe(rows))
+# probe_raw on raw-hour layout
+rd = tempfile.mkdtemp()
+def hour(name, rows):
+    with gzip.open(os.path.join(rd, name), "wt") as f:
+        for r in rows: f.write(json.dumps(r) + "\n")
+hour("pandascore_2026112108.jsonl.gz", [dict(match_id=1, recv_ns=1, payload=pl(5, 5, 1, 0, 0)), dict(match_id=1, recv_ns=2, payload=pl(5, 4, 1, 0, 1))])
+hour("pandascore_2026112109.jsonl.gz", [dict(match_id=2, recv_ns=1, payload=pl(5, 5, 1, 0, 0, with_deaths=False))])
+files = sorted(os.path.join(rd, x) for x in os.listdir(rd))
+pr = D.probe_raw(files); chk("probe_raw counts both hours, 3 round messages, 2 with deaths", (pr["files"], pr["cs2_round_messages"], pr["with_deaths_parsed"]) == (2, 3, 2), pr)
+chk("probe_raw reports the JSON path of deaths", pr["first_path"] == ".current_round.home_team.players[0].deaths", pr["first_path"])
+pr = D.probe_raw(files, {"2026112109"}); chk("probe_raw hours filter; hour without deaths -> 0 with deaths (not silently counted)", (pr["files"], pr["with_deaths_parsed"], pr["with_deaths_anywhere"]) == (1, 0, 0), pr)
+alt = dict(game_id=1, current_round=dict(round_number=1), home_team=dict(score=0, stats=dict(deaths=3))); chk("key path finds a deaths key at an unexpected place but parsed stays 0 (path mismatch is visible)", D.find_key_path(alt) == ".home_team.stats.deaths" and D.team_deaths(alt, "home_team") is None)
 print("FAILS:", len(fails), fails); sys.exit(1 if fails else 0)

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """DEATH-COUNTER kill signal for PandaScore CS2 + cross-check against alive/kills. Read-only, offline.
 usage: python3 -I feeds/ps_death_signal.py SAMPLEDIR PMCS2DIR [--L 0.5] [--delay 1.0] [--usd 200] [--nplacebo 20] [--arms alive,death,death_only] [--out result.json]
+       python3 -I feeds/ps_death_signal.py --probe-raw RAWDIR [HOURS_FILE]   (no sample rebuild: reads raw capture hours; prints where `deaths` sits and how many messages carry it)
        python3 -I feeds/ps_death_signal.py --probe SAMPLEDIR       (field coverage only: where `deaths` sits, how many messages carry it; run this FIRST)
 Same scorer, same pre-set rules and same inputs as P982 (feeds/ps_p270_recheck.py, verdict 395b2f4ca0): this file only swaps WHICH events are scored.
 Arms (each scored by ps_p270_recheck.run/report, nothing else changes):
@@ -55,6 +56,45 @@ def probe(rows):
     n = sum(1 for r in rows if isinstance(r.get("payload"), dict) and (r["payload"].get("current_round") or {}) and r["payload"].get("game_id") is not None)
     s = snaps(rows); k = sum(1 for c in s if c["dt"]["home_team"] is not None and c["dt"]["away_team"] is not None)
     return dict(round_messages=n, with_deaths=k)
+
+
+def find_key_path(o, key="deaths", path=""):
+    """JSON path of the first occurrence of `key` anywhere in a payload (lists as [0]); None if absent."""
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if k == key: return path + "." + k
+            r = find_key_path(v, key, path + "." + k)
+            if r: return r
+    elif isinstance(o, list):
+        for i, v in enumerate(o[:6]):
+            r = find_key_path(v, key, path + "[%d]" % i)
+            if r: return r
+    return None
+
+
+def probe_raw(files, hours=None):
+    """read RAW capture hours (pandascore_YYYYMMDDHH.jsonl.gz, one line per message) directly: no sample rebuild needed.
+    -> dict(files, rows, cs2_round_messages, with_deaths_parsed, with_deaths_anywhere, first_path, first_message_sample_keys)"""
+    out = dict(files=0, rows=0, cs2_round_messages=0, with_deaths_parsed=0, with_deaths_anywhere=0, first_path=None, unreadable=[])
+    for f in files:
+        m = re.search(r"pandascore_(\d{10})", os.path.basename(f))
+        if hours and (not m or m.group(1) not in hours): continue
+        out["files"] += 1
+        try:
+            with gzip.open(f, "rt") as fh:
+                for l in fh:
+                    try: r = json.loads(l)
+                    except Exception: continue
+                    out["rows"] += 1; p = r.get("payload")
+                    if not isinstance(p, dict) or not (p.get("current_round") or {}) or p.get("game_id") is None: continue
+                    out["cs2_round_messages"] += 1
+                    if all(team_deaths(p, tm) is not None for tm in TEAMS): out["with_deaths_parsed"] += 1
+                    pth = find_key_path(p)
+                    if pth:
+                        out["with_deaths_anywhere"] += 1
+                        if out["first_path"] is None: out["first_path"] = pth
+        except (EOFError, OSError): out["unreadable"].append(os.path.basename(f))
+    return out
 
 
 def death_events(sn):
@@ -158,6 +198,9 @@ def run_arms(sd, pd, arms, L, delay, usd, npl):
 
 def main(a):
     if len(a) < 1: print(__doc__); return 2
+    if a[0] == "--probe-raw":      # usage: --probe-raw RAWDIR [HOURS_FILE]  (HOURS_FILE: one YYYYMMDDHH per line)
+        hrs = set(open(a[2]).read().split()) if len(a) > 2 else None
+        print(json.dumps(probe_raw(sorted(glob.glob(os.path.join(a[1], "pandascore_*.jsonl.gz"))), hrs))); return 0
     if a[0] == "--probe":
         tot = dict(matches=0, with_deaths_matches=0, round_messages=0, with_deaths=0)
         for f in sorted(glob.glob(os.path.join(a[1], "ps_sample_*.jsonl.gz"))):
