@@ -13,8 +13,8 @@ Confidence 0-10: 6   Units and sample size on every figure: yes
 
 ## 1. Exactly what we need in the logs
 - **Odds file (one row per odds update, all updates, not only large ones):** match_id (Oddin's) and a PandaScore or HLTV match id if they have it; game (cs2 or dota2); home and away team names exactly as published; **timestamp the update was sent by Oddin, UTC, millisecond precision (or better), and the timestamp it was delivered to the client if different**; decimal odds home and away for the match-winner market, and for map-winner markets (map number); the Oddin feed's own latency to the client in ms if known; market status (open, suspended) rows too, because a suspension is a signal.
-- **Polymarket side:** for each of those matches, **own-token YES ladders** for every market of the match (match winner and each map winner), both teams' tokens separately (never one derived from the other), at least the top 10 levels each side with sizes, with a timestamp at 1 second resolution or better and **a statement of the clock that timestamp uses** (the same clock as the odds file, or the offset). Plus the tokens' ids, conditionIds and the markets' secondsDelay.
-- **Matches:** at least 30 matches and 100 odds-driven events per game title; more is better. Mixed tiers (not only finals), and **all matches in the period, not a selected set**; say how the example matches were chosen. A period of at least 14 consecutive days, with dates, and the list of Oddin-covered and not-covered PM matches in the same period (so the 55% coverage is measured).
+- **Polymarket side: NOT asked of Sean (Nick 16 Dec 11:11-11:13Z).** We pull Polymarket book depth ourselves; see section 4. Sean sends Oddin's own odds log only.
+- **Matches (historical):** at least 30 matches and 100 odds-driven events per game title; more is better. Mixed tiers (not only finals), and **all matches in the period, not a selected set**; say how the example matches were chosen. A period of at least 14 consecutive days, with dates, and the list of Oddin-covered and not-covered PM matches in the same period (so the 55% coverage is measured).
 - **Not needed:** raw data feed, player-level fields, credentials. Nothing to sign.
 - **Cannot work with:** a sample of the best moments only, books at 1-minute resolution, a mid or last-trade price instead of ladders, a timestamp without a stated clock.
 
@@ -34,3 +34,21 @@ Scorer: feeds/oddin_vs_pm_score.py (tests pass). Per game title and for both tog
 ## 4. Open lines (register)
 PK-019 Oddin odds feed for Polymarket (CS2, Dota 2, about 55% of matches; USD 25K per month or 20% of revenue, whichever is higher; richer USD 100K feed not for sale yet): OPEN, UNPROVEN, waiting on Sean's logs. PK-020 January 2027 product updates from TheSports and PandaScore: OPEN, nothing to evaluate until released; PandaScore's open points are the message counter and event id, and cancelled-match practice (STRATEGY row 9).
 Confidence 6/10. Not verified: every Oddin fact (hearsay), the PM match count per month, whether Sean's timestamps share a clock with PM books. To reach 9: Sean's logs, a Gamma match count, and the clock statement.
+
+## 4. Request list for Oddin (historical) and where the Polymarket depth comes from (16 Dec, Nick 11:13Z: historical matches; we pull book depth ourselves)
+**Ask Sean for the odds log (fields in section 1) for these periods, chosen where we hold or can get Polymarket books:**
+- A. **CS2, 21 Nov 09:00Z to 25 Nov 09:00Z 2026**, every match in that window (our own-token books exist for 46 PandaScore-paired matches: P268 inventory, it/IT-2026-12-09-1445Z-P982-p270-recheck/inventory_parity.json; PK-012). Tournaments in our capture then: PGL Major stages 1-3 (tier s), CCT Europe, NODWIN Clutch, Stake Ranked, ESL Challenger League (it/.../ps_tour_map.json, 357 matches 13 Nov-4 Dec, 168 tournaments unresolved on HTTP 429). The match-by-match PandaScore ids and names for the 46 are on Prime (UNVERIFIED here); we will intersect after Sean names his covered list.
+- B. **Dota 2, same window**: no paired books in our capture (144 Dota matches listed, none scored), so Dota depends on the archives below.
+- C. **Any CS2 or Dota 2 match from 20 Mar 2026 onward, only if Oddpool books are confirmed (below)**, all matches over 14+ consecutive days, with Oddin's covered and not-covered list.
+- Ask for map-winner and match-winner markets, suspensions, ms timestamps with the clock named.
+
+**Past Polymarket book depth (nothing bought, nothing sent to IT):**
+| Source | Range | Depth, step | Cost | Status |
+|---|---|---|---|---|
+| Our pmcs2 recorder, Prime /mnt/HC_Volume_107257520/pkarbs/pmcs2 | 21 Nov 09Z-25 Nov 09Z (books hours 95; 19-21 Nov and after 25 Nov missing/stopped) | own-token book, full ladder in old recorder (P982 used it); change-driven rows, not fixed 1 s | already paid; disk | measured in P982; IT to confirm files still on disk |
+| Polymarket /v2/prices-history (docs.polymarket.com Data API overview) | 1 min raw for at least 7 days; 5 min at least 60 days; 30 min at least 90 days; 3 h from Jul 2026; 12 h all history | PRICE only, no ladder | free | docs read 16 Dec; cannot give depth |
+| Polymarket /book | now only | full ladder | free | not history |
+| Oddpool free tier | historical book snapshots listed from 20 Mar 2026 | levels and step UNKNOWN | free tier listed; paid unknown | search-result claim; docs host blocked here; IT to test (order ask 11 in 00-RUN-ORDER-PK-release-recording-2026-12-16.md) |
+| PolyOrderBooks free tier | 7 days, crypto-focused | unknown | free | not useful for past esports |
+| HF dataset trentmkelly/polymarket_historical_data | about 5 min stream | not ladders | free | UNVERIFIED |
+Conclusion: Polymarket itself keeps no historical ladders, so top-10-level depth at 1 s exists only where someone recorded live. For past matches that is our 21-25 Nov CS2 window (levels stored: old recorder all, slim recorder 3) and, unverified, Oddpool. Everything else needs recording from now on. A draft IT recording order is kept in /home/user, NOT sent: see /mnt/project-files/oddin/DRAFT-NOT-SENT-IT-recording-order-pm-cs2-dota-2026-12-16.md.
