@@ -51,7 +51,8 @@ touch live cells, place orders, or see /root, /root/API_KEYS or any secret.
 - `/root/thesports`
 - `/root/tennis-books`
 - `/root/oddspapi`
-- Storage box: not exposed yet. Ask IT for the box folders you need; they are added read-only as `/box/...` once the box accepts connections and the folder list is agreed.
+- Storage box folders (read-only, each appears once its secret-name scan has finished; the first scan takes hours): `/box/agg`, `/box/book`, `/box/btc20`, `/box/c-logs`, `/box/depth321`, `/box/depth321keep`, `/box/fits`, `/box/full-books-morning`, `/box/ladder`, `/box/live-exact`, `/box/live-exact-book`, `/box/mm-books`, `/box/omm-logs`, `/box/kalshi-us-1m`, `/box/kmaker`, `/box/ff300books`, `/box/ff300seen`, `/box/airport-readings-20261008-20261104`, `/box/airport-rec`, `/box/hko308`, `/box/hko323`, `/box/pkarbs`, `/box/pkarbs-capture`, `/box/pkarbs-ps-step2`, `/box/p124-dota-20261124`
+  Missing a box folder? Ask IT; the box top level also holds backups, code and archives that are NOT shared.
 
 ## Limits
 - Files are shown as they are written, so a live recorder file can still be growing; read closed hour/window files for exact counts.
