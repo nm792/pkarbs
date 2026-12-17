@@ -10,7 +10,7 @@ import json,sys,os,re,collections,datetime as dt
 from zoneinfo import ZoneInfo
 NY=ZoneInfo("America/New_York")
 RULES=[("core-pce|pce",(8,30)),("cpi|inflation-us|us-annual-inflation|us-monthly-inflation|us-inflation|inflation-monthly|inflation-annual|eggs",(8,30)),
-       ("unemployment-rate|jobs|how-many-jobs",(8,30)),("us-gdp|gdp-growth-in-q.*2025",(8,30)),("ism-|jolts",(10,0))]
+       ("unemployment-rate|jobs|how-many-jobs",(8,30)),("us-gdp|gdp-growth-in-q.*2025",(8,30)),("retail-sales|ppi|producer-price|jobless|claims|durable|housing-starts|trade-balance",(8,30)),("ism-|jolts|consumer-sentiment|michigan|consumer-confidence",(10,0))]
 EXCL=re.compile(r"china|canada|uk|japan|indian|india|eurozone|germany|mexico|argentina|brazil|peoples|korea|negative|contraction|stagflation|how-high|2025$")
 def rule_time(slug,end):
     s=slug.lower()
