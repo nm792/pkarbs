@@ -1,0 +1,62 @@
+{
+ "2": {
+  "release_days": 46,
+  "total": 9486,
+  "stake": 36540,
+  "mean_per_release_day": 206.2,
+  "ci": [
+   141,
+   290
+  ],
+  "median": 107,
+  "per_calendar_day": 17.2,
+  "first_half_mean": 268,
+  "second_half_mean": 144,
+  "pct_per_dollar": 26.0
+ },
+ "5": {
+  "release_days": 46,
+  "total": 8444,
+  "stake": 31458,
+  "mean_per_release_day": 183.6,
+  "ci": [
+   116,
+   270
+  ],
+  "median": 83,
+  "per_calendar_day": 15.3,
+  "first_half_mean": 267,
+  "second_half_mean": 100,
+  "pct_per_dollar": 26.8
+ },
+ "15": {
+  "release_days": 46,
+  "total": 5804,
+  "stake": 17224,
+  "mean_per_release_day": 126.2,
+  "ci": [
+   60,
+   214
+  ],
+  "median": 19,
+  "per_calendar_day": 10.5,
+  "first_half_mean": 232,
+  "second_half_mean": 20,
+  "pct_per_dollar": 33.7
+ },
+ "60": {
+  "release_days": 46,
+  "total": 343,
+  "stake": 2186,
+  "mean_per_release_day": 7.5,
+  "ci": [
+   2,
+   14
+  ],
+  "median": 0,
+  "per_calendar_day": 0.6,
+  "first_half_mean": 13,
+  "second_half_mean": 2,
+  "pct_per_dollar": 15.7
+ }
+}
