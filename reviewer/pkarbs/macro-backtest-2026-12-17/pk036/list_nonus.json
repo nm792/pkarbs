@@ -1,0 +1,1961 @@
+[
+ {
+  "group": "NONUS",
+  "series": "Brazil",
+  "slug": "brazils-12-month-inflation-below-5pt50-for-december-2025",
+  "title": "Brazil\u2019s 12-month inflation below 5.50% for December 2025?",
+  "R": 1769860800.0,
+  "basis": "STANDING local clock 09:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Brazil",
+  "slug": "brazil-unemployment-below-6pt3-for-q4-2025",
+  "title": "Brazil unemployment below 6.3% for Q4 2025?",
+  "R": 1767182400.0,
+  "basis": "STANDING local clock 09:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Argentina",
+  "slug": "september-inflation-argentina-annual",
+  "title": "September Inflation Argentina - Annual",
+  "R": 1760468400.0,
+  "basis": "STANDING local clock 16:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Argentina",
+  "slug": "september-inflation-argentina-monthly",
+  "title": "September Inflation Argentina - Monthly",
+  "R": 1760468400.0,
+  "basis": "STANDING local clock 16:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Argentina",
+  "slug": "december-inflation-argentina-annual",
+  "title": "December Inflation Argentina - Annual",
+  "R": 1769886000.0,
+  "basis": "STANDING local clock 16:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Argentina",
+  "slug": "october-inflation-argentina-monthly",
+  "title": "October Inflation Argentina - Monthly",
+  "R": 1762974000.0,
+  "basis": "STANDING local clock 16:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "CB",
+  "series": "ECB",
+  "slug": "ecb-interest-rates-february-2026",
+  "title": "ECB Interest Rates: February 2026",
+  "R": 1770297300.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "BCB Copom (Brazil)",
+  "slug": "bank-of-brazil-decision-in-december",
+  "title": "Bank of Brazil decision in December?",
+  "R": 1765402200.0,
+  "basis": "IT CSV 2025-12-10 21:30Z",
+  "note": "Copom decision-statement date from the BCB site API (dataReferencia). TIME 18:30 Brasilia per the BCB announcement as re"
+ },
+ {
+  "group": "CB",
+  "series": "BCB Copom (Brazil)",
+  "slug": "bank-of-brazil-decision-in-january",
+  "title": "Bank of Brazil decision in January?",
+  "R": 1769635800.0,
+  "basis": "IT CSV 2026-01-28 21:30Z",
+  "note": "Copom decision-statement date from the BCB site API (dataReferencia). TIME 18:30 Brasilia per the BCB announcement as re"
+ },
+ {
+  "group": "CB",
+  "series": "Banxico",
+  "slug": "bank-of-mexico-decision-in-december",
+  "title": "Bank of Mexico decision in December?",
+  "R": 1766084400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Canada",
+  "slug": "november-inflation-canada-monthly",
+  "title": "November Inflation Canada - Monthly",
+  "R": 1765805400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Canada",
+  "slug": "november-inflation-canada-annual",
+  "title": "November Inflation Canada - Annual",
+  "R": 1765805400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "UK",
+  "slug": "november-inflation-uk-monthly",
+  "title": "November Inflation U.K. - Monthly",
+  "R": 1765954800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "UK",
+  "slug": "november-inflation-uk-annual",
+  "title": "November Inflation U.K. - Annual",
+  "R": 1765954800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "UK",
+  "slug": "uk-gdp-growth-in-q4-2025",
+  "title": "UK GDP growth in Q4 2025?",
+  "R": 1770879600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Eurozone / Germany / France etc",
+  "slug": "november-inflation-eurozone-annual",
+  "title": "November Inflation Eurozone - Annual",
+  "R": 1765965600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "china-gdp-growth-in-q4-2025",
+  "title": "China GDP growth in Q4 2025?",
+  "R": 1769823000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "november-inflation-china-monthly",
+  "title": "November Inflation China - Monthly",
+  "R": 1765330200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "november-inflation-china-annual",
+  "title": "November Inflation China - Annual",
+  "R": 1765330200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Argentina",
+  "slug": "november-inflation-argentina-monthly",
+  "title": "November Inflation Argentina - Monthly",
+  "R": 1765479600.0,
+  "basis": "STANDING local clock 16:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Argentina",
+  "slug": "december-inflation-argentina-monthly",
+  "title": "December Inflation Argentina - Monthly",
+  "R": 1768330800.0,
+  "basis": "STANDING local clock 16:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Mexico",
+  "slug": "mexico-gdp-growth-in-q4-2025",
+  "title": "Mexico GDP growth in Q4 2025?",
+  "R": 1769774400.0,
+  "basis": "STANDING local clock 06:00 UTC-6, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "december-inflation-china-monthly",
+  "title": "December Inflation China - Monthly",
+  "R": 1768008600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "december-inflation-china-annual",
+  "title": "December Inflation China - Annual",
+  "R": 1768008600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Canada",
+  "slug": "december-inflation-canada-monthly",
+  "title": "December Inflation Canada - Monthly",
+  "R": 1768829400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Canada",
+  "slug": "december-inflation-canada-annual",
+  "title": "December Inflation Canada - Annual",
+  "R": 1768829400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "UK",
+  "slug": "december-inflation-uk-monthly",
+  "title": "December Inflation U.K. - Monthly",
+  "R": 1768978800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "UK",
+  "slug": "december-inflation-uk-annual",
+  "title": "December Inflation U.K. - Annual",
+  "R": 1768978800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Eurozone / Germany / France etc",
+  "slug": "december-inflation-eurozone-monthly",
+  "title": "December Inflation Eurozone - Monthly",
+  "R": 1768816800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "ECB",
+  "slug": "ecb-interest-rates-march-2026",
+  "title": "ECB Interest Rates: March 2026",
+  "R": 1773926100.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Banxico",
+  "slug": "bank-of-mexico-decision-in-february",
+  "title": "Bank of Mexico decision in February?",
+  "R": 1770318000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Argentina",
+  "slug": "january-inflation-argentina-monthly",
+  "title": "January Inflation Argentina - Monthly",
+  "R": 1770750000.0,
+  "basis": "STANDING local clock 16:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Argentina",
+  "slug": "january-inflation-argentina-annual",
+  "title": "January Inflation Argentina - Annual",
+  "R": 1770750000.0,
+  "basis": "STANDING local clock 16:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "china-gdp-growth-in-q1-2026",
+  "title": "China GDP growth (Y/Y) in Q1 2026?",
+  "R": 1776389400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Mexico",
+  "slug": "mexico-gdp-growth-in-q1-2026",
+  "title": "Mexico GDP growth in Q1 2026?",
+  "R": 1777550400.0,
+  "basis": "STANDING local clock 06:00 UTC-6, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Eurozone / Germany / France etc",
+  "slug": "eurozone-gdp-growth-in-q1-2026",
+  "title": "Eurozone GDP growth in Q1 2026",
+  "R": 1777539600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Eurozone / Germany / France etc",
+  "slug": "germany-gdp-growth-in-q1-2026",
+  "title": "Germany GDP growth in Q1 2026?",
+  "R": 1777539600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Brazil",
+  "slug": "brazil-gdp-growth-in-q4-2025",
+  "title": "Brazil GDP Growth in Q4 2025?",
+  "R": 1772539200.0,
+  "basis": "STANDING local clock 09:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "South Korea",
+  "slug": "south-korean-unemployment-updown-in-february",
+  "title": "South Korean Unemployment Up/Down in February?",
+  "R": 1773790200.0,
+  "basis": "STANDING local clock 08:30 UTC+9, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "UK",
+  "slug": "uk-gdp-growth-in-q1-2026-675",
+  "title": "UK GDP growth in Q1 2026?",
+  "R": 1778738400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Argentina",
+  "slug": "argentina-monthly-inflation-february",
+  "title": "Argentina Monthly Inflation - February",
+  "R": 1773342000.0,
+  "basis": "STANDING local clock 16:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Brazil",
+  "slug": "brazil-gdp-growth-in-q1-2026",
+  "title": "Brazil GDP Growth in Q1 2026?",
+  "R": 1780056000.0,
+  "basis": "STANDING local clock 09:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Argentina",
+  "slug": "argentina-monthly-inflation-march",
+  "title": "Argentina Monthly Inflation - March",
+  "R": 1776193200.0,
+  "basis": "STANDING local clock 16:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Argentina",
+  "slug": "argentina-monthly-inflation-april",
+  "title": "Argentina Monthly Inflation - April",
+  "R": 1778785200.0,
+  "basis": "STANDING local clock 16:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "china-gdp-growth-yy-in-q2-2026",
+  "title": "China GDP growth (Y/Y) in Q2 2026?",
+  "R": 1784165400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Mexico",
+  "slug": "mexico-gdp-growth-in-q2-2026",
+  "title": "Mexico GDP growth in Q2 2026?",
+  "R": 1785412800.0,
+  "basis": "STANDING local clock 06:00 UTC-6, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Eurozone / Germany / France etc",
+  "slug": "eurozone-gdp-growth-in-q2-2026",
+  "title": "Eurozone GDP growth in Q2 2026",
+  "R": 1785402000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Eurozone / Germany / France etc",
+  "slug": "germany-gdp-growth-in-q2-2026",
+  "title": "Germany GDP growth in Q2 2026?",
+  "R": 1785402000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Argentina",
+  "slug": "argentina-monthly-inflation-may",
+  "title": "Argentina Monthly Inflation - May",
+  "R": 1781204400.0,
+  "basis": "STANDING local clock 16:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "UK",
+  "slug": "uk-gdp-growth-in-q2-2026-qoq",
+  "title": "UK GDP growth in Q2 2026 (QoQ)?",
+  "R": 1786514400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Argentina",
+  "slug": "argentina-monthly-inflation-june-20260616000804213",
+  "title": "Argentina Monthly Inflation - June",
+  "R": 1784055600.0,
+  "basis": "STANDING local clock 16:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "CB",
+  "series": "ECB",
+  "slug": "ecb-interest-rates-september-2026-20260616222636097",
+  "title": "ECB Interest Rates: September 2026",
+  "R": 1789042500.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "BCB Copom (Brazil)",
+  "slug": "bank-of-brazil-decision-in-september-20260616232552895",
+  "title": "Bank of Brazil decision in September?",
+  "R": 1789594200.0,
+  "basis": "IT CSV 2026-09-16 21:30Z",
+  "note": "Copom decision-statement date from the BCB site API (dataReferencia). TIME 18:30 Brasilia per the BCB announcement as re"
+ },
+ {
+  "group": "NONUS",
+  "series": "UK",
+  "slug": "june-inflation-uk-annual-20260617152237894",
+  "title": "June Inflation UK - Annual",
+  "R": 1784700000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-decision-in-october-20260617190323537",
+  "title": "Fed Decision in October?",
+  "R": 1793296800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of England",
+  "slug": "bank-of-england-decision-in-september-20260623013317237",
+  "title": "Bank of England decision in September?",
+  "R": 1789642800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Banxico",
+  "slug": "bank-of-mexico-decision-in-september-20260623015231258",
+  "title": "Bank of Mexico Decision in September?",
+  "R": 1790276400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "PBoC (China LPR)",
+  "slug": "peoples-bank-of-china-rate-change-by-september-30-20260630000252021",
+  "title": "People's Bank of China rate change by September 30?",
+  "R": 1789866000.0,
+  "basis": "IT CSV 2026-09-20 01:00Z",
+  "note": "Loan Prime Rate published 9:00 a.m. China time on the 20th (postponed for holidays) per the PBC LPR page; date = date in"
+ },
+ {
+  "group": "NONUS",
+  "series": "Argentina",
+  "slug": "argentina-monthly-inflation-july-20260714204403042",
+  "title": "Argentina Monthly Inflation - July",
+  "R": 1786647600.0,
+  "basis": "STANDING local clock 16:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "china-gdp-growth-yy-in-q3-2026-20260716161116873",
+  "title": "China GDP growth (Y/Y) in Q3 2026?",
+  "R": 1792546200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "ECB",
+  "slug": "ecb-interest-rates-october-2026-20260723225848778",
+  "title": "ECB Interest Rates: October 2026",
+  "R": 1793366100.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-decision-in-december-20260729232808632",
+  "title": "Fed Decision in December?",
+  "R": 1796929200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of England",
+  "slug": "bank-of-england-decision-in-november-20260730150602252",
+  "title": "Bank of England decision in November?",
+  "R": 1793880000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "july-inflation-china-annual",
+  "title": "July Inflation China - Annual",
+  "R": 1786325400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Eurozone / Germany / France etc",
+  "slug": "germany-gdp-growth-in-q3-2026",
+  "title": "Germany GDP growth in Q3 2026?",
+  "R": 1793354400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Eurozone / Germany / France etc",
+  "slug": "eurozone-gdp-growth-in-q3-2026",
+  "title": "Eurozone GDP growth in Q3 2026",
+  "R": 1793354400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Mexico",
+  "slug": "mexico-gdp-growth-in-q3-2026",
+  "title": "Mexico GDP growth in Q3 2026?",
+  "R": 1793361600.0,
+  "basis": "STANDING local clock 06:00 UTC-6, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "CB",
+  "series": "BCB Copom (Brazil)",
+  "slug": "bank-of-brazil-decision-in-november-1785878499354",
+  "title": "Bank of Brazil decision in November?",
+  "R": 1793827800.0,
+  "basis": "IT CSV 2026-11-04 21:30Z",
+  "note": "Copom decision-statement date from the BCB site API (dataReferencia). TIME 18:30 Brasilia per the BCB announcement as re"
+ },
+ {
+  "group": "CB",
+  "series": "Banxico",
+  "slug": "bank-of-mexico-decision-in-november",
+  "title": "Bank of Mexico Decision in November?",
+  "R": 1793905200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Canada",
+  "slug": "canada-gdp-june-2026-mom",
+  "title": "Canada GDP: June 2026 (MoM)",
+  "R": 1787920200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "august-inflation-china-annual",
+  "title": "August Inflation China - Annual",
+  "R": 1788917400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "UK",
+  "slug": "uk-gdp-growth-in-q3-2026-qoq-20260813112748100",
+  "title": "UK GDP growth in Q3 2026 (QoQ)?",
+  "R": 1794553200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Argentina",
+  "slug": "argentina-monthly-inflation-august-20260814110157100",
+  "title": "Argentina Monthly Inflation - August",
+  "R": 1789066800.0,
+  "basis": "STANDING local clock 16:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Canada",
+  "slug": "canada-gdp-july-2026-mom",
+  "title": "Canada GDP: July 2026 (MoM)",
+  "R": 1790685000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "september-inflation-china-annual",
+  "title": "September Inflation China - Annual",
+  "R": 1791941400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Argentina",
+  "slug": "argentina-monthly-inflation-september-2026",
+  "title": "Argentina Monthly Inflation - September",
+  "R": 1791918000.0,
+  "basis": "STANDING local clock 16:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "UK",
+  "slug": "inflation-uk-annual-20260916t070000000z",
+  "title": "September Inflation UK - Annual",
+  "R": 1792562400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "BCB Copom (Brazil)",
+  "slug": "bank-of-brazil-decision-in-december-20260918",
+  "title": "Bank of Brazil decision in December?",
+  "R": 1796851800.0,
+  "basis": "IT CSV 2026-12-09 21:30Z",
+  "note": "Copom decision-statement date from the BCB site API (dataReferencia). TIME 18:30 Brasilia per the BCB announcement as re"
+ },
+ {
+  "group": "NONUS",
+  "series": "Canada",
+  "slug": "canada-gdp-august-2026-mom",
+  "title": "Canada GDP: August 2026 (MoM)",
+  "R": 1793363400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "october-inflation-china-annual",
+  "title": "October Inflation China - Annual",
+  "R": 1794187800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Argentina",
+  "slug": "argentina-monthly-inflation-october-2026",
+  "title": "Argentina Monthly Inflation - October",
+  "R": 1794510000.0,
+  "basis": "STANDING local clock 16:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "UK",
+  "slug": "october-inflation-uk-annual-2026",
+  "title": "October Inflation UK - Annual",
+  "R": 1794985200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Canada",
+  "slug": "canada-gdp-september-2026-mom",
+  "title": "Canada GDP: September 2026 (MoM)",
+  "R": 1796045400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "november-inflation-china-monthly-20261209",
+  "title": "November Inflation China - Monthly",
+  "R": 1796779800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "november-inflation-china-annual-20261209",
+  "title": "November Inflation China - Annual",
+  "R": 1796779800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "South Korea",
+  "slug": "south-korean-sa-unemployment-updown-in-november",
+  "title": "South Korean SA Unemployment Up/Down in November?",
+  "R": 1797377400.0,
+  "basis": "STANDING local clock 08:30 UTC+9, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Canada",
+  "slug": "november-inflation-canada-monthly-20261214",
+  "title": "November Inflation Canada - Monthly",
+  "R": 1797341400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Canada",
+  "slug": "november-inflation-canada-annual-20261214",
+  "title": "November Inflation Canada - Annual",
+  "R": 1797341400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "UK",
+  "slug": "november-inflation-uk-annual-20261216",
+  "title": "November Inflation UK - Annual",
+  "R": 1797404400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "will-nike-q4-greater-china-revenue-be-above",
+  "title": "Will NIKE Q4 Greater China revenue be above __ ?",
+  "R": 1782351000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "will-apple-aapl-q3-greater-china-revenue-be-above-20260717224753650",
+  "title": "Will Apple (AAPL) Q3 Greater China revenue be above __?",
+  "R": 1785375000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "lam-research-lrcx-q4-china-revenue-mix-20260718205341530",
+  "title": "Lam Research (LRCX) Q4 China revenue mix?",
+  "R": 1785288600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "lam-research-lrcx-q1-china-revenue-mix-20261008120024000",
+  "title": "Lam Research (LRCX) Q1 China revenue mix?",
+  "R": 1792546200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "will-apple-aapl-q4-greater-china-revenue-be-above-20261008120117000",
+  "title": "Will Apple (AAPL) Q4 Greater China revenue be above __?",
+  "R": 1793583000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Canada",
+  "slug": "bank-of-canada-interest-rates-july-2025",
+  "title": "Bank of Canada Interest Rates: July 2025",
+  "R": 1753883100.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of England",
+  "slug": "bank-of-england-decision-in-september",
+  "title": "Bank of England decision in September?",
+  "R": 1758193200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "ECB",
+  "slug": "ecb-interest-rates-september-2025",
+  "title": "ECB Interest Rates: September 2025",
+  "R": 1757592900.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "how-many-dissent-at-the-next-fed-meeting",
+  "title": "How many dissent at the next Fed meeting?",
+  "R": 1753898400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-decision-in-december",
+  "title": "Fed decision in December?",
+  "R": 1765393200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "how-many-dissent-at-the-next-fed-meeting-526",
+  "title": "How many dissent at the next Fed meeting?",
+  "R": 1758132000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "ECB",
+  "slug": "ecb-interest-rates-october-2025",
+  "title": "ECB Interest Rates: October 2025",
+  "R": 1761830100.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-decision-in-january",
+  "title": "Fed decision in January?",
+  "R": 1769626800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "how-many-dissent-at-the-next-fed-meeting-337",
+  "title": "How many dissent at the next Fed meeting?",
+  "R": 1761760800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-rate-cut-by-359",
+  "title": "Fed rate cut by...?",
+  "R": 1769626800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "BCB Copom (Brazil)",
+  "slug": "bank-of-brazil-decision-in-november",
+  "title": "Bank of Brazil decision in November?",
+  "R": 1762378200.0,
+  "basis": "IT CSV 2025-11-05 21:30Z",
+  "note": "Copom decision-statement date from the BCB site API (dataReferencia). TIME 18:30 Brasilia per the BCB announcement as re"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-decision-in-march-885",
+  "title": "Fed decision in March?",
+  "R": 1773856800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of England",
+  "slug": "bank-of-england-decision-in-november",
+  "title": "Bank of England decision in November?",
+  "R": 1762430400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "ECB",
+  "slug": "ecb-interest-rates-december-2025",
+  "title": "ECB Interest Rates: December 2025",
+  "R": 1766063700.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Japan",
+  "slug": "bank-of-japan-decision-in-december",
+  "title": "Bank of Japan decision in December?",
+  "R": 1766113200.0,
+  "basis": "IT CSV 2025-12-19 03:00Z NOMINAL",
+  "note": "MPM decision day (day 2 of the meeting, official MPM schedule table). TIME IS NOMINAL, NOT OFFICIAL: BoJ states no fixed"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "how-many-dissent-at-the-next-fed-meeting-265",
+  "title": "How many dissent at the next Fed meeting?",
+  "R": 1765393200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-decision-in-april",
+  "title": "Fed decision in April?",
+  "R": 1777485600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Japan",
+  "slug": "bank-of-japan-decision-in-december-425",
+  "title": "Bank of Japan decision in January?",
+  "R": 1769137200.0,
+  "basis": "IT CSV 2026-01-23 03:00Z NOMINAL",
+  "note": "MPM decision day (day 2 of the meeting, official MPM schedule table). TIME IS NOMINAL, NOT OFFICIAL: BoJ states no fixed"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-decision-dissent-combo-in-december",
+  "title": "Fed decision & dissent combo in December?",
+  "R": 1765566000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "no-change-or-25-bps-cut-favored-for-fed-decision-in-january-on-december-10",
+  "title": "'No change' or '25 bps cut' favored for Fed decision in January on December 10?",
+  "R": 1765393200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-decision-in-june-825",
+  "title": "Fed Decision in June?",
+  "R": 1781719200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "how-many-dissent-at-the-next-fed-meeting-645",
+  "title": "How many dissent at the next Fed meeting?",
+  "R": 1769626800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of England",
+  "slug": "bank-of-england-decision-in-march-712",
+  "title": "Bank of England Decision in March?",
+  "R": 1773921600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Japan",
+  "slug": "bank-of-japan-decision-in-march",
+  "title": "Bank of Japan Decision in March?",
+  "R": 1773889200.0,
+  "basis": "IT CSV 2026-03-19 03:00Z NOMINAL",
+  "note": "MPM decision day (day 2 of the meeting, official MPM schedule table). TIME IS NOMINAL, NOT OFFICIAL: BoJ states no fixed"
+ },
+ {
+  "group": "CB",
+  "series": "SNB",
+  "slug": "swiss-national-bank-decision-in-march",
+  "title": "Swiss National Bank decision in March?",
+  "R": 1773909000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Canada",
+  "slug": "bank-of-canada-decision-in-march",
+  "title": "Bank of Canada decision in March?",
+  "R": 1773841500.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Banxico",
+  "slug": "bank-of-mexico-decision-in-march",
+  "title": "Bank of Mexico Decision in March?",
+  "R": 1774551600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "BCB Copom (Brazil)",
+  "slug": "bank-of-brazil-decision-in-march",
+  "title": "Bank of Brazil Decision in March?",
+  "R": 1773869400.0,
+  "basis": "IT CSV 2026-03-18 21:30Z",
+  "note": "Copom decision-statement date from the BCB site API (dataReferencia). TIME 18:30 Brasilia per the BCB announcement as re"
+ },
+ {
+  "group": "CB",
+  "series": "RBA",
+  "slug": "reserve-bank-of-australia-decision-in-february",
+  "title": "Reserve Bank of Australia Decision in February",
+  "R": 1770089400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "RBA",
+  "slug": "reserve-bank-of-australia-decision-in-march",
+  "title": "Reserve Bank of Australia decision in March?",
+  "R": 1773718200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Korea",
+  "slug": "bank-of-korea-decision-in-january",
+  "title": "Bank of Korea decision in January?",
+  "R": 1768438800.0,
+  "basis": "NOMINAL clock (IT CSV: convention, not official)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Korea",
+  "slug": "bank-of-korea-decision-in-february",
+  "title": "Bank of Korea decision in February?",
+  "R": 1772067600.0,
+  "basis": "NOMINAL clock (IT CSV: convention, not official)"
+ },
+ {
+  "group": "CB",
+  "series": "RBNZ",
+  "slug": "reserve-bank-of-new-zealand-decision-in-february",
+  "title": "Reserve Bank of New Zealand decision in February?",
+  "R": 1771290000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "RBNZ",
+  "slug": "reserve-bank-of-new-zealand-decision-in-april",
+  "title": "Reserve Bank of New Zealand decision in April?",
+  "R": 1775527200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Reserve Bank of India",
+  "slug": "reserve-bank-of-india-decision-in-february",
+  "title": "Reserve Bank of India decision in February?",
+  "R": 1770352200.0,
+  "basis": "NOMINAL clock (IT CSV: convention, not official)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-decision-dissent-combo-in-january",
+  "title": "Fed Decision & Dissent Combo in January?",
+  "R": 1769626800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Korea",
+  "slug": "bank-of-korea-decision-in-april-586",
+  "title": "Bank of Korea decision in April?",
+  "R": 1775782800.0,
+  "basis": "NOMINAL clock (IT CSV: convention, not official)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "march-fed-derivative-pause-or-cut-favored-on-jan-28",
+  "title": "March Fed Derivative: Pause or Cut favored on Jan 28?",
+  "R": 1769626800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "march-fed-derivative-25bps-cut-flips-pause-by-feb-28",
+  "title": "March Fed Derivative: \"25bps cut\" flips \"Pause\" by Feb 28?",
+  "R": 1772305200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Japan",
+  "slug": "bank-of-japan-decision-in-april",
+  "title": "Bank of Japan Decision in April?",
+  "R": 1777345200.0,
+  "basis": "IT CSV 2026-04-28 03:00Z NOMINAL",
+  "note": "MPM decision day (day 2 of the meeting, official MPM schedule table). TIME IS NOMINAL, NOT OFFICIAL: BoJ states no fixed"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "how-many-dissent-at-the-next-fed-meeting-247",
+  "title": "How many dissent at the next Fed meeting?",
+  "R": 1773856800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "BCB Copom (Brazil)",
+  "slug": "bank-of-brazil-decision-in-april",
+  "title": "Bank of Brazil Decision in April?",
+  "R": 1777498200.0,
+  "basis": "IT CSV 2026-04-29 21:30Z",
+  "note": "Copom decision-statement date from the BCB site API (dataReferencia). TIME 18:30 Brasilia per the BCB announcement as re"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-cuts-25-bps-in-march-odds-15-by-february-13",
+  "title": "Fed cuts 25 bps in March Odds >15% by February 13?",
+  "R": 1771009200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "RBA",
+  "slug": "reserve-bank-of-australia-decision-in-may",
+  "title": "Reserve Bank of Australia Decision in May?",
+  "R": 1777955400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "ECB",
+  "slug": "ecb-interest-rates-april-2026",
+  "title": "ECB Interest Rates: April 2026",
+  "R": 1777551300.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Banxico",
+  "slug": "bank-of-mexico-decision-in-may",
+  "title": "Bank of Mexico Decision in May",
+  "R": 1778180400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Reserve Bank of India",
+  "slug": "reserve-bank-of-india-decision-in-april",
+  "title": "Reserve Bank of India decision in April",
+  "R": 1775622600.0,
+  "basis": "NOMINAL clock (IT CSV: convention, not official)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of England",
+  "slug": "bank-of-england-decision-in-april",
+  "title": "Bank of England decision in April?",
+  "R": 1777546800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "RBNZ",
+  "slug": "reserve-bank-of-new-zealand-decision-in-may",
+  "title": "Reserve Bank of New Zealand decision in May?",
+  "R": 1779847200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Korea",
+  "slug": "bank-of-korea-decision-in-may",
+  "title": "Bank of Korea decision in May?",
+  "R": 1779930000.0,
+  "basis": "NOMINAL clock (IT CSV: convention, not official)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of England",
+  "slug": "bank-of-england-decision-in-june-221",
+  "title": "Bank of England decision in June?",
+  "R": 1781780400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Japan",
+  "slug": "bank-of-japan-decision-in-june",
+  "title": "Bank of Japan Decision in June?",
+  "R": 1781578800.0,
+  "basis": "IT CSV 2026-06-16 03:00Z NOMINAL",
+  "note": "MPM decision day (day 2 of the meeting, official MPM schedule table). TIME IS NOMINAL, NOT OFFICIAL: BoJ states no fixed"
+ },
+ {
+  "group": "CB",
+  "series": "ECB",
+  "slug": "ecb-interest-rates-june-2026",
+  "title": "ECB Interest Rates: June 2026",
+  "R": 1781180100.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "RBA",
+  "slug": "reserve-bank-of-australia-decision-in-june",
+  "title": "Reserve Bank of Australia Decision in June?",
+  "R": 1781584200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-decision-in-july-181",
+  "title": "Fed Decision in July?",
+  "R": 1785348000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "how-many-dissent-at-the-next-fed-meeting-113",
+  "title": "How many dissent at the next Fed meeting?",
+  "R": 1777485600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "BCB Copom (Brazil)",
+  "slug": "bank-of-brazil-decision-in-june",
+  "title": "Bank of Brazil Decision in June?",
+  "R": 1781731800.0,
+  "basis": "IT CSV 2026-06-17 21:30Z",
+  "note": "Copom decision-statement date from the BCB site API (dataReferencia). TIME 18:30 Brasilia per the BCB announcement as re"
+ },
+ {
+  "group": "CB",
+  "series": "Banxico",
+  "slug": "bank-of-mexico-decision-in-june",
+  "title": "Bank of Mexico Decision in June",
+  "R": 1782414000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "RBNZ",
+  "slug": "reserve-bank-of-new-zealand-decision-in-july",
+  "title": "Reserve Bank of New Zealand decision in July?",
+  "R": 1783389600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Japan",
+  "slug": "bank-of-japan-decision-in-july-659",
+  "title": "Bank of Japan Decision in July?",
+  "R": 1785466800.0,
+  "basis": "IT CSV 2026-07-31 03:00Z NOMINAL",
+  "note": "MPM decision day (day 2 of the meeting, official MPM schedule table). TIME IS NOMINAL, NOT OFFICIAL: BoJ states no fixed"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-decision-in-september-762",
+  "title": "Fed Decision in September?",
+  "R": 1789581600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Japan",
+  "slug": "bank-of-japan-decision-in-september-20260616002734979",
+  "title": "Bank of Japan Decision in September?",
+  "R": 1789700400.0,
+  "basis": "IT CSV 2026-09-18 03:00Z NOMINAL",
+  "note": "MPM decision day (day 2 of the meeting, official MPM schedule table). TIME IS NOMINAL, NOT OFFICIAL: BoJ states no fixed"
+ },
+ {
+  "group": "CB",
+  "series": "Reserve Bank of India",
+  "slug": "reserve-bank-of-india-decision-in-august-20260630194149522",
+  "title": "Reserve Bank of India decision in August",
+  "R": 1785904200.0,
+  "basis": "NOMINAL clock (IT CSV: convention, not official)"
+ },
+ {
+  "group": "CB",
+  "series": "RBNZ",
+  "slug": "reserve-bank-of-new-zealand-decision-in-september-20260710022000963",
+  "title": "Reserve Bank of New Zealand decision in September?",
+  "R": 1788314400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "RBNZ",
+  "slug": "reserve-bank-of-new-zealand-decision-in-october-20260729164521631",
+  "title": "Reserve Bank of New Zealand decision in October?",
+  "R": 1793149200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Japan",
+  "slug": "bank-of-japan-decision-in-october-20260731151537",
+  "title": "Bank of Japan Decision in October?",
+  "R": 1793329200.0,
+  "basis": "IT CSV 2026-10-30 03:00Z NOMINAL",
+  "note": "MPM decision day (day 2 of the meeting, official MPM schedule table). TIME IS NOMINAL, NOT OFFICIAL: BoJ states no fixed"
+ },
+ {
+  "group": "CB",
+  "series": "RBNZ",
+  "slug": "reserve-bank-of-new-zealand-decision-in-december-20260908230600001",
+  "title": "Reserve Bank of New Zealand decision in December?",
+  "R": 1796778000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Reserve Bank of India",
+  "slug": "reserve-bank-of-india-decision-in-october-20260908161500001",
+  "title": "Reserve Bank of India decision in October",
+  "R": 1791347400.0,
+  "basis": "NOMINAL clock (IT CSV: convention, not official)"
+ },
+ {
+  "group": "CB",
+  "series": "SNB",
+  "slug": "swiss-national-bank-decision-in-september",
+  "title": "Swiss National Bank decision in September?",
+  "R": 1790235000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "SNB",
+  "slug": "swiss-national-bank-decision-in-december-2026",
+  "title": "Swiss National Bank decision in December?",
+  "R": 1796891400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "no-change-flips-hike-25-bps-for-october-fed-by",
+  "title": "No change flips Hike 25 bps for October Fed by...?",
+  "R": 1792173600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "no-change-or-hike-25-bps-favored-on-october-27",
+  "title": "No change or Hike 25 bps favored on October 27?",
+  "R": 1793124000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Reserve Bank of India",
+  "slug": "reserve-bank-of-india-decision-in-december-2026",
+  "title": "Reserve Bank of India decision in December",
+  "R": 1796358600.0,
+  "basis": "NOMINAL clock (IT CSV: convention, not official)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "hike-25-bps-flips-no-change-for-october-fed-by-october-27",
+  "title": "Hike 25 bps flips No change for October Fed by October 27?",
+  "R": 1793210400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "hike-25-bps-or-no-change-favored-for-january-fed-on-december-10",
+  "title": "Hike 25 bps or No change favored for January Fed on December 10?",
+  "R": 1796929200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-decision-in-july",
+  "title": "Fed decision in July?",
+  "R": 1753898400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-decision-in-september",
+  "title": "Fed decision in September?",
+  "R": 1758132000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-decision-in-october",
+  "title": "Fed decision in October?",
+  "R": 1761760800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-rate-cut-by-467",
+  "title": "Fed rate cut by...?",
+  "R": 1765393200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "what-will-be-said-say-during-fed-board-meeting-on-oct-24",
+  "title": "What will be said say during FED board meeting on Oct 24?",
+  "R": 1761328800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-derivative-no-change-or-25bp-cut-favored-on-monday",
+  "title": "Fed Derivative: \"No Change\" or \"25bp cut\" favored on Monday?",
+  "R": 1764010800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-derivative-no-change-or-25bps-cut-favored-on-friday",
+  "title": "Fed Derivative: \"No Change\" or \"25bps cut\" favored on Friday?",
+  "R": 1764356400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-derivative-no-change-or-25bps-cut-favored-on-december-9",
+  "title": "Fed Derivative: \"No Change\" or \"25bps cut\" favored on December 9?",
+  "R": 1765306800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-derivative-jan-25bps-cut-odds-on-december-10",
+  "title": "Fed Derivative: Jan \"25bps cut\" Odds on December 10?",
+  "R": 1765393200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "will-waller-dissent-the-next-fed-decision",
+  "title": "Will Christopher Waller dissent the next Fed Decision?",
+  "R": 1773856800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "will-stephen-miran-dissent-the-next-fed-decision",
+  "title": "Will Stephen Miran dissent the next Fed decision?",
+  "R": 1773856800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-rate-hike-by",
+  "title": "Fed rate hike by...?",
+  "R": 1793296800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-decision-in-september-568",
+  "title": "Fed Decision in September?",
+  "R": 1789581600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "how-many-dissent-at-the-next-fed-meeting-822",
+  "title": "How many dissent at the next Fed meeting?",
+  "R": 1781719200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "how-many-dissent-at-the-july-fed-meeting-20260616001900143",
+  "title": "How many dissent at the July Fed meeting?",
+  "R": 1785348000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "how-many-dissent-at-the-december-fed-meeting-20260730000304473",
+  "title": "How many dissent at the December Fed meeting?",
+  "R": 1796929200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "how-many-dissent-at-the-september-fed-meeting",
+  "title": "How many dissent at the September Fed meeting?",
+  "R": 1789581600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "how-many-dissent-at-the-october-fed-meeting",
+  "title": "How many dissent at the October Fed meeting?",
+  "R": 1793210400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "fed-decision-in-june",
+  "title": "Fed decision in June?",
+  "R": 1750269600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "ECB",
+  "slug": "ecb-interest-rates-june-2025",
+  "title": "ECB Interest Rates: June 2025",
+  "R": 1749125700.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "ECB",
+  "slug": "ecb-interest-rates-july-2025",
+  "title": "ECB Interest Rates: July 2025",
+  "R": 1753359300.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "what-will-be-the-next-fed-rate-change-20260713235358796",
+  "title": "What will be the next Fed rate change?",
+  "R": 1861902000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Eurozone / Germany / France etc",
+  "slug": "december-inflation-eurozone-annual",
+  "title": "December Inflation Eurozone - Annual",
+  "R": 1768816800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Japan",
+  "slug": "japan-gdp-growth-in-q4-2025-494",
+  "title": "Japan GDP growth in Q4 2025?",
+  "R": 1771199400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "South Korea",
+  "slug": "south-korea-gdp-growth-in-q1-2026",
+  "title": "South Korea GDP growth in Q1 2026?",
+  "R": 1776900600.0,
+  "basis": "STANDING local clock 08:30 UTC+9, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Japan",
+  "slug": "japan-gdp-growth-in-q1-2026",
+  "title": "Japan GDP growth in Q1 2026?",
+  "R": 1779148200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "South Korea",
+  "slug": "south-korea-gdp-growth-yoy-in-q2-2026",
+  "title": "South Korea GDP growth (YoY) in Q2 2026?",
+  "R": 1784763000.0,
+  "basis": "STANDING local clock 08:30 UTC+9, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Japan",
+  "slug": "japan-gdp-growth-in-q2-2026-qoq-annualized",
+  "title": "Japan GDP growth in Q2 2026 (QoQ Annualized)?",
+  "R": 1786924200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Brazil",
+  "slug": "brazil-gdp-growth-in-q2-2026-qoq",
+  "title": "Brazil GDP Growth in Q2 2026 (QoQ)?",
+  "R": 1788264000.0,
+  "basis": "STANDING local clock 09:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "South Korea",
+  "slug": "south-korea-gdp-growth-yoy-in-q3-2026-20260723231127764",
+  "title": "South Korea GDP growth (YoY) in Q3 2026?",
+  "R": 1793143800.0,
+  "basis": "STANDING local clock 08:30 UTC+9, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Japan",
+  "slug": "japan-gdp-growth-in-q3-2026-qoq-annualized",
+  "title": "Japan GDP growth in Q3 2026 (QoQ Annualized)?",
+  "R": 1794873000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Brazil",
+  "slug": "brazil-gdp-growth-in-q3-2026-qoq",
+  "title": "Brazil GDP Growth in Q3 2026 (QoQ)?",
+  "R": 1796212800.0,
+  "basis": "STANDING local clock 09:00 UTC-3, date = Gamma endDate (not date-checked)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "us-china-trade-deal-in-2025",
+  "title": "US-China trade deal in 2025?",
+  "R": 1767144600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "us-tariff-rate-on-china-on-august-15",
+  "title": "U.S. tariff rate on China on August 15?",
+  "R": 1755221400.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "will-china-unban-bitcoin-in-2025",
+  "title": "Will China unban Bitcoin in 2025?",
+  "R": 1767144600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Eurozone / Germany / France etc",
+  "slug": "france-debt-downgrade-by-december-31",
+  "title": "France debt downgrade by December 31?",
+  "R": 1767175200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Canada",
+  "slug": "bank-of-canada-decision-in-october",
+  "title": "Bank of Canada decision in October?",
+  "R": 1761745500.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Japan",
+  "slug": "bank-of-japan-decision-in-october",
+  "title": "Bank of Japan decision in October?",
+  "R": 1761793200.0,
+  "basis": "IT CSV 2025-10-30 03:00Z NOMINAL",
+  "note": "MPM decision day (day 2 of the meeting, official MPM schedule table). TIME IS NOMINAL, NOT OFFICIAL: BoJ states no fixed"
+ },
+ {
+  "group": "NONUS",
+  "series": "Eurozone / Germany / France etc",
+  "slug": "another-france-debt-downgrade-by-december-31",
+  "title": "Another France debt downgrade by December 31?",
+  "R": 1767175200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Eurozone / Germany / France etc",
+  "slug": "nothing-ever-happens-france-edition",
+  "title": "Nothing Ever Happens: France Edition",
+  "R": 1767175200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Canada",
+  "slug": "bank-of-canada-decision-in-december",
+  "title": "Bank of Canada decision in December?",
+  "R": 1765377900.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Canada",
+  "slug": "bank-of-canada-decision-in-january",
+  "title": "Bank of Canada decision in January?",
+  "R": 1769611500.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of England",
+  "slug": "bank-of-england-decision-in-december",
+  "title": "Bank of England decision in December?",
+  "R": 1766059200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of England",
+  "slug": "bank-of-england-decision-in-february",
+  "title": "Bank of England decision in February?",
+  "R": 1770292800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Canada",
+  "slug": "canada-recession-before-2027",
+  "title": "Canada recession before 2027?",
+  "R": 1798723800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Canada",
+  "slug": "100-tariff-on-canada-in-effect-by-june-30",
+  "title": "100% tariff on Canada in effect by June 30?",
+  "R": 1782822600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Canada",
+  "slug": "bank-of-canada-decision-in-april",
+  "title": "Bank of Canada decision in April?",
+  "R": 1777470300.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "FOMC / Fed rate decision",
+  "slug": "peoples-bank-of-china-rate-cut-by-march-31",
+  "title": "People's Bank of China rate cut by March 31?",
+  "R": 1774980000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "ECB",
+  "slug": "christine-lagarde-out-as-ecb-president-in-2026",
+  "title": "Christine Lagarde out as ECB president by...?",
+  "R": 1806581700.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Canada",
+  "slug": "bank-of-canada-decision-in-june",
+  "title": "Bank of Canada decision in June?",
+  "R": 1781099100.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "PBoC (China LPR)",
+  "slug": "peoples-bank-of-china-rate-change-in-april",
+  "title": "People's Bank of China rate change in April?",
+  "R": 1776646800.0,
+  "basis": "IT CSV 2026-04-20 01:00Z",
+  "note": "Loan Prime Rate published 9:00 a.m. China time on the 20th (postponed for holidays) per the PBC LPR page; date = date in"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Korea",
+  "slug": "bank-of-korea-decision-in-july",
+  "title": "Bank of Korea decision in July?",
+  "R": 1784163600.0,
+  "basis": "NOMINAL clock (IT CSV: convention, not official)"
+ },
+ {
+  "group": "CB",
+  "series": "PBoC (China LPR)",
+  "slug": "peoples-bank-of-china-rate-change-in-may",
+  "title": "People's Bank of China rate change in May?",
+  "R": 1779238800.0,
+  "basis": "IT CSV 2026-05-20 01:00Z",
+  "note": "Loan Prime Rate published 9:00 a.m. China time on the 20th (postponed for holidays) per the PBC LPR page; date = date in"
+ },
+ {
+  "group": "CB",
+  "series": "BCB Copom (Brazil)",
+  "slug": "bank-of-brazil-decision-in-august",
+  "title": "Bank of Brazil decision in August?",
+  "R": 1785965400.0,
+  "basis": "IT CSV 2026-08-05 21:30Z",
+  "note": "Copom decision-statement date from the BCB site API (dataReferencia). TIME 18:30 Brasilia per the BCB announcement as re"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Canada",
+  "slug": "bank-of-canada-decision-in-july",
+  "title": "Bank of Canada Decision in July?",
+  "R": 1784123100.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of England",
+  "slug": "bank-of-england-decision-in-july",
+  "title": "Bank of England decision in July?",
+  "R": 1785409200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "ECB",
+  "slug": "ecb-interest-rates-july-2026",
+  "title": "ECB Interest Rates: July 2026",
+  "R": 1784808900.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Banxico",
+  "slug": "bank-of-mexico-decision-in-august",
+  "title": "Bank of Mexico Decision in August?",
+  "R": 1786042800.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "RBA",
+  "slug": "reserve-bank-of-australia-decision-in-august",
+  "title": "Reserve Bank of Australia Decision in August",
+  "R": 1786422600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Korea",
+  "slug": "bank-of-korea-decision-in-august",
+  "title": "Bank of Korea decision in August?",
+  "R": 1787706000.0,
+  "basis": "NOMINAL clock (IT CSV: convention, not official)"
+ },
+ {
+  "group": "CB",
+  "series": "PBoC (China LPR)",
+  "slug": "peoples-bank-of-china-rate-change-in-june",
+  "title": "People's Bank of China rate change in June?",
+  "R": 1782090000.0,
+  "basis": "IT CSV 2026-06-22 01:00Z",
+  "note": "Loan Prime Rate published 9:00 a.m. China time on the 20th (postponed for holidays) per the PBC LPR page; date = date in"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Canada",
+  "slug": "bank-of-canada-decision-in-september-20260701223913897",
+  "title": "Bank of Canada Decision in September?",
+  "R": 1788356700.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Canada",
+  "slug": "bank-of-canada-decision-in-october-20260715203359314",
+  "title": "Bank of Canada Decision in October?",
+  "R": 1793195100.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "RBA",
+  "slug": "reserve-bank-of-australia-decision-in-september-20260729163823944",
+  "title": "Reserve Bank of Australia Decision in September",
+  "R": 1790742600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "RBA",
+  "slug": "reserve-bank-of-australia-decision-in-november",
+  "title": "Reserve Bank of Australia Decision in November",
+  "R": 1793763000.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "us-imposes-new-sanctions-on-china-by-september-30",
+  "title": "US imposes new sanctions on China by September 30?",
+  "R": 1790818200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Korea",
+  "slug": "bank-of-korea-decision-in-october",
+  "title": "Bank of Korea decision in October?",
+  "R": 1792630800.0,
+  "basis": "NOMINAL clock (IT CSV: convention, not official)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Korea",
+  "slug": "bank-of-korea-decision-in-november",
+  "title": "Bank of Korea decision in November?",
+  "R": 1795654800.0,
+  "basis": "NOMINAL clock (IT CSV: convention, not official)"
+ },
+ {
+  "group": "CB",
+  "series": "Bank of Canada",
+  "slug": "bank-of-canada-decision-in-december-20260908230600011",
+  "title": "Bank of Canada Decision in December?",
+  "R": 1796827500.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "UK",
+  "slug": "what-will-be-in-the-uk-budget-20260914",
+  "title": "What will be in the UK Budget?",
+  "R": 1793257200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "China",
+  "slug": "us-imposes-new-sanctions-on-china-by-october-31",
+  "title": "US imposes new sanctions on China by...?",
+  "R": 1796088600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "CB",
+  "series": "RBA",
+  "slug": "reserve-bank-of-australia-decision-in-december-2026",
+  "title": "Reserve Bank of Australia Decision in December",
+  "R": 1796700600.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Eurozone / Germany / France etc",
+  "slug": "moodys-or-sp-downgrades-france-byptptpt",
+  "title": "Moody's or S&P downgrades France by...?",
+  "R": 1796119200.0,
+  "basis": "AGENCY clock (event map; CB: IT calendar 48f19d0505)"
+ }
+]

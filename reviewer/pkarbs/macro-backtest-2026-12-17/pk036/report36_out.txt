@@ -1,0 +1,147 @@
+## reconciliation (events scored = event with at least one resolved binary market with a tape; valid = burst test)
+US scored 167 with tape 167 valid 105
+NONUS scored 107 with tape 107 valid 46
+CB_nominal scored 36 with tape 36 valid 0
+CB_official scored 111 with tape 111 valid 39
+CORP scored 1713 with tape 1711 valid 55
+
+## headline $/calendar day (valid events; sum over groups), per mode and L
+PK-031 set: US + CB official clock (excl RBI, BoK)
+   A L2: 115.3 (n=144, $63772) | L5: 109.9 (n=144, $60761) | L15: 31.1 (n=144, $17217) | L60: 12.5 (n=144, $6914)
+   B L2: 174.4 (n=144, $96425) | L5: 165.5 (n=144, $91539) | L15: 68.7 (n=144, $37998) | L60: 14.0 (n=144, $7742)
+   B2 L2: 124.4 (n=144, $68779) | L5: 126.7 (n=144, $70086) | L15: 46.6 (n=144, $25797) | L60: 10.1 (n=144, $5587)
+   B3 L2: 60.0 (n=144, $33189) | L5: 57.3 (n=144, $31698) | L15: 26.2 (n=144, $14514) | L60: 8.6 (n=144, $4779)
+   BASE200 L2: 23.7 (n=144, $13096) | L5: 20.9 (n=144, $11582) | L15: 13.4 (n=144, $7411) | L60: 9.3 (n=144, $5122)
++ non-US macro (all regions)
+   A L2: 122.1 (n=190, $67547) | L5: 114.4 (n=190, $63254) | L15: 33.6 (n=190, $18563) | L60: 12.8 (n=190, $7100)
+   B L2: 185.2 (n=190, $102423) | L5: 173.7 (n=190, $96071) | L15: 71.6 (n=190, $39608) | L60: 16.4 (n=190, $9053)
+   B2 L2: 134.5 (n=190, $74352) | L5: 134.2 (n=190, $74226) | L15: 49.1 (n=190, $27133) | L60: 10.4 (n=190, $5774)
+   B3 L2: 67.1 (n=190, $37128) | L5: 62.4 (n=190, $34528) | L15: 27.6 (n=190, $15269) | L60: 8.8 (n=190, $4849)
+   BASE200 L2: 27.5 (n=190, $15228) | L5: 23.7 (n=190, $13117) | L15: 15.1 (n=190, $8366) | L60: 9.5 (n=190, $5239)
++ CB nominal clocks (RBI, BoK, BoJ, PBoC, Copom)
+   A L2: 122.1 (n=190, $67547) | L5: 114.4 (n=190, $63254) | L15: 33.6 (n=190, $18563) | L60: 12.8 (n=190, $7100)
+   B L2: 185.2 (n=190, $102423) | L5: 173.7 (n=190, $96071) | L15: 71.6 (n=190, $39608) | L60: 16.4 (n=190, $9053)
+   B2 L2: 134.5 (n=190, $74352) | L5: 134.2 (n=190, $74226) | L15: 49.1 (n=190, $27133) | L60: 10.4 (n=190, $5774)
+   B3 L2: 67.1 (n=190, $37128) | L5: 62.4 (n=190, $34528) | L15: 27.6 (n=190, $15269) | L60: 8.8 (n=190, $4849)
+   BASE200 L2: 27.5 (n=190, $15228) | L5: 23.7 (n=190, $13117) | L15: 15.1 (n=190, $8366) | L60: 9.5 (n=190, $5239)
++ corporate (EPS beat + KPI)
+   A L2: 129.7 (n=245, $71743) | L5: 121.9 (n=245, $67409) | L15: 40.4 (n=245, $22355) | L60: 13.3 (n=245, $7351)
+   B L2: 195.1 (n=245, $107879) | L5: 183.5 (n=245, $101487) | L15: 80.3 (n=245, $44419) | L60: 16.8 (n=245, $9303)
+   B2 L2: 143.4 (n=245, $79292) | L5: 143.1 (n=245, $79125) | L15: 57.2 (n=245, $31650) | L60: 10.9 (n=245, $6012)
+   B3 L2: 73.8 (n=245, $40834) | L5: 69.1 (n=245, $38205) | L15: 33.6 (n=245, $18602) | L60: 9.0 (n=245, $4978)
+   BASE200 L2: 30.8 (n=245, $17007) | L5: 26.9 (n=245, $14855) | L15: 17.6 (n=245, $9709) | L60: 9.9 (n=245, $5463)
+
+## per-region lines (valid; L2 B total/day | A | B3 | L5 B/day | L15 B/day | L60 B/day), events scored/valid/with fills
+CB nominal clock: BCB Copom (Brazil) | scored 10 valid 0 fills 0 | B $0 (0.0/d) | A $0 (0.0/d) | B3 $0 (0.0/d) | B L5 0.0 L15 0.0 L60 0.0 | per event $0.0
+CB nominal clock: Bank of Japan | scored 9 valid 0 fills 0 | B $0 (0.0/d) | A $0 (0.0/d) | B3 $0 (0.0/d) | B L5 0.0 L15 0.0 L60 0.0 | per event $0.0
+CB nominal clock: Bank of Korea | scored 8 valid 0 fills 0 | B $0 (0.0/d) | A $0 (0.0/d) | B3 $0 (0.0/d) | B L5 0.0 L15 0.0 L60 0.0 | per event $0.0
+CB nominal clock: PBoC (China LPR) | scored 4 valid 0 fills 0 | B $0 (0.0/d) | A $0 (0.0/d) | B3 $0 (0.0/d) | B L5 0.0 L15 0.0 L60 0.0 | per event $0.0
+CB nominal clock: Reserve Bank of India | scored 5 valid 0 fills 0 | B $0 (0.0/d) | A $0 (0.0/d) | B3 $0 (0.0/d) | B L5 0.0 L15 0.0 L60 0.0 | per event $0.0
+CB official clock: Bank of Canada | scored 11 valid 6 fills 2 | B $461 (0.8/d) | A $412 (0.7/d) | B3 $0 (0.0/d) | B L5 0.2 L15 0.0 L60 0.0 | per event $76.9
+CB official clock: Bank of England | scored 10 valid 4 fills 1 | B $19 (0.0/d) | A $17 (0.0/d) | B3 $0 (0.0/d) | B L5 0.0 L15 0.0 L60 0.0 | per event $4.7
+CB official clock: Banxico | scored 8 valid 6 fills 4 | B $515 (0.9/d) | A $438 (0.8/d) | B3 $188 (0.3/d) | B L5 0.9 L15 0.0 L60 0.0 | per event $85.8
+CB official clock: ECB | scored 11 valid 3 fills 0 | B $0 (0.0/d) | A $0 (0.0/d) | B3 $0 (0.0/d) | B L5 0.0 L15 0.0 L60 0.0 | per event $0.0
+CB official clock: FOMC / Fed rate decision | scored 47 valid 14 fills 13 | B $41154 (74.4/d) | A $28934 (52.3/d) | B3 $2876 (5.2/d) | B L5 74.6 L15 18.7 L60 9.5 | per event $2939.6
+CB official clock: RBA | scored 8 valid 3 fills 3 | B $170 (0.3/d) | A $168 (0.3/d) | B3 $0 (0.0/d) | B L5 0.3 L15 0.0 L60 0.0 | per event $56.6
+CB official clock: RBNZ | scored 7 valid 2 fills 1 | B $3701 (6.7/d) | A $2043 (3.7/d) | B3 $3121 (5.6/d) | B L5 6.7 L15 0.0 L60 0.0 | per event $1850.5
+CB official clock: SARB (South Africa) | scored 6 valid 0 fills 0 | B $0 (0.0/d) | A $0 (0.0/d) | B3 $0 (0.0/d) | B L5 0.0 L15 0.0 L60 0.0 | per event $0.0
+CB official clock: SNB | scored 3 valid 1 fills 0 | B $0 (0.0/d) | A $0 (0.0/d) | B3 $0 (0.0/d) | B L5 0.0 L15 0.0 L60 0.0 | per event $0.0
+CORP EPS beat | scored 1468 valid 23 fills 17 | B $4455 (8.1/d) | A $3249 (5.9/d) | B3 $3084 (5.6/d) | B L5 8.1 L15 7.0 L60 0.2 | per event $193.7
+CORP KPI | scored 245 valid 32 fills 26 | B $1001 (1.8/d) | A $947 (1.7/d) | B3 $622 (1.1/d) | B L5 1.7 L15 1.7 L60 0.3 | per event $31.3
+NON-US macro: Argentina | scored 17 valid 8 fills 8 | B $731 (1.3/d) | A $633 (1.1/d) | B3 $451 (0.8/d) | B L5 1.3 L15 1.4 L60 2.1 | per event $91.4
+NON-US macro: Brazil | scored 6 valid 2 fills 2 | B $350 (0.6/d) | A $187 (0.3/d) | B3 $296 (0.5/d) | B L5 0.0 L15 0.0 L60 0.0 | per event $174.8
+NON-US macro: Canada | scored 12 valid 10 fills 9 | B $396 (0.7/d) | A $396 (0.7/d) | B3 $89 (0.2/d) | B L5 0.2 L15 0.0 L60 0.0 | per event $39.6
+NON-US macro: China | scored 24 valid 5 fills 5 | B $1252 (2.3/d) | A $779 (1.4/d) | B3 $658 (1.2/d) | B L5 2.3 L15 0.8 L60 0.0 | per event $250.5
+NON-US macro: Eurozone / Germany / France etc | scored 14 valid 4 fills 4 | B $269 (0.5/d) | A $228 (0.4/d) | B3 $154 (0.3/d) | B L5 0.4 L15 0.0 L60 0.0 | per event $67.2
+NON-US macro: India | scored 2 valid 0 fills 0 | B $0 (0.0/d) | A $0 (0.0/d) | B3 $0 (0.0/d) | B L5 0.0 L15 0.0 L60 0.0 | per event $0.0
+NON-US macro: Japan | scored 7 valid 4 fills 4 | B $1223 (2.2/d) | A $1052 (1.9/d) | B3 $884 (1.6/d) | B L5 0.8 L15 0.7 L60 0.2 | per event $305.6
+NON-US macro: Mexico | scored 6 valid 4 fills 4 | B $279 (0.5/d) | A $222 (0.4/d) | B3 $144 (0.3/d) | B L5 0.5 L15 0.0 L60 0.0 | per event $69.6
+NON-US macro: South Korea | scored 4 valid 0 fills 0 | B $0 (0.0/d) | A $0 (0.0/d) | B3 $0 (0.0/d) | B L5 0.0 L15 0.0 L60 0.0 | per event $0.0
+NON-US macro: UK | scored 15 valid 9 fills 7 | B $1498 (2.7/d) | A $279 (0.5/d) | B3 $1263 (2.3/d) | B L5 2.7 L15 0.0 L60 0.0 | per event $166.5
+US: us_cpi_prices | scored 80 valid 41 fills 41 | B $23674 (42.8/d) | A $12875 (23.3/d) | B3 $9904 (17.9/d) | B L5 41.7 L15 27.9 L60 3.5 | per event $577.4
+US: us_jobs | scored 41 valid 28 fills 28 | B $16061 (29.0/d) | A $10656 (19.3/d) | B3 $10990 (19.9/d) | B L5 29.0 L15 17.1 L60 0.5 | per event $573.6
+US: us_pce_gdp | scored 19 valid 12 fills 11 | B $4832 (8.7/d) | A $3144 (5.7/d) | B3 $3474 (6.3/d) | B L5 8.7 L15 4.2 L60 0.0 | per event $402.7
+US: us_surveys_other | scored 27 valid 24 fills 24 | B $5839 (10.6/d) | A $5085 (9.2/d) | B3 $2637 (4.8/d) | B L5 3.3 L15 0.8 L60 0.5 | per event $243.3
+
+## Fed 29 Jul 2026 share (valid-R)
+PK-031 set A L2 total $63772 ($115.3/day); fed-decision-in-july-181 $25933 = 40.7%; ex-top1 $68.4/day, ex-top5 $52.6/day, ex-top10 $39.9/day; top5 slugs [('fed-decision-in-july-181', 25933), ('december-inflation-us-monthly', 2943), ('june-unemployment-rate', 2118), ('reserve-bank-of-new-zealand-de', 2043), ('june-inflation-monthly', 1658)]
+PK-031 set B L2 total $96425 ($174.4/day); fed-decision-in-july-181 $32075 = 33.3%; ex-top1 $116.4/day, ex-top5 $87.2/day, ex-top10 $67.0/day; top5 slugs [('fed-decision-in-july-181', 32076), ('june-inflation-monthly', 4842), ('december-inflation-us-monthly', 3924), ('reserve-bank-of-new-zealand-de', 3701), ('how-many-dissent-at-the-next-f', 3665)]
+PK-031 set B2 L2 total $68779 ($124.4/day); fed-decision-in-july-181 $20747 = 30.2%; ex-top1 $86.9/day, ex-top5 $64.4/day, ex-top10 $47.9/day; top5 slugs [('fed-decision-in-july-181', 20748), ('june-inflation-monthly', 4280), ('reserve-bank-of-new-zealand-de', 3688), ('december-inflation-us-monthly', 2295), ('how-many-jobs-added-in-decembe', 2134)]
+PK-031 set B3 L2 total $33189 ($60.0/day); fed-decision-in-july-181 $0 = 0.0%; ex-top1 $54.4/day, ex-top5 $39.9/day, ex-top10 $26.5/day; top5 slugs [('reserve-bank-of-new-zealand-de', 3121), ('december-inflation-us-monthly', 2179), ('how-many-jobs-added-in-decembe', 2019), ('june-unemployment-rate', 2004), ('june-inflation-monthly', 1815)]
+all groups A L2 total $71742 ($129.7/day); fed-decision-in-july-181 $25933 = 36.1%; ex-top1 $82.8/day, ex-top5 $67.0/day, ex-top10 $54.3/day; top5 slugs [('fed-decision-in-july-181', 25933), ('december-inflation-us-monthly', 2943), ('june-unemployment-rate', 2118), ('reserve-bank-of-new-zealand-de', 2043), ('june-inflation-monthly', 1658)]
+all groups B L2 total $107879 ($195.1/day); fed-decision-in-july-181 $32075 = 29.7%; ex-top1 $137.1/day, ex-top5 $107.9/day, ex-top10 $87.7/day; top5 slugs [('fed-decision-in-july-181', 32076), ('june-inflation-monthly', 4842), ('december-inflation-us-monthly', 3924), ('reserve-bank-of-new-zealand-de', 3701), ('how-many-dissent-at-the-next-f', 3665)]
+all groups B2 L2 total $79292 ($143.4/day); fed-decision-in-july-181 $20747 = 26.2%; ex-top1 $105.9/day, ex-top5 $83.4/day, ex-top10 $66.9/day; top5 slugs [('fed-decision-in-july-181', 20748), ('june-inflation-monthly', 4280), ('reserve-bank-of-new-zealand-de', 3688), ('december-inflation-us-monthly', 2295), ('how-many-jobs-added-in-decembe', 2134)]
+all groups B3 L2 total $40834 ($73.8/day); fed-decision-in-july-181 $0 = 0.0%; ex-top1 $68.2/day, ex-top5 $53.7/day, ex-top10 $40.3/day; top5 slugs [('reserve-bank-of-new-zealand-de', 3121), ('december-inflation-us-monthly', 2179), ('how-many-jobs-added-in-decembe', 2019), ('june-unemployment-rate', 2004), ('june-inflation-monthly', 1815)]
+
+## overlap across groups (L2, B): shared condition ids, shared slugs, same-hour fills
+US x CB_official | shared cids 0 | shared slugs 0 | fill pairs within 1h 0 | shared fill days 0
+US x NONUS | shared cids 0 | shared slugs 0 | fill pairs within 1h 4 | shared fill days 8
+US x CB_nominal | shared cids 0 | shared slugs 0 | fill pairs within 1h 0 | shared fill days 0
+US x CORP | shared cids 0 | shared slugs 0 | fill pairs within 1h 0 | shared fill days 7
+CB_official x NONUS | shared cids 0 | shared slugs 0 | fill pairs within 1h 0 | shared fill days 1
+CB_official x CB_nominal | shared cids 0 | shared slugs 0 | fill pairs within 1h 0 | shared fill days 0
+CB_official x CORP | shared cids 0 | shared slugs 0 | fill pairs within 1h 0 | shared fill days 4
+NONUS x CB_nominal | shared cids 0 | shared slugs 0 | fill pairs within 1h 0 | shared fill days 0
+NONUS x CORP | shared cids 0 | shared slugs 0 | fill pairs within 1h 0 | shared fill days 4
+CB_nominal x CORP | shared cids 0 | shared slugs 0 | fill pairs within 1h 0 | shared fill days 0
+
+## decay: first half vs second half of period (combined valid, B L2, $/calendar day over each half-span)
+PK-031 set first half n 43 $99.9/day | second half n 101 $248.8/day
+all first half n 72 $115.5/day | second half n 173 $274.7/day
+
+## bootstrap (day-clustered) all groups combined valid, B, by L
+L 2 {'p5': 115.0, 'p50': 184.9, 'p95': 313.9}
+L 5 {'p5': 103.8, 'p50': 173.0, 'p95': 302.4}
+L 15 {'p5': 53.4, 'p50': 78.4, 'p95': 111.6}
+L 60 {'p5': 5.6, 'p50': 15.7, 'p95': 31.5}
+A [(2, {'p5': 70.1, 'p50': 122.2, 'p95': 228.0}), (5, {'p5': 60.4, 'p50': 113.7, 'p95': 222.2})]
+
+## nominal-clock groups: where is the tape burst relative to R?
+CB nominal clock: BCB Copom (Brazil) 10 events; valid 0 ; burst BEFORE R (release earlier than the clock) 3
+CB nominal clock: Bank of Japan 9 events; valid 0 ; burst BEFORE R (release earlier than the clock) 0
+CB nominal clock: Bank of Korea 8 events; valid 0 ; burst BEFORE R (release earlier than the clock) 1
+CB nominal clock: PBoC (China LPR) 4 events; valid 0 ; burst BEFORE R (release earlier than the clock) 0
+CB nominal clock: Reserve Bank of India 5 events; valid 0 ; burst BEFORE R (release earlier than the clock) 0
+NON-US macro: South Korea 4 events; valid 0 ; burst BEFORE R (release earlier than the clock) 0
+CB official clock: ECB 11 events; valid 3 ; burst BEFORE R (release earlier than the clock) 0
+CB official clock: SARB (South Africa) 6 events; valid 0 ; burst BEFORE R (release earlier than the clock) 0
+
+## CORP detail
+EPS beat | scored 1468 valid 23 fills 17 | B $4455 ($8.1/day, $194/valid event) | A $3249 ($5.9/day) | stake B $22360
+deliveries / shipments / production | scored 12 valid 0 fills 0 | B $0 ($0.0/day, $0/valid event) | A $0 ($0.0/day) | stake B $0
+orders / trips / rides / bookings | scored 10 valid 1 fills 1 | B $62 ($0.1/day, $62/valid event) | A $62 ($0.1/day) | stake B $315
+other KPI | scored 42 valid 8 fills 7 | B $133 ($0.2/day, $17/valid event) | A $128 ($0.2/day) | stake B $1710
+revenue / growth / margin lines | scored 154 valid 22 fills 18 | B $807 ($1.5/day, $37/valid event) | A $757 ($1.4/day) | stake B $4161
+same-store / comparable sales | scored 27 valid 1 fills 0 | B $0 ($0.0/day, $0/valid event) | A $0 ($0.0/day) | stake B $0
+companies with valid events: 37 of 409 companies scored
+top companies by valid-event $ (B, L2): [(1235, 'HARLEY-DAVIDSON, INC.', 5, 1), (1207, 'JPMORGAN CHASE & CO', 7, 2), (591, 'S&P Global Inc.', 7, 2), (463, 'Robinhood Markets, Inc.', 4, 1), (362, 'VISA INC.', 7, 4), (335, 'PAPA JOHNS INTERNATIONAL INC', 5, 1), (296, 'Alphabet Inc.', 13, 8), (277, 'TripAdvisor, Inc.', 5, 1), (106, 'QUALCOMM INC/DE', 7, 1), (87, 'ALLSTATE CORP', 7, 1), (75, 'PayPal Holdings, Inc.', 5, 1), (62, 'GE Vernova Inc.', 2, 1)]
+corp valid events with pre-release burst (burst BEFORE acceptance time, so R late): 294 of 1713
+corp events with any tape trade within R-600..R+300:
+no timestamp source: 227 [('no 8-K Item 2.02 within +-2 d of endDate', 93), ('files 6-K (foreign issuer, no item codes): no timestamp sour', 63), ('company not identified: ticker-not-in-SEC-list (ROKU)', 5), ('company not identified: ticker-not-in-SEC-list (GETY)', 5), ('company not identified: ticker-not-in-SEC-list (BBBY)', 4), ('company not identified: ticker-not-in-SEC-list (EA)', 4)]
+sample no-timestamp: []
+6-K filers: ['ARM HOLDINGS PLC /UK', 'Alibaba Group Holding Ltd', 'Amer Sports, Inc.', 'Anheuser-Busch InBev SA/NV', 'BP PLC', 'Bullish', 'Defi Technologies, Inc.', 'Frontline plc', 'Grab Holdings Ltd', 'Infosys Ltd', 'Marex Group Ltd', 'Oatly Group AB', 'PDD Holdings Inc.', 'TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD', 'TOWER SEMICONDUCTOR LTD', 'Viking Holdings Ltd', 'WEIBO Corp', 'Wix.com Ltd.', 'eToro Group Ltd.']
+not identified (n=71): ['Airbnb Nights and Seats Booked above ___ in Q', 'DoorDash Total Orders above __ in Q1? ', 'Ferrari Shipments above __ in Q1?', 'Google reports Gemini monthly active users ab', 'How many Tesla deliveries in Q1 2026?', 'How many Tesla deliveries in Q2 2026?', 'How many Tesla deliveries in Q3 2026?', "Lowe's Q1 comparable sales growth?", 'Marriott Total Rooms above ___  in Q1?', 'Match Payers above ___ in Q1?', 'Meta headcount above __ in Q3?', 'MicroStrategy announces >1000 BTC purchase Ap', 'NVIDIA Data Center Revenue above __ in Q1?', 'NVIDIA pulls guidance by November 17?', 'Palantir # of customers above __ in Q1?', 'Robinhood Gold Subscribers above __ in Q1?', 'Spotify Monthly Active Users above __ in Q1?', 'Spotify Monthly Active Users above __ in Q3?', 'Uber # of trips above __ in Q1?', "Will Applied Materials' Semiconductor Systems", 'Will BNY (BK) beat quarterly earnings?', 'Will Bank of New York Mellon (BK) beat quarte', 'Will Bed Bath & Beyond (BBBY) beat quarterly ', 'Will Bitcoin Depot (BTM) beat quarterly earni', 'Will Broadcom beat Q2 earnings forecast ($1.5', 'Will Confluent (CFLT) beat quarterly earnings', 'Will Electronic Arts (EA) beat quarterly earn', 'Will European Wax Center (EWCZ) beat quarterl', 'Will Eventbrite (EB) beat quarterly earnings?', 'Will Forge Global Holdings (FRGE) beat quarte']
+no 8-K 2.02 within 2d (n=93): ['3M CO', 'Accenture plc', 'American Airlines Group Inc.', 'Anteris Technologies Global Corp.', 'Apple Inc.', 'Ares Management Corp', 'BERKSHIRE HATHAWAY INC', 'BEYOND MEAT, INC.', 'Bank First Corp', 'BuzzFeed, Inc.', "CAMPBELL'S Co", 'CARMAX INC', 'COSTCO WHOLESALE CORP /NEW', 'CRACKER BARREL OLD COUNTRY STORE, INC', 'CRISPR Therapeutics AG', 'CVS HEALTH Corp', 'Chemours Co', 'Coinbase Global, Inc.', 'Concentrix Corp', 'Coursera, Inc.', 'CrowdStrike Holdings, Inc.', 'DYCOM INDUSTRIES INC', "Dave & Buster's Entertainment, Inc.", 'DoorDash, Inc.', 'EAST WEST BANCORP INC', 'EBAY INC', 'ETSY INC', 'ExxonMobil Holdings Corp', 'FACTSET RESEARCH SYSTEMS INC', 'FEDEX CORP']
+
+## extras
+A L 2 all groups $129.7/day (n=245, $71743) | ex EPS-beat $123.9/day (n=222) | NONUS+CORP only $14.4/day
+A L 5 all groups $121.9/day (n=245, $67409) | ex EPS-beat $116.0/day (n=222) | NONUS+CORP only $12.0/day
+A L 15 all groups $40.4/day (n=245, $22355) | ex EPS-beat $35.2/day (n=222) | NONUS+CORP only $9.3/day
+A L 60 all groups $13.3/day (n=245, $7351) | ex EPS-beat $13.1/day (n=222) | NONUS+CORP only $0.8/day
+B L 2 all groups $195.1/day (n=245, $107879) | ex EPS-beat $187.0/day (n=222) | NONUS+CORP only $20.7/day
+B L 5 all groups $183.5/day (n=245, $101487) | ex EPS-beat $175.5/day (n=222) | NONUS+CORP only $18.0/day
+B L 15 all groups $80.3/day (n=245, $44419) | ex EPS-beat $73.3/day (n=222) | NONUS+CORP only $11.6/day
+B L 60 all groups $16.8/day (n=245, $9303) | ex EPS-beat $16.7/day (n=222) | NONUS+CORP only $2.8/day
+B3 L 2 all groups $73.8/day (n=245, $40834) | ex EPS-beat $68.3/day (n=222) | NONUS+CORP only $13.8/day
+B3 L 5 all groups $69.1/day (n=245, $38205) | ex EPS-beat $63.5/day (n=222) | NONUS+CORP only $11.8/day
+B3 L 15 all groups $33.6/day (n=245, $18602) | ex EPS-beat $28.7/day (n=222) | NONUS+CORP only $7.4/day
+B3 L 60 all groups $9.0/day (n=245, $4978) | ex EPS-beat $9.0/day (n=222) | NONUS+CORP only $0.4/day
+A L2 all: per valid event $293; stake $401719; events with fills 214; pct per $ 17.9
+B L2 all: per valid event $440; stake $611148; events with fills 214; pct per $ 17.7
+scored events total (all groups, in period): 2134 valid 245
+A L2 fee05 $/day 125.6
+B L2 fee05 $/day 188.9
+BASE200 L2 ['US'] 19.0 events 105
+BASE200 L2 ['CB_official'] 4.7 events 39
+BASE200 L2 ['NONUS'] 3.9 events 46
+BASE200 L2 ['CORP'] 3.2 events 55
