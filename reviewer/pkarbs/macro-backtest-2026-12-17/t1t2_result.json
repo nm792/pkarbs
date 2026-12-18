@@ -1,0 +1,498 @@
+{
+ "population": {
+  "events": 248,
+  "valid": 132,
+  "by_type": {
+   "us_jobs": 28,
+   "us_cpi_prices": 40,
+   "us_pce_gdp": 12,
+   "us_surveys_other": 13,
+   "cb_other": 25,
+   "FOMC": 14
+  }
+ },
+ "T1": [
+  {
+   "label": "T1 as typed",
+   "L": 2,
+   "thr": 0.8,
+   "events": 81,
+   "release_days": 54,
+   "total": 7917,
+   "stake": 24097,
+   "per_event": 97.7,
+   "ci95_per_event": [
+    73.4,
+    126.2
+   ],
+   "per_calendar_day": 14.3,
+   "max_event_share": 0.079,
+   "first_half": {
+    "n": 40,
+    "per_event": 116.4
+   },
+   "later_half": {
+    "n": 41,
+    "per_event": 79.5
+   },
+   "period": [
+    "2025-06-06",
+    "2026-12-10"
+   ]
+  },
+  {
+   "label": "T1 as typed",
+   "L": 5,
+   "thr": 0.8,
+   "events": 70,
+   "release_days": 45,
+   "total": 7031,
+   "stake": 20432,
+   "per_event": 100.4,
+   "ci95_per_event": [
+    72.1,
+    133.4
+   ],
+   "per_calendar_day": 12.7,
+   "max_event_share": 0.09,
+   "first_half": {
+    "n": 35,
+    "per_event": 124.9
+   },
+   "later_half": {
+    "n": 35,
+    "per_event": 76.0
+   },
+   "period": [
+    "2025-06-06",
+    "2026-12-10"
+   ]
+  },
+  {
+   "label": "T1 as typed",
+   "L": 15,
+   "thr": 0.8,
+   "events": 46,
+   "release_days": 32,
+   "total": 4890,
+   "stake": 12254,
+   "per_event": 106.3,
+   "ci95_per_event": [
+    66.2,
+    154.7
+   ],
+   "per_calendar_day": 8.8,
+   "max_event_share": 0.129,
+   "first_half": {
+    "n": 23,
+    "per_event": 146.8
+   },
+   "later_half": {
+    "n": 23,
+    "per_event": 65.8
+   },
+   "period": [
+    "2025-06-06",
+    "2026-10-28"
+   ]
+  }
+ ],
+ "T1_sensitivity": [
+  {
+   "label": "thr 0.5",
+   "L": 5,
+   "thr": 0.5,
+   "events": 49,
+   "release_days": 37,
+   "total": 4642,
+   "stake": 8836,
+   "per_event": 94.7,
+   "ci95_per_event": [
+    60.4,
+    136.0
+   ],
+   "per_calendar_day": 8.4,
+   "max_event_share": 0.136,
+   "first_half": {
+    "n": 24,
+    "per_event": 134.1
+   },
+   "later_half": {
+    "n": 25,
+    "per_event": 57.0
+   },
+   "period": [
+    "2025-06-06",
+    "2026-12-10"
+   ]
+  },
+  {
+   "label": "thr 0.7",
+   "L": 5,
+   "thr": 0.7,
+   "events": 67,
+   "release_days": 43,
+   "total": 6316,
+   "stake": 16024,
+   "per_event": 94.3,
+   "ci95_per_event": [
+    65.8,
+    127.9
+   ],
+   "per_calendar_day": 11.4,
+   "max_event_share": 0.1,
+   "first_half": {
+    "n": 33,
+    "per_event": 121.8
+   },
+   "later_half": {
+    "n": 34,
+    "per_event": 67.5
+   },
+   "period": [
+    "2025-06-06",
+    "2026-12-10"
+   ]
+  },
+  {
+   "label": "thr 0.9",
+   "L": 5,
+   "thr": 0.9,
+   "events": 77,
+   "release_days": 47,
+   "total": 9163,
+   "stake": 28134,
+   "per_event": 119.0,
+   "ci95_per_event": [
+    81.7,
+    166.6
+   ],
+   "per_calendar_day": 16.6,
+   "max_event_share": 0.148,
+   "first_half": {
+    "n": 38,
+    "per_event": 160.8
+   },
+   "later_half": {
+    "n": 39,
+    "per_event": 78.2
+   },
+   "period": [
+    "2025-06-06",
+    "2026-12-10"
+   ]
+  },
+  {
+   "label": "thr 1.01",
+   "L": 5,
+   "thr": 1.01,
+   "events": 82,
+   "release_days": 48,
+   "total": 9577,
+   "stake": 33615,
+   "per_event": 116.8,
+   "ci95_per_event": [
+    81.0,
+    161.9
+   ],
+   "per_calendar_day": 17.3,
+   "max_event_share": 0.142,
+   "first_half": {
+    "n": 41,
+    "per_event": 154.7
+   },
+   "later_half": {
+    "n": 41,
+    "per_event": 78.9
+   },
+   "period": [
+    "2025-06-06",
+    "2026-12-10"
+   ]
+  }
+ ],
+ "T1_by_kind": [
+  {
+   "label": "us_jobs",
+   "L": 5,
+   "thr": 0.8,
+   "events": 26,
+   "release_days": 18,
+   "total": 2025,
+   "stake": 8155,
+   "per_event": 77.9,
+   "ci95_per_event": [
+    41.0,
+    131.9
+   ],
+   "per_calendar_day": 3.7,
+   "max_event_share": 0.304,
+   "first_half": {
+    "n": 13,
+    "per_event": 95.6
+   },
+   "later_half": {
+    "n": 13,
+    "per_event": 60.2
+   },
+   "period": [
+    "2025-06-06",
+    "2026-12-04"
+   ]
+  },
+  {
+   "label": "us_cpi_prices",
+   "L": 5,
+   "thr": 0.8,
+   "events": 30,
+   "release_days": 14,
+   "total": 3304,
+   "stake": 9304,
+   "per_event": 110.1,
+   "ci95_per_event": [
+    68.7,
+    166.6
+   ],
+   "per_calendar_day": 6.0,
+   "max_event_share": 0.19,
+   "first_half": {
+    "n": 15,
+    "per_event": 146.1
+   },
+   "later_half": {
+    "n": 15,
+    "per_event": 74.2
+   },
+   "period": [
+    "2025-06-11",
+    "2026-12-10"
+   ]
+  },
+  {
+   "label": "us_surveys_other",
+   "L": 5,
+   "thr": 0.8,
+   "events": 3,
+   "release_days": 3,
+   "total": 255,
+   "stake": 542,
+   "per_event": 84.9,
+   "ci95_per_event": [
+    40.9,
+    159.9
+   ],
+   "per_calendar_day": 0.5,
+   "max_event_share": 0.628,
+   "first_half": {
+    "n": 1,
+    "per_event": 159.9
+   },
+   "later_half": {
+    "n": 2,
+    "per_event": 47.4
+   },
+   "period": [
+    "2026-08-04",
+    "2026-09-29"
+   ]
+  },
+  {
+   "label": "FOMC",
+   "L": 5,
+   "thr": 0.8,
+   "events": 11,
+   "release_days": 10,
+   "total": 1447,
+   "stake": 2431,
+   "per_event": 131.5,
+   "ci95_per_event": [
+    60.8,
+    220.2
+   ],
+   "per_calendar_day": 2.6,
+   "max_event_share": 0.283,
+   "first_half": {
+    "n": 5,
+    "per_event": 102.3
+   },
+   "later_half": {
+    "n": 6,
+    "per_event": 155.9
+   },
+   "period": [
+    "2025-07-30",
+    "2026-10-28"
+   ]
+  }
+ ],
+ "T2": {
+  "X0.6|L2": {
+   "events": 132,
+   "events_ge100": 17,
+   "total_usd": 8185,
+   "median": 0.0
+  },
+  "X0.6|L3": {
+   "events": 132,
+   "events_ge100": 17,
+   "total_usd": 8185,
+   "median": 0.0
+  },
+  "X0.6|L4": {
+   "events": 132,
+   "events_ge100": 16,
+   "total_usd": 8051,
+   "median": 0.0
+  },
+  "X0.6|L5": {
+   "events": 132,
+   "events_ge100": 16,
+   "total_usd": 7988,
+   "median": 0.0
+  },
+  "X0.6|L6": {
+   "events": 132,
+   "events_ge100": 16,
+   "total_usd": 7953,
+   "median": 0.0
+  },
+  "X0.6|L7": {
+   "events": 132,
+   "events_ge100": 15,
+   "total_usd": 6797,
+   "median": 0.0
+  },
+  "X0.6|L8": {
+   "events": 132,
+   "events_ge100": 12,
+   "total_usd": 6289,
+   "median": 0.0
+  },
+  "X0.6|L9": {
+   "events": 132,
+   "events_ge100": 10,
+   "total_usd": 5686,
+   "median": 0.0
+  },
+  "X0.6|L10": {
+   "events": 132,
+   "events_ge100": 9,
+   "total_usd": 4471,
+   "median": 0.0
+  },
+  "X0.6|L11": {
+   "events": 132,
+   "events_ge100": 9,
+   "total_usd": 4241,
+   "median": 0.0
+  },
+  "X0.6|L12": {
+   "events": 132,
+   "events_ge100": 9,
+   "total_usd": 4241,
+   "median": 0.0
+  },
+  "X0.6|L13": {
+   "events": 132,
+   "events_ge100": 8,
+   "total_usd": 4100,
+   "median": 0.0
+  },
+  "X0.6|L14": {
+   "events": 132,
+   "events_ge100": 8,
+   "total_usd": 4100,
+   "median": 0.0
+  },
+  "X0.6|L15": {
+   "events": 132,
+   "events_ge100": 8,
+   "total_usd": 4100,
+   "median": 0.0
+  },
+  "X0.7|L2": {
+   "events": 132,
+   "events_ge100": 35,
+   "total_usd": 19975,
+   "median": 0.0
+  },
+  "X0.7|L3": {
+   "events": 132,
+   "events_ge100": 34,
+   "total_usd": 19890,
+   "median": 0.0
+  },
+  "X0.7|L4": {
+   "events": 132,
+   "events_ge100": 32,
+   "total_usd": 19570,
+   "median": 0.0
+  },
+  "X0.7|L5": {
+   "events": 132,
+   "events_ge100": 31,
+   "total_usd": 18748,
+   "median": 0.0
+  },
+  "X0.7|L6": {
+   "events": 132,
+   "events_ge100": 30,
+   "total_usd": 17387,
+   "median": 0.0
+  },
+  "X0.7|L7": {
+   "events": 132,
+   "events_ge100": 27,
+   "total_usd": 13925,
+   "median": 0.0
+  },
+  "X0.7|L8": {
+   "events": 132,
+   "events_ge100": 22,
+   "total_usd": 13126,
+   "median": 0.0
+  },
+  "X0.7|L9": {
+   "events": 132,
+   "events_ge100": 20,
+   "total_usd": 12223,
+   "median": 0.0
+  },
+  "X0.7|L10": {
+   "events": 132,
+   "events_ge100": 17,
+   "total_usd": 10406,
+   "median": 0.0
+  },
+  "X0.7|L11": {
+   "events": 132,
+   "events_ge100": 17,
+   "total_usd": 10176,
+   "median": 0.0
+  },
+  "X0.7|L12": {
+   "events": 132,
+   "events_ge100": 17,
+   "total_usd": 10134,
+   "median": 0.0
+  },
+  "X0.7|L13": {
+   "events": 132,
+   "events_ge100": 15,
+   "total_usd": 9725,
+   "median": 0.0
+  },
+  "X0.7|L14": {
+   "events": 132,
+   "events_ge100": 14,
+   "total_usd": 8037,
+   "median": 0.0
+  },
+  "X0.7|L15": {
+   "events": 132,
+   "events_ge100": 14,
+   "total_usd": 8037,
+   "median": 0.0
+  }
+ }
+}
