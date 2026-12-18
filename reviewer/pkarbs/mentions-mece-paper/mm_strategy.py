@@ -7,6 +7,7 @@ from nautilus_trader.model.enums import OrderSide, TimeInForce
 from nautilus_trader.model.identifiers import InstrumentId
 from nautilus_trader.trading.strategy import Strategy
 import mm_core as M
+import mm_matched as MX
 
 RECORDER = [None]       # set by the runner: callable(token_id_str, ts_ns, bids, asks)
 DAY_SPENT = {}          # shared $ FILLED per UTC day across all mentions strategies (one process); counted from Nautilus fills, not submissions
@@ -94,6 +95,8 @@ class MentionsStrategy(Strategy):
 class MeceConfig(StrategyConfig, frozen=True):
     set_json: str          # {slug, legs: [{cond, title, no_id, yes_id, fee}], start: unix s or None}
     no_inplay: bool = False  # True: no MECE buys at or after the set's game start (Nick card 7 Dec 00:47:59Z); start None = unknown, still trades
+    matched_only: bool = False  # DRAFT (Nick yes 14 Dec 05:25Z to draft): size = min top size / matched_margin and every leg FOK (mm_matched.py); default off = parent rule
+    matched_margin: float = 2.0  # GUESS until mm_fill_rate.py is run on box books; 1.0 = parent sizing
     depth_walk: bool = False  # D2 (Nick card 7 Dec 05:35:25Z, paper variant only): walk deeper own NO asks (mm_core.mece_fire_walk); default = parent rule
 
 
@@ -127,6 +130,8 @@ class MeceStrategy(Strategy):
                 self.log_rows.append(dict(t=now, slug=self.st['slug'], action='in-play, no buys', start=st0))
             return
         legs = []
+        if self.config.matched_only and self.config.depth_walk:
+            return                     # the two paper variants are exclusive; mm_live refuses the combination
         if self.config.depth_walk:
             for l, i in zip(self.st['legs'], self.no):
                 bk = self.cache.order_book(i)
@@ -140,7 +145,7 @@ class MeceStrategy(Strategy):
                 bk = self.cache.order_book(i)
                 a = None if bk is None or bk.best_ask_price() is None else (float(bk.best_ask_price()), float(bk.best_ask_size()), float(l.get('fee') or 0))
                 legs.append(a if a else (None, None, 0))
-            f = M.mece_fire(legs)
+            f = MX.matched_fire(legs, margin=self.config.matched_margin) if self.config.matched_only else M.mece_fire(legs)
             if f is None:
                 return
             sh, cost, edge = f
@@ -149,10 +154,10 @@ class MeceStrategy(Strategy):
         orders = []
         for a, i in zip(lims, self.no):
             inst = self.cache.instrument(i)
-            orders.append(self.order_factory.limit(instrument_id=i, order_side=OrderSide.BUY, quantity=inst.make_qty(Decimal(sh)), price=inst.make_price(a), time_in_force=TimeInForce.IOC))
+            orders.append(self.order_factory.limit(instrument_id=i, order_side=OrderSide.BUY, quantity=inst.make_qty(Decimal(sh)), price=inst.make_price(a), time_in_force=TimeInForce.FOK if self.config.matched_only else TimeInForce.IOC))
         self.fires[len(self.fires)] = {o.client_order_id: k for k, o in enumerate(orders)}
         self.submit_order_list(self.order_factory.create_list(orders))     # all legs in one batch (Nick 1 Dec 06:46:54Z "OK then")
-        self.log_rows.append(dict(t=now, slug=self.st['slug'], legs=len(legs), shares=sh, cost_per_set=round(cost, 4), edge_per_set=round(edge, 4), asks=list(lims), walk=bool(self.config.depth_walk)))
+        self.log_rows.append(dict(t=now, slug=self.st['slug'], legs=len(legs), shares=sh, cost_per_set=round(cost, 4), edge_per_set=round(edge, 4), asks=list(lims), walk=bool(self.config.depth_walk), matched=bool(self.config.matched_only)))
 
     # Leftover one-sided shares are sold straight away (Nick 1 Dec 06:46:54Z "OK then"): when every leg order of a fire is closed,
     # complete sets = the smallest leg fill; each leg's excess over that is sold IOC at its own best bid.
