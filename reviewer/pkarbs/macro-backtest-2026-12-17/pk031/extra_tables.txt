@@ -1,0 +1,28 @@
+CAP TABLE ($ per calendar day, 553 d; valid-R events; L=2 s; fee-rate version)
+cap | US A(slack) | US B(ladder) | CB B | COMB B | COMB B fee05 | share US mkts capped
+200 | 19.0 | 29.1 | 10.4 | 39.5 | 38.7 | stake US 45535 CB 8939
+500 | 30.0 | 45.2 | 13.9 | 59.1 | 57.8 | stake US 85326 CB 17360
+1000 | 39.0 | 58.3 | 16.8 | 75.1 | 73.2 | stake US 122958 CB 27039
+2000 | 45.2 | 67.9 | 20.0 | 88.0 | 85.6 | stake US 161408 CB 41391
+5000 | 52.9 | 80.4 | 24.2 | 104.6 | 101.6 | stake US 218028 CB 65044
+10000 | 57.4 | 88.2 | 28.7 | 116.9 | 113.4 | stake US 252911 CB 88938
+None | 57.4 | 91.1 | 83.2 | 174.4 | 168.8 | stake US 261839 CB 292557
+
+EX-TOP-N (valid-R, combined US+CB, L=2 s)
+ladder W30 p<=0.97 total 96425 per day 174.4 | ex top1 116.4 | ex top5 87.2 | ex top10 67.0 | top1 fed-decision-in-july-181 32076
+ladder W2 p<=0.97 total 68779 per day 124.4 | ex top1 86.9 | ex top5 64.4 | ex top10 47.9 | top1 fed-decision-in-july-181 20748
+ladder W2 p<=0.80 total 33189 per day 60.0 | ex top1 54.4 | ex top5 39.9 | ex top10 26.5 | top1 reserve-bank-of-new-zealand-decision-in-october-20260729164521631 3121
+
+PER-SERIES (valid-R, L=2 s, ladder W30 no cap | and W2 p<=0.80)
+CB:Bank of Canada | n 6 fills 2 | W30: 461 0.8 /day | W2<=.80: 0 0.0 /day
+CB:Bank of England | n 4 fills 1 | W30: 19 0.0 /day | W2<=.80: 0 0.0 /day
+CB:Banxico | n 6 fills 4 | W30: 515 0.9 /day | W2<=.80: 188 0.3 /day
+CB:ECB | n 3 fills 0 | W30: 0 0.0 /day | W2<=.80: 0 0.0 /day
+CB:FOMC / Fed rate decision | n 14 fills 13 | W30: 41154 74.4 /day | W2<=.80: 2876 5.2 /day
+CB:RBA | n 3 fills 3 | W30: 170 0.3 /day | W2<=.80: 0 0.0 /day
+CB:RBNZ | n 2 fills 1 | W30: 3701 6.7 /day | W2<=.80: 3121 5.6 /day
+CB:SNB | n 1 fills 0 | W30: 0 0.0 /day | W2<=.80: 0 0.0 /day
+US:us_cpi_prices | n 41 fills 41 | W30: 23674 42.8 /day | W2<=.80: 9904 17.9 /day
+US:us_jobs | n 28 fills 28 | W30: 16061 29.0 /day | W2<=.80: 10990 19.9 /day
+US:us_pce_gdp | n 12 fills 11 | W30: 4832 8.7 /day | W2<=.80: 3474 6.3 /day
+US:us_surveys_other | n 24 fills 24 | W30: 5839 10.6 /day | W2<=.80: 2637 4.8 /day
