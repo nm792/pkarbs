@@ -1,0 +1,146 @@
+{
+ "ALL|cap200|L2": {
+  "events": 121,
+  "with_fills": 36,
+  "release_days": 78,
+  "total": 3300,
+  "total05": 3219,
+  "stake": 10170,
+  "per_calendar_day": 6.0
+ },
+ "VALID|cap200|L2": {
+  "events": 39,
+  "with_fills": 24,
+  "release_days": 28,
+  "total": 2624,
+  "total05": 2562,
+  "stake": 7326,
+  "per_calendar_day": 4.7
+ },
+ "ALL|cap200|L5": {
+  "events": 121,
+  "with_fills": 35,
+  "release_days": 78,
+  "total": 3231,
+  "total05": 3152,
+  "stake": 9603,
+  "per_calendar_day": 5.8
+ },
+ "VALID|cap200|L5": {
+  "events": 39,
+  "with_fills": 23,
+  "release_days": 28,
+  "total": 2589,
+  "total05": 2528,
+  "stake": 6960,
+  "per_calendar_day": 4.7
+ },
+ "ALL|cap200|L15": {
+  "events": 121,
+  "with_fills": 22,
+  "release_days": 78,
+  "total": 1908,
+  "total05": 1858,
+  "stake": 5549,
+  "per_calendar_day": 3.4
+ },
+ "VALID|cap200|L15": {
+  "events": 39,
+  "with_fills": 13,
+  "release_days": 28,
+  "total": 1336,
+  "total05": 1302,
+  "stake": 3706,
+  "per_calendar_day": 2.4
+ },
+ "ALL|cap200|L60": {
+  "events": 121,
+  "with_fills": 14,
+  "release_days": 78,
+  "total": 5025,
+  "total05": 5005,
+  "stake": 2310,
+  "per_calendar_day": 9.1
+ },
+ "VALID|cap200|L60": {
+  "events": 39,
+  "with_fills": 6,
+  "release_days": 28,
+  "total": 4585,
+  "total05": 4579,
+  "stake": 714,
+  "per_calendar_day": 8.3
+ },
+ "ALL|cap1000|L2": {
+  "events": 121,
+  "with_fills": 36,
+  "release_days": 78,
+  "total": 7101,
+  "total05": 6915,
+  "stake": 27844,
+  "per_calendar_day": 12.8
+ },
+ "VALID|cap1000|L2": {
+  "events": 39,
+  "with_fills": 24,
+  "release_days": 28,
+  "total": 5684,
+  "total05": 5546,
+  "stake": 18325,
+  "per_calendar_day": 10.3
+ },
+ "ALL|cap1000|L5": {
+  "events": 121,
+  "with_fills": 35,
+  "release_days": 78,
+  "total": 6907,
+  "total05": 6728,
+  "stake": 25677,
+  "per_calendar_day": 12.5
+ },
+ "VALID|cap1000|L5": {
+  "events": 39,
+  "with_fills": 23,
+  "release_days": 28,
+  "total": 5658,
+  "total05": 5521,
+  "stake": 17158,
+  "per_calendar_day": 10.2
+ },
+ "ALL|cap1000|L15": {
+  "events": 121,
+  "with_fills": 22,
+  "release_days": 78,
+  "total": 2478,
+  "total05": 2407,
+  "stake": 10452,
+  "per_calendar_day": 4.5
+ },
+ "VALID|cap1000|L15": {
+  "events": 39,
+  "with_fills": 13,
+  "release_days": 28,
+  "total": 1561,
+  "total05": 1519,
+  "stake": 5810,
+  "per_calendar_day": 2.8
+ },
+ "ALL|cap1000|L60": {
+  "events": 121,
+  "with_fills": 14,
+  "release_days": 78,
+  "total": 5494,
+  "total05": 5457,
+  "stake": 5238,
+  "per_calendar_day": 9.9
+ },
+ "VALID|cap1000|L60": {
+  "events": 39,
+  "with_fills": 6,
+  "release_days": 28,
+  "total": 4622,
+  "total05": 4616,
+  "stake": 1643,
+  "per_calendar_day": 8.4
+ }
+}

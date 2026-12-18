@@ -1,0 +1,74 @@
+{
+ "us_macro": {
+  "events_all": 146,
+  "events_burst_valid": 93,
+  "s_wp90": {
+   "n": 93,
+   "p25": 6.0,
+   "median": 8.0,
+   "p75": 15.0
+  },
+  "s_wp97": {
+   "n": 93,
+   "p25": 6.0,
+   "median": 8.0,
+   "p75": 17.0
+  },
+  "first_s": {
+   "n": 93,
+   "p25": 6.0,
+   "median": 8.0,
+   "p75": 14.0
+  },
+  "first_mover": {
+   "BUYlose": 8,
+   "BUYwin": 53,
+   "null": 29,
+   "SELLwin": 2,
+   "SELLlose": 1
+  },
+  "stale_usd_total": 51571,
+  "events_with_stale": 64,
+  "stale_usd_per_event": {
+   "n": 93,
+   "p25": 0.0,
+   "median": 111.2,
+   "p75": 533.7
+  }
+ },
+ "central_bank": {
+  "events_all": 121,
+  "events_burst_valid": 39,
+  "s_wp90": {
+   "n": 39,
+   "p25": 6.0,
+   "median": 7.0,
+   "p75": 14.0
+  },
+  "s_wp97": {
+   "n": 39,
+   "p25": 6.0,
+   "median": 8.0,
+   "p75": 14.0
+  },
+  "first_s": {
+   "n": 39,
+   "p25": 6.0,
+   "median": 7.0,
+   "p75": 12.0
+  },
+  "first_mover": {
+   "null": 19,
+   "BUYwin": 14,
+   "BUYlose": 6
+  },
+  "stale_usd_total": 6589,
+  "events_with_stale": 14,
+  "stale_usd_per_event": {
+   "n": 39,
+   "p25": 0.0,
+   "median": 0.0,
+   "p75": 116.1
+  }
+ }
+}

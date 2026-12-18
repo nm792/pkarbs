@@ -1,0 +1,52 @@
+kind,title,R,pf_n_total,pf_first_s,pf_n60,pf_stale_usd,pm_first_s,pm_n60,pm_stale_usd
+us_macro,≤0.1%,2026-01-13 13:30Z,34,137.0,0,0,17.0,8,0
+us_macro,0.3%,2026-01-13 13:30Z,40,21.0,1,18.4,19.0,6,0
+us_macro,0.2%,2026-01-13 13:30Z,55,91.0,0,0,17.0,5,19.5
+us_macro,0.4%,2026-01-13 13:30Z,43,28.0,3,237.3,13.0,20,9970.9
+us_macro,≥0.5%,2026-01-13 13:30Z,52,89.0,0,0,19.0,10,0
+central_bank,50+ bps decrease,2026-03-18 18:00Z,6829,,0,0,661.0,0,0
+central_bank,25 bps decrease,2026-03-18 18:00Z,7226,79.0,0,0,3.0,8,0
+central_bank,No change,2026-03-18 18:00Z,4228,18.0,9,0,5.0,57,0
+central_bank,25+ bps increase,2026-03-18 18:00Z,2246,,0,0,55.0,1,0
+central_bank,50+ bps decrease,2026-04-29 18:00Z,429,76.0,0,0,12.0,1,0
+central_bank,25 bps decrease,2026-04-29 18:00Z,1499,52.0,2,0,52.0,1,0
+central_bank,No change,2026-04-29 18:00Z,1602,13.0,8,0,0.0,32,0
+central_bank,25+ bps increase,2026-04-29 18:00Z,1433,44.0,10,0,32.0,17,0
+central_bank,50+ bps decrease,2026-06-17 18:00Z,2707,31.0,2,0,82.0,0,0
+central_bank,25 bps decrease,2026-06-17 18:00Z,2885,18.0,7,0,8.0,29,0
+central_bank,No change,2026-06-17 18:00Z,6993,8.0,6,0,4.0,61,0
+central_bank,25 bps increase,2026-06-17 18:00Z,2936,0.0,1,0,19.0,17,0
+central_bank,50+ bps increase,2026-06-17 18:00Z,9670,1730.0,0,0,,0,0
+us_macro,≤2.0%,2026-04-10 12:30Z,9,,0,0,73.0,0,0
+us_macro,2.1%,2026-04-10 12:30Z,7,,0,0,10485.0,0,0
+us_macro,2.2%,2026-04-10 12:30Z,5,,0,0,10475.0,0,0
+us_macro,2.3%,2026-04-10 12:30Z,10,63.0,0,0,73.0,0,0
+us_macro,2.4%,2026-04-10 12:30Z,6,,0,0,73.0,0,0
+us_macro,2.5%,2026-04-10 12:30Z,3,,0,0,73.0,0,0
+us_macro,2.6%,2026-04-10 12:30Z,7,,0,0,189.0,0,0
+us_macro,2.7%,2026-04-10 12:30Z,130,,0,0,73.0,0,0
+us_macro,≥2.8%,2026-04-10 12:30Z,34,414.0,0,0,21.0,1,0
+central_bank,50+ bps decrease,2026-07-29 18:00Z,400,3.0,2,0,5.0,11,0
+central_bank,25 bps decrease,2026-07-29 18:00Z,906,3.0,9,0,2.0,19,0
+central_bank,No change,2026-07-29 18:00Z,5253,3.0,15,0,3.0,195,0
+central_bank,25 bps increase,2026-07-29 18:00Z,3370,2.0,18,0,2.0,99,0
+central_bank,50+ bps increase,2026-07-29 18:00Z,368,3.0,4,0,3.0,34,0
+central_bank,September Meeting,2026-10-29 18:00Z,88,,0,0,,0,0
+central_bank,October Meeting,2026-10-29 18:00Z,16,,0,0,,0,0
+central_bank,25 bps increase,2026-10-29 18:00Z,3182,,0,0,,0,0
+central_bank,50+ bps decrease,2026-10-29 18:00Z,1240,,0,0,,0,0
+central_bank,No change,2026-10-29 18:00Z,4486,,0,0,,0,0
+central_bank,25 bps decrease,2026-10-29 18:00Z,1646,,0,0,,0,0
+central_bank,50+ bps increase,2026-10-29 18:00Z,1691,,0,0,,0,0
+central_bank,50+ bps decrease,2026-12-10 19:00Z,343,,0,0,,0,0
+central_bank,25 bps decrease,2026-12-10 19:00Z,991,,0,0,,0,0
+central_bank,No change,2026-12-10 19:00Z,3345,,0,0,,0,0
+central_bank,25 bps increase,2026-12-10 19:00Z,2338,,0,0,,0,0
+central_bank,50+ bps increase,2026-12-10 19:00Z,1871,,0,0,,0,0
+central_bank,50+ bps decrease,2026-09-16 18:00Z,703,,0,0,12.0,1,0
+central_bank,25 bps decrease,2026-09-16 18:00Z,1720,30.0,2,0,34.0,7,0
+central_bank,No change,2026-09-16 18:00Z,8528,178.0,0,0,3.0,36,0
+central_bank,25 bps increase,2026-09-16 18:00Z,4373,12.0,12,0,0.0,49,0
+central_bank,50+ bps increase,2026-09-16 18:00Z,1118,1231.0,0,0,1.0,33,0
+us_macro,4.3%,2026-09-04 12:30Z,1,,0,0,18.0,1,0
+us_macro,≥4.6%,2026-09-04 12:30Z,1,,0,0,,0,0
