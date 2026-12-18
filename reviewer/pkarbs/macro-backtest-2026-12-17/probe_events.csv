@@ -31,7 +31,6 @@ us_macro,us_cpi_prices,october-inflation-monthly,2025-11-13 13:30Z,5,0.981,0,0,4
 us_macro,us_cpi_prices,november-inflation-annual,2025-12-18 13:30Z,5,0.58,3,63,12.0,12.0,12.0,22.0,BUYwin,0.0,0.0,3758.0,2446.9
 us_macro,us_cpi_prices,november-inflation-monthly,2025-12-18 13:30Z,5,0.983,0,1,58.0,58.0,58.0,58.0,,0.0,0.0,0.0,0.0
 us_macro,us_jobs,november-unemployment-rate-765,2025-12-05 13:30Z,6,0.74,0,0,1383.0,2925.0,2925.0,,BUYlose,0.0,0.0,0.0,0.0
-us_macro,us_cpi_prices,bls-delays-another-cpi-release-before-2027,2026-12-31 13:30Z,1,0.999,0,0,,,,,,0.0,0.0,0.0,0.0
 us_macro,us_cpi_prices,price-of-dozen-eggs-in-november,2025-12-18 13:30Z,8,0.038,0,49,24.0,24.0,26.0,26.0,BUYlose,0.0,0.0,1270.6,449.8
 us_macro,us_cpi_prices,price-of-dozen-eggs-in-december,2026-01-13 13:30Z,8,0.341,0,83,37.0,37.0,37.0,37.0,BUYwin,0.0,0.0,671.2,383.4
 us_macro,us_cpi_prices,december-inflation-us-annual,2026-01-13 13:30Z,5,0.895,0,20,19.0,19.0,19.0,19.0,BUYwin,0.0,0.0,0.0,0.0
@@ -141,10 +140,7 @@ us_macro,us_jobs,november-unemployment-rate-2026,2026-12-04 13:30Z,9,0.803,2,20,
 us_macro,us_jobs,how-many-jobs-added-in-november-2026,2026-12-04 13:30Z,7,0.79,2,9,3.0,3.0,3.0,3.0,BUYwin,1492.6,0.0,0.0,0.0
 us_macro,us_cpi_prices,core-cpi-mom-november-2026,2026-12-10 13:30Z,7,0.999,0,12,3.0,3.0,3.0,3.0,,1063.3,0.0,0.0,0.0
 us_macro,us_cpi_prices,core-cpi-yoy-november-2026,2026-12-10 13:30Z,10,0.996,0,14,3.0,3.0,3.0,3.0,,5060.9,0.0,0.0,0.0
-us_macro,us_cpi_prices,november-inflation-us-monthly,2026-12-11 13:30Z,10,0.998,0,0,,,,,,0.0,0.0,0.0,0.0
 us_macro,us_cpi_prices,november-inflation-us-annual,2026-12-10 13:30Z,12,0.39,1,15,3.0,3.0,3.0,3.0,BUYlose,2400.7,0.0,0.0,0.0
-us_macro,us_cpi_prices,price-of-dozen-eggs-in-november-2026,2026-12-11 13:30Z,10,0.999,0,0,,,,,,0.0,0.0,0.0,0.0
-us_macro,us_jobs,aug-oct-unemployment-rate-uptkpt,2026-12-15 13:30Z,4,0.999,0,0,,,,,,0.0,0.0,0.0,0.0
 central_bank,ECB,ecb-interest-rates-february-2026,2026-02-05 13:15Z,4,0.997,0,2,13.0,13.0,13.0,13.0,,0.0,0.0,0.0,0.0
 central_bank,Banxico,bank-of-mexico-decision-in-december,2025-12-18 19:00Z,3,0.993,0,9,11.0,11.0,11.0,11.0,,0.0,0.0,0.0,0.0
 central_bank,ECB,ecb-interest-rates-march-2026,2026-03-19 13:15Z,4,0.998,0,0,557.0,557.0,557.0,557.0,,0.0,0.0,0.0,0.0
@@ -241,7 +237,6 @@ central_bank,FOMC / Fed rate decision,how-many-dissent-at-the-october-fed-meetin
 central_bank,FOMC / Fed rate decision,fed-decision-in-june,2025-06-18 18:00Z,4,0.999,25,28,8.0,8.0,8.0,8.0,,1273.4,0.0,0.0,0.0
 central_bank,ECB,ecb-interest-rates-june-2025,2025-06-05 12:15Z,4,0.999,3,4,10.0,10.0,10.0,10.0,,0.0,0.0,0.0,0.0
 central_bank,ECB,ecb-interest-rates-july-2025,2025-07-24 12:15Z,4,0.998,3,4,24.0,24.0,24.0,24.0,,0.0,0.0,0.0,0.0
-central_bank,FOMC / Fed rate decision,what-will-be-the-next-fed-rate-change-20260713235358796,2028-12-31 19:00Z,1,0.998,0,0,,,,,,0.0,0.0,0.0,0.0
 central_bank,Bank of Canada,bank-of-canada-decision-in-october,2025-10-29 13:45Z,4,0.906,1,30,9.0,9.0,9.0,11.0,BUYlose,218.6,0.0,0.0,0.0
 central_bank,Bank of Canada,bank-of-canada-decision-in-december,2025-12-10 14:45Z,4,0.995,0,6,6.0,6.0,6.0,6.0,,1500.0,0.0,0.0,0.0
 central_bank,Bank of Canada,bank-of-canada-decision-in-january,2026-01-28 14:45Z,4,0.994,0,28,7.0,7.0,7.0,7.0,,1523.7,0.0,0.0,0.0
@@ -249,7 +244,6 @@ central_bank,Bank of England,bank-of-england-decision-in-december,2025-12-18 12:
 central_bank,Bank of England,bank-of-england-decision-in-february,2026-02-05 12:00Z,4,0.998,0,7,27.0,27.0,27.0,27.0,,0.0,0.0,0.0,0.0
 central_bank,Bank of Canada,bank-of-canada-decision-in-april,2026-04-29 13:45Z,4,0.991,0,2,6.0,6.0,6.0,6.0,,5058.2,0.0,0.0,0.0
 central_bank,FOMC / Fed rate decision,peoples-bank-of-china-rate-cut-by-march-31,2026-03-31 18:00Z,1,0.999,0,0,,,,,,0.0,0.0,0.0,0.0
-central_bank,ECB,christine-lagarde-out-as-ecb-president-in-2026,2027-04-01 12:15Z,2,0.995,0,0,,,,,,0.0,0.0,0.0,0.0
 central_bank,Bank of Canada,bank-of-canada-decision-in-june,2026-06-10 13:45Z,4,0.994,0,2,12.0,12.0,12.0,12.0,,0.0,0.0,0.0,0.0
 central_bank,Bank of Korea,bank-of-korea-decision-in-july,2026-07-16 01:00Z,3,0.999,3,0,125.0,125.0,125.0,125.0,,0.0,0.0,0.0,0.0
 central_bank,Bank of Canada,bank-of-canada-decision-in-july,2026-07-15 13:45Z,5,0.994,0,0,,,,,,0.0,0.0,0.0,0.0
