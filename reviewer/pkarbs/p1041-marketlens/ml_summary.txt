@@ -1,0 +1,70 @@
+release | d_s | winning token(s) | best ask | $ depth <0.95 | $ at or below pre-release ask | spend $ | pnl $ after fee at $200 | held pnl (own seconds_delay)
+20261217T1200Z-E-bank-of-england-d 0.5 No change YES pre 0.138 ask 0.138 depth 1243 atpre 28 spend 200 pnl 1113.7 held 1113.7 delay 0 covR+10
+20261217T1200Z-E-bank-of-england-d 0.5 25 bps increas NO(derived) pre 0.136 ask 0.136 depth 1708 atpre 1 spend 200 pnl 1119.8 held 1119.8 delay 0 covR+10
+20261217T1200Z-E-bank-of-england-d 1.0 No change YES pre 0.138 ask 0.991 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261217T1200Z-E-bank-of-england-d 1.0 25 bps increas NO(derived) pre 0.136 ask 0.987 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261217T1200Z-E-bank-of-england-d 2.0 No change YES pre 0.138 ask 0.993 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261217T1200Z-E-bank-of-england-d 2.0 25 bps increas NO(derived) pre 0.136 ask 0.994 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261217T1200Z-E-bank-of-england-d 5.0 No change YES pre 0.138 ask 0.994 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261217T1200Z-E-bank-of-england-d 5.0 25 bps increas NO(derived) pre 0.136 ask 0.994 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261217T1200Z-E-bank-of-england-d 10.0 No change YES pre 0.138 ask 0.996 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261217T1200Z-E-bank-of-england-d 10.0 25 bps increas NO(derived) pre 0.136 ask 0.994 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261217T1315Z-E-ecb-interest-rate 0.5 No change NO(derived) pre 0.995 ask 0.995 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 NO-COVER
+20261217T1315Z-E-ecb-interest-rate 0.5 25 bps increas YES pre 0.994 ask 0.994 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 NO-COVER
+20261217T1315Z-E-ecb-interest-rate 1.0 No change NO(derived) pre 0.995 ask 0.995 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 NO-COVER
+20261217T1315Z-E-ecb-interest-rate 1.0 25 bps increas YES pre 0.994 ask 0.994 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 NO-COVER
+20261217T1315Z-E-ecb-interest-rate 2.0 No change NO(derived) pre 0.995 ask 0.995 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 NO-COVER
+20261217T1315Z-E-ecb-interest-rate 2.0 25 bps increas YES pre 0.994 ask 0.994 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 NO-COVER
+20261217T1315Z-E-ecb-interest-rate 5.0 No change NO(derived) pre 0.995 ask 0.995 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 NO-COVER
+20261217T1315Z-E-ecb-interest-rate 5.0 25 bps increas YES pre 0.994 ask 0.994 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 NO-COVER
+20261217T1315Z-E-ecb-interest-rate 10.0 No change NO(derived) pre 0.995 ask 0.995 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 NO-COVER
+20261217T1315Z-E-ecb-interest-rate 10.0 25 bps increas YES pre 0.994 ask 0.994 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 NO-COVER
+20261217T1900Z-E-bank-of-mexico-de 0.5 No change YES pre 0.993 ask 0.993 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261217T1900Z-E-bank-of-mexico-de 0.5 25 bps increas NO(derived) pre 0.998 ask 0.998 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261217T1900Z-E-bank-of-mexico-de 1.0 No change YES pre 0.993 ask 0.993 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261217T1900Z-E-bank-of-mexico-de 1.0 25 bps increas NO(derived) pre 0.998 ask 0.998 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261217T1900Z-E-bank-of-mexico-de 2.0 No change YES pre 0.993 ask 0.993 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261217T1900Z-E-bank-of-mexico-de 2.0 25 bps increas NO(derived) pre 0.998 ask 0.998 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261217T1900Z-E-bank-of-mexico-de 5.0 No change YES pre 0.993 ask 0.993 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261217T1900Z-E-bank-of-mexico-de 5.0 25 bps increas NO(derived) pre 0.998 ask 0.998 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261217T1900Z-E-bank-of-mexico-de 10.0 No change YES pre 0.993 ask 0.993 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261217T1900Z-E-bank-of-mexico-de 10.0 25 bps increas NO(derived) pre 0.998 ask 0.998 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261218T1030Z-E-bank-of-russia-de 0.5 25 bps decreas NO(derived) pre 0.998 ask 0.998 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261218T1030Z-E-bank-of-russia-de 0.5 No change YES pre 0.996 ask 0.996 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261218T1030Z-E-bank-of-russia-de 0.5 25 bps increas NO(derived) pre 0.996 ask 0.996 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261218T1030Z-E-bank-of-russia-de 1.0 25 bps decreas NO(derived) pre 0.998 ask 0.998 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261218T1030Z-E-bank-of-russia-de 1.0 No change YES pre 0.996 ask 0.996 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261218T1030Z-E-bank-of-russia-de 1.0 25 bps increas NO(derived) pre 0.996 ask 0.996 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261218T1030Z-E-bank-of-russia-de 2.0 25 bps decreas NO(derived) pre 0.998 ask 0.998 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261218T1030Z-E-bank-of-russia-de 2.0 No change YES pre 0.996 ask 0.996 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261218T1030Z-E-bank-of-russia-de 2.0 25 bps increas NO(derived) pre 0.996 ask 0.996 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261218T1030Z-E-bank-of-russia-de 5.0 25 bps decreas NO(derived) pre 0.998 ask 0.998 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+20261218T1030Z-E-bank-of-russia-de 5.0 No change YES pre 0.996 ask 0.998 depth 0 atpre 0 spend 0 pnl 0.0 held 0.0 delay 0 covR+10
+extra-General-Mills-GIS-beat 0.5 Will General M YES pre 0.86 ask 0.86 depth 1 atpre 1 spend 1 pnl 0.2 held 0.2 delay 0 NO-COVER
+extra-General-Mills-GIS-beat 1.0 Will General M YES pre 0.86 ask 0.86 depth 1 atpre 1 spend 1 pnl 0.2 held 0.2 delay 0 NO-COVER
+extra-General-Mills-GIS-beat 2.0 Will General M YES pre 0.86 ask 0.86 depth 1 atpre 1 spend 1 pnl 0.2 held 0.2 delay 0 NO-COVER
+extra-General-Mills-GIS-beat 5.0 Will General M YES pre 0.86 ask 0.86 depth 1 atpre 1 spend 1 pnl 0.2 held 0.2 delay 0 NO-COVER
+extra-General-Mills-GIS-beat 10.0 Will General M YES pre 0.86 ask 0.86 depth 1 atpre 1 spend 1 pnl 0.2 held 0.2 delay 0 NO-COVER
+
+first repricing after R (best bid or ask moves by >=0.05 from its R-1 s value), ms after R:
+20261217T1200Z-E-bank-of-engla 50+ bps decrea R-1 bid/ask (None, 0.001) first >=0.05 move at +None ms
+20261217T1200Z-E-bank-of-engla 25 bps decreas R-1 bid/ask (None, 0.001) first >=0.05 move at +None ms
+20261217T1200Z-E-bank-of-engla No change R-1 bid/ask (0.071, 0.138) first >=0.05 move at +820 ms
+20261217T1200Z-E-bank-of-engla 25 bps increas R-1 bid/ask (0.864, 0.931) first >=0.05 move at +810 ms
+20261217T1200Z-E-bank-of-engla 50+ bps increa R-1 bid/ask (None, 0.001) first >=0.05 move at +None ms
+20261217T1315Z-E-ecb-interest- 50+ bps decrease no events in R..R+30 s
+20261217T1315Z-E-ecb-interest- 25 bps decrease no events in R..R+30 s
+20261217T1315Z-E-ecb-interest- No change no events in R..R+30 s
+20261217T1315Z-E-ecb-interest- 25 bps increase no events in R..R+30 s
+20261217T1315Z-E-ecb-interest- 50+ bps increase no events in R..R+30 s
+20261217T1900Z-E-bank-of-mexic 50+ bps decrea R-1 bid/ask (None, 0.001) first >=0.05 move at +None ms
+20261217T1900Z-E-bank-of-mexic 25 bps decreas R-1 bid/ask (None, 0.02) first >=0.05 move at +None ms
+20261217T1900Z-E-bank-of-mexic No change R-1 bid/ask (0.951, 0.993) first >=0.05 move at +None ms
+20261217T1900Z-E-bank-of-mexic 25 bps increas R-1 bid/ask (0.002, 0.052) first >=0.05 move at +None ms
+20261217T1900Z-E-bank-of-mexic 50+ bps increa R-1 bid/ask (None, 0.001) first >=0.05 move at +None ms
+20261217T2200Z-E-mu-quarterly-  R-1 bid/ask (0.999, None) first >=0.05 move at +None ms
+20261218T1030Z-E-bank-of-russi 50+ bps decrea R-1 bid/ask (None, 0.001) first >=0.05 move at +None ms
+20261218T1030Z-E-bank-of-russi 25 bps decreas R-1 bid/ask (0.002, 0.008) first >=0.05 move at +None ms
+20261218T1030Z-E-bank-of-russi No change R-1 bid/ask (0.975, 0.996) first >=0.05 move at +None ms
+20261218T1030Z-E-bank-of-russi 25 bps increas R-1 bid/ask (0.004, 0.018) first >=0.05 move at +None ms
+20261218T1030Z-E-bank-of-russi 50+ bps increa R-1 bid/ask (None, 0.001) first >=0.05 move at +None ms
