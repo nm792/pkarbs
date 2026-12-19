@@ -1,5 +1,8 @@
 # Latency probe order, Wed 23 Dec 2026 13:30Z (spec, written 19 Dec 2026 ~03:10Z)
 
+## Update 19 Dec 2026 (no second go)
+Nick, relayed 19 Dec 02:54Z, answering whether his 02:45Z yes is enough: "My yes is enough". So no second approval is needed on 23 Dec. His 02:45Z approval covers the probe exactly as specced (5 YES at 0.002, $0.01 max, post-only, 23 Dec 13:30:00Z). Parameter marks: order, size, price, max risk $0.01, 0.05 code cap, 13:41:30Z self-cancel: **as typed / unchanged**. Only the LIVE_OK rule below changed.
+
 ## Nick's words (quoted, as relayed by the coordinator 19 Dec 02:48Z)
 "1-3 are OK" (02:45Z), then "Send it" (02:47Z): one real small order at the next US release, Wed 23 Dec 2026 13:30Z, to measure our own delay to the venue. It runs exactly as specced.
 Parameter marks: scope = one real order, next US release, 23 Dec 13:30Z: **as typed**. Market, size, price, cap: not typed by Nick, **chosen by this spec** (nothing else changed). No order is placed by this thread.
@@ -23,7 +26,7 @@ Verified live 19 Dec 2026 ~02:55Z (Gamma + CLOB): `active` true, `closed` false,
 - Server: Prime (IT). Script: `it/latency_probe/latency_probe.py` on pkarbs `reviewer` (tests `test_latency_probe.py`, 4 pass). Written and tested by this thread; IT only deploys and runs it (standing rule 2).
 - Key: the trade-only session key already designed for the CS2 pilot (`/etc/pkarbs/pm-session.env`, mode 600, `POLYMARKET_SESSION_PRIVATE_KEY` + `POLYMARKET_DEPOSIT_WALLET`, no owner key: Nick 4 Nov rule). The script refuses an owner key.
 - IT must first confirm by a live read (not memory) before 23 Dec 12:00Z: key file present with those two fields only; session key still authorised for the deposit wallet 0x8A5D...eaC7 (last verified 4 Nov, 45 days old: UNVERIFIED now); collateral balance >= $0.02; geoblock `blocked:false` from Prime; `pip` venv has `polymarket-client==0.16.0`; `chronyc tracking` offset < 50 ms.
-- Run by IT at 13:25Z: `mkdir -p /data/latency-probe-2026-12-23 && touch /data/latency-probe-2026-12-23/LIVE_OK && python3 -I latency_probe.py --mode live --out /data/latency-probe-2026-12-23`. `LIVE_OK` is written by IT only on an explicit go in this thread's chat on the day (the pilot rule); without it the script refuses.
+- Run by IT at 13:25Z: `mkdir -p /data/latency-probe-2026-12-23 && touch /data/latency-probe-2026-12-23/LIVE_OK && python3 -I latency_probe.py --mode live --out /data/latency-probe-2026-12-23`. IT writes `LIVE_OK` itself once its pre-run live read, done before 23 Dec 12:00Z, confirms the key (present, session key still authorised for the deposit wallet), the balance (>= $0.02) and the venv (`polymarket-client==0.16.0`). No go in chat on the day is needed (Nick: "My yes is enough"). If that read fails on any of the three, IT does not write `LIVE_OK`, no order goes out, and IT reports the failure with the reason by 12:00Z. Without `LIVE_OK` the script refuses.
 - Script refuses if: wrong market/token/price/size, stake over $0.05, `seconds_delay` not 0, not accepting orders, price not below best bid, price crosses ask, key file group/other readable, or started later than 30 s before send time.
 
 ## Timeline (all UTC)
