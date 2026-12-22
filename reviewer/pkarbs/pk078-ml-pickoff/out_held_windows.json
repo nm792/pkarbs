@@ -1,0 +1,847 @@
+{
+ "params": {
+  "lat_ms": [
+   100,
+   500,
+   1000
+  ],
+  "maxp": 0.95,
+  "fee_rate": 0.05,
+  "order_usd": 200.0
+ },
+ "rows": [
+  {
+   "event": "20261217T1200Z-E-bank-of-england-decision-in-december-202",
+   "event_class": "intl central bank",
+   "outcome": "50+ bps decrease",
+   "condition_id": "0xde83e068075fce5e3ce8783287b2f15f51970899d17a7c796d1cba03e87b44bb",
+   "release_ms": "1797508800000",
+   "release_source": "Bank of England scheduled publication 12:00:00 UK time (calendar clock; ms vs publisher unverified)",
+   "note": "",
+   "data_from_ms_rel": -300267,
+   "data_to_ms_rel": 586117,
+   "winner": "No",
+   "pre_best_bid": null,
+   "pre_best_ask": 0.001,
+   "result": "NO token book not in ML (YES-token books only)",
+   "derived_no_crosscheck": {
+    "100": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "500": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "1000": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "pre_stale_usd": 0
+   }
+  },
+  {
+   "event": "20261217T1200Z-E-bank-of-england-decision-in-december-202",
+   "event_class": "intl central bank",
+   "outcome": "25 bps decrease",
+   "condition_id": "0x6f3a1959f3c9b06e76abcbb9349ca3846455a2cfd0ed5f44c995d3c6f5005dd7",
+   "release_ms": "1797508800000",
+   "release_source": "Bank of England scheduled publication 12:00:00 UK time (calendar clock; ms vs publisher unverified)",
+   "note": "",
+   "data_from_ms_rel": -300250,
+   "data_to_ms_rel": 565202,
+   "winner": "No",
+   "pre_best_bid": null,
+   "pre_best_ask": 0.001,
+   "result": "NO token book not in ML (YES-token books only)",
+   "derived_no_crosscheck": {
+    "100": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "500": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "1000": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "pre_stale_usd": 0
+   }
+  },
+  {
+   "event": "20261217T1200Z-E-bank-of-england-decision-in-december-202",
+   "event_class": "intl central bank",
+   "outcome": "No change",
+   "condition_id": "0xc0b8c838c69aa6765547ccbd3dc2774808433d416b2dd60578a5135039482f4e",
+   "release_ms": "1797508800000",
+   "release_source": "Bank of England scheduled publication 12:00:00 UK time (calendar clock; ms vs publisher unverified)",
+   "note": "",
+   "data_from_ms_rel": -300866,
+   "data_to_ms_rel": 571192,
+   "winner": "Yes",
+   "pre_best_bid": 0.071,
+   "pre_best_ask": 0.138,
+   "result": "SCORED",
+   "pre_stale_usd": 1243.1361399520001,
+   "pre_stale_shares": 5314.154928,
+   "pre_stale_levels": 25,
+   "first_trade_ms": 819,
+   "first_best_ask_change_ms": 821,
+   "stale_gone_ms": 821,
+   "data_to_ms": 571192,
+   "ceiling_pnl_all_any_instant": 8695.515372460999,
+   "ceiling_at_ms_rel": -277300,
+   "lat": {
+    "100": {
+     "best_ask": 0.138,
+     "stale_usd": 1243.1361399520001,
+     "pre_stale_surviving_usd": 1243.1361399520001,
+     "cost_200": 200.0,
+     "shares_200": 1315.3785625,
+     "fee_200": 8.4756000315,
+     "pnl_200": 1106.9029624685,
+     "cost_all": 1243.136139952,
+     "shares_all": 5314.154927999999,
+     "fee_all": 39.29151554110161,
+     "pnl_all": 4031.7272725068974
+    },
+    "500": {
+     "best_ask": 0.138,
+     "stale_usd": 1243.1361399520001,
+     "pre_stale_surviving_usd": 1243.1361399520001,
+     "cost_200": 200.0,
+     "shares_200": 1315.3785625,
+     "fee_200": 8.4756000315,
+     "pnl_200": 1106.9029624685,
+     "cost_all": 1243.136139952,
+     "shares_all": 5314.154927999999,
+     "fee_all": 39.29151554110161,
+     "pnl_all": 4031.7272725068974
+    },
+    "1000": {
+     "best_ask": 0.991,
+     "stale_usd": 0,
+     "pre_stale_surviving_usd": 0,
+     "cost_200": 0.0,
+     "shares_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_200": 0.0,
+     "cost_all": 0.0,
+     "shares_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_all": 0.0
+    }
+   }
+  },
+  {
+   "event": "20261217T1200Z-E-bank-of-england-decision-in-december-202",
+   "event_class": "intl central bank",
+   "outcome": "25 bps increase",
+   "condition_id": "0xd5175b9e717fb4cf4de5fe69ed13465c831917782f2224ac330e260ee35b02a8",
+   "release_ms": "1797508800000",
+   "release_source": "Bank of England scheduled publication 12:00:00 UK time (calendar clock; ms vs publisher unverified)",
+   "note": "",
+   "data_from_ms_rel": -300060,
+   "data_to_ms_rel": 565202,
+   "winner": "No",
+   "pre_best_bid": 0.864,
+   "pre_best_ask": 0.931,
+   "result": "NO token book not in ML (YES-token books only)",
+   "derived_no_crosscheck": {
+    "100": {
+     "stale_usd": 1703.8599616,
+     "pnl_200": 1113.0507789739434
+    },
+    "500": {
+     "stale_usd": 1708.3619616,
+     "pnl_200": 1113.0507789739434
+    },
+    "1000": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "pre_stale_usd": 1703.8599616
+   }
+  },
+  {
+   "event": "20261217T1200Z-E-bank-of-england-decision-in-december-202",
+   "event_class": "intl central bank",
+   "outcome": "50+ bps increase",
+   "condition_id": "0x06b94f24a7e143376d4aa68c3d0a2e584029078788051f58a9a799f5f4f5b8eb",
+   "release_ms": "1797508800000",
+   "release_source": "Bank of England scheduled publication 12:00:00 UK time (calendar clock; ms vs publisher unverified)",
+   "note": "",
+   "data_from_ms_rel": -300270,
+   "data_to_ms_rel": 574534,
+   "winner": "No",
+   "pre_best_bid": null,
+   "pre_best_ask": 0.001,
+   "result": "NO token book not in ML (YES-token books only)",
+   "derived_no_crosscheck": {
+    "100": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "500": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "1000": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "pre_stale_usd": 0
+   }
+  },
+  {
+   "event": "20261217T1315Z-E-ecb-interest-rates-december-2026",
+   "event_class": "intl central bank",
+   "outcome": "50+ bps decrease",
+   "condition_id": "0x06d5dd4de26e72cb27c06cd266e3444b7419586fd8ca5d8930be39e0565f6bc5",
+   "release_ms": "1797513300000",
+   "release_source": "ECB scheduled 13:15:00Z",
+   "note": "ML data ends 12:07:20Z, before the 13:15:00Z decision",
+   "result": "NOT USABLE: ML data ends 12:07:20Z, before the 13:15:00Z decision"
+  },
+  {
+   "event": "20261217T1315Z-E-ecb-interest-rates-december-2026",
+   "event_class": "intl central bank",
+   "outcome": "25 bps decrease",
+   "condition_id": "0x7d9d395143b2203aab70a80c291717442cab709d1fe50c7e5748eb2bab1f417d",
+   "release_ms": "1797513300000",
+   "release_source": "ECB scheduled 13:15:00Z",
+   "note": "ML data ends 12:07:20Z, before the 13:15:00Z decision",
+   "result": "NOT USABLE: ML data ends 12:07:20Z, before the 13:15:00Z decision"
+  },
+  {
+   "event": "20261217T1315Z-E-ecb-interest-rates-december-2026",
+   "event_class": "intl central bank",
+   "outcome": "No change",
+   "condition_id": "0x45a03faa62bba14f1e5b5149787fc314264c88a66263a0f6d8875f06f4718f15",
+   "release_ms": "1797513300000",
+   "release_source": "ECB scheduled 13:15:00Z",
+   "note": "ML data ends 12:07:20Z, before the 13:15:00Z decision",
+   "result": "NOT USABLE: ML data ends 12:07:20Z, before the 13:15:00Z decision"
+  },
+  {
+   "event": "20261217T1315Z-E-ecb-interest-rates-december-2026",
+   "event_class": "intl central bank",
+   "outcome": "25 bps increase",
+   "condition_id": "0x27a97d1adfde916acf1866fab3c9da709cfa9c307e5bae334a5d0e4555277ca6",
+   "release_ms": "1797513300000",
+   "release_source": "ECB scheduled 13:15:00Z",
+   "note": "ML data ends 12:07:20Z, before the 13:15:00Z decision",
+   "result": "NOT USABLE: ML data ends 12:07:20Z, before the 13:15:00Z decision"
+  },
+  {
+   "event": "20261217T1315Z-E-ecb-interest-rates-december-2026",
+   "event_class": "intl central bank",
+   "outcome": "50+ bps increase",
+   "condition_id": "0x8362eacdc8ceadb68b9f265305520e86bd957fb0e906cd12b18a478e7b1fd6f2",
+   "release_ms": "1797513300000",
+   "release_source": "ECB scheduled 13:15:00Z",
+   "note": "ML data ends 12:07:20Z, before the 13:15:00Z decision",
+   "result": "NOT USABLE: ML data ends 12:07:20Z, before the 13:15:00Z decision"
+  },
+  {
+   "event": "20261217T1900Z-E-bank-of-mexico-decision-in-december-2026",
+   "event_class": "intl central bank",
+   "outcome": "50+ bps decrease",
+   "condition_id": "0x3f37a1366386f4413ea8c411f84d91e0f0cec77354d0d82140e2cdd053da07db",
+   "release_ms": "1797534000000",
+   "release_source": "Banxico scheduled announcement 13:00:00 Mexico City = 19:00:00Z (calendar clock; ms unverified)",
+   "note": "",
+   "data_from_ms_rel": -307634,
+   "data_to_ms_rel": 582257,
+   "winner": "No",
+   "pre_best_bid": null,
+   "pre_best_ask": 0.001,
+   "result": "NO token book not in ML (YES-token books only)",
+   "derived_no_crosscheck": {
+    "100": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "500": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "1000": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "pre_stale_usd": 0
+   }
+  },
+  {
+   "event": "20261217T1900Z-E-bank-of-mexico-decision-in-december-2026",
+   "event_class": "intl central bank",
+   "outcome": "25 bps decrease",
+   "condition_id": "0xad4b17d9d354c3ad0962c51a0dd5086da7a3befe85cd15955bc280dfa35fd32a",
+   "release_ms": "1797534000000",
+   "release_source": "Banxico scheduled announcement 13:00:00 Mexico City = 19:00:00Z (calendar clock; ms unverified)",
+   "note": "",
+   "data_from_ms_rel": -307621,
+   "data_to_ms_rel": 595579,
+   "winner": "No",
+   "pre_best_bid": null,
+   "pre_best_ask": 0.03,
+   "result": "NO token book not in ML (YES-token books only)",
+   "derived_no_crosscheck": {
+    "100": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "500": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "1000": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "pre_stale_usd": 0
+   }
+  },
+  {
+   "event": "20261217T1900Z-E-bank-of-mexico-decision-in-december-2026",
+   "event_class": "intl central bank",
+   "outcome": "No change",
+   "condition_id": "0x3c53e8e678bb3fd95d6f7167f4d019d28340e7e7fee026c8208e4d7f0dd83957",
+   "release_ms": "1797534000000",
+   "release_source": "Banxico scheduled announcement 13:00:00 Mexico City = 19:00:00Z (calendar clock; ms unverified)",
+   "note": "",
+   "data_from_ms_rel": -328599,
+   "data_to_ms_rel": 572405,
+   "winner": "Yes",
+   "pre_best_bid": 0.951,
+   "pre_best_ask": 0.993,
+   "result": "SCORED",
+   "pre_stale_usd": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_levels": 0,
+   "first_trade_ms": 63094,
+   "first_best_ask_change_ms": 58806,
+   "stale_gone_ms": null,
+   "data_to_ms": 572405,
+   "ceiling_pnl_all_any_instant": 0.0,
+   "ceiling_at_ms_rel": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.993,
+     "stale_usd": 0,
+     "pre_stale_surviving_usd": 0,
+     "cost_200": 0.0,
+     "shares_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_200": 0.0,
+     "cost_all": 0.0,
+     "shares_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_all": 0.0
+    },
+    "500": {
+     "best_ask": 0.993,
+     "stale_usd": 0,
+     "pre_stale_surviving_usd": 0,
+     "cost_200": 0.0,
+     "shares_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_200": 0.0,
+     "cost_all": 0.0,
+     "shares_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_all": 0.0
+    },
+    "1000": {
+     "best_ask": 0.993,
+     "stale_usd": 0,
+     "pre_stale_surviving_usd": 0,
+     "cost_200": 0.0,
+     "shares_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_200": 0.0,
+     "cost_all": 0.0,
+     "shares_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_all": 0.0
+    }
+   }
+  },
+  {
+   "event": "20261217T1900Z-E-bank-of-mexico-decision-in-december-2026",
+   "event_class": "intl central bank",
+   "outcome": "25 bps increase",
+   "condition_id": "0x8e741e62bed6bfea657d54795de6076d51b26c55503fc349cb3d659d9ed5f1f9",
+   "release_ms": "1797534000000",
+   "release_source": "Banxico scheduled announcement 13:00:00 Mexico City = 19:00:00Z (calendar clock; ms unverified)",
+   "note": "",
+   "data_from_ms_rel": -302979,
+   "data_to_ms_rel": 594892,
+   "winner": "No",
+   "pre_best_bid": 0.002,
+   "pre_best_ask": 0.052,
+   "result": "NO token book not in ML (YES-token books only)",
+   "derived_no_crosscheck": {
+    "100": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "500": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "1000": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "pre_stale_usd": 0
+   }
+  },
+  {
+   "event": "20261217T1900Z-E-bank-of-mexico-decision-in-december-2026",
+   "event_class": "intl central bank",
+   "outcome": "50+ bps increase",
+   "condition_id": "0x9e1aa3af020fa2d34ae150e0db6a0d88516ae6b2b22aa1e88530c7d5382d0299",
+   "release_ms": "1797534000000",
+   "release_source": "Banxico scheduled announcement 13:00:00 Mexico City = 19:00:00Z (calendar clock; ms unverified)",
+   "note": "",
+   "data_from_ms_rel": -302979,
+   "data_to_ms_rel": 595661,
+   "winner": "No",
+   "pre_best_bid": null,
+   "pre_best_ask": 0.001,
+   "result": "NO token book not in ML (YES-token books only)",
+   "derived_no_crosscheck": {
+    "100": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "500": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "1000": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "pre_stale_usd": 0
+   }
+  },
+  {
+   "event": "edgar-Micron-MU",
+   "event_class": "KPI EPS-beat",
+   "outcome": "",
+   "condition_id": "0x2fd32219bca6818c385dd7f9c788d640475c84a12e67c04e95891c10952c5ce4",
+   "release_ms": "1797544800000",
+   "release_source": "none",
+   "note": "proxy or wrong release time (IT README-PK: ignore this folder)",
+   "result": "NOT USABLE: proxy or wrong release time (IT README-PK: ignore this folder)"
+  },
+  {
+   "event": "20261218T1030Z-E-bank-of-russia-decision-in-december",
+   "event_class": "intl central bank",
+   "outcome": "50+ bps decrease",
+   "condition_id": "0xf1dc6a96fb0fb3bb0713d65442d66a00c094089d1bc7df81834ca5b897d31b01",
+   "release_ms": "1797589800000",
+   "release_source": "Bank of Russia scheduled press release 13:30:00 Moscow = 10:30:00Z (calendar clock; ms unverified)",
+   "note": "",
+   "data_from_ms_rel": -307051,
+   "data_to_ms_rel": 564804,
+   "winner": "No",
+   "pre_best_bid": null,
+   "pre_best_ask": 0.001,
+   "result": "NO token book not in ML (YES-token books only)",
+   "derived_no_crosscheck": {
+    "100": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "500": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "1000": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "pre_stale_usd": 0
+   }
+  },
+  {
+   "event": "20261218T1030Z-E-bank-of-russia-decision-in-december",
+   "event_class": "intl central bank",
+   "outcome": "25 bps decrease",
+   "condition_id": "0x6f0d223fe2037b420870c0e77c7eb2c816472c75c68a73ab7d1320bc929aacb1",
+   "release_ms": "1797589800000",
+   "release_source": "Bank of Russia scheduled press release 13:30:00 Moscow = 10:30:00Z (calendar clock; ms unverified)",
+   "note": "",
+   "data_from_ms_rel": -306866,
+   "data_to_ms_rel": 597103,
+   "winner": "No",
+   "pre_best_bid": 0.002,
+   "pre_best_ask": 0.008,
+   "result": "NO token book not in ML (YES-token books only)",
+   "derived_no_crosscheck": {
+    "100": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "500": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "1000": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "pre_stale_usd": 0
+   }
+  },
+  {
+   "event": "20261218T1030Z-E-bank-of-russia-decision-in-december",
+   "event_class": "intl central bank",
+   "outcome": "No change",
+   "condition_id": "0x9764651521eafb42f51cbfa18f5a5b8c382767becb9d2d7b051833e20b0deb12",
+   "release_ms": "1797589800000",
+   "release_source": "Bank of Russia scheduled press release 13:30:00 Moscow = 10:30:00Z (calendar clock; ms unverified)",
+   "note": "",
+   "data_from_ms_rel": -311774,
+   "data_to_ms_rel": 599985,
+   "winner": "Yes",
+   "pre_best_bid": 0.975,
+   "pre_best_ask": 0.996,
+   "result": "SCORED",
+   "pre_stale_usd": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_levels": 0,
+   "first_trade_ms": 2307,
+   "first_best_ask_change_ms": 2307,
+   "stale_gone_ms": null,
+   "data_to_ms": 599985,
+   "ceiling_pnl_all_any_instant": 0.0,
+   "ceiling_at_ms_rel": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.996,
+     "stale_usd": 0,
+     "pre_stale_surviving_usd": 0,
+     "cost_200": 0.0,
+     "shares_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_200": 0.0,
+     "cost_all": 0.0,
+     "shares_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_all": 0.0
+    },
+    "500": {
+     "best_ask": 0.996,
+     "stale_usd": 0,
+     "pre_stale_surviving_usd": 0,
+     "cost_200": 0.0,
+     "shares_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_200": 0.0,
+     "cost_all": 0.0,
+     "shares_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_all": 0.0
+    },
+    "1000": {
+     "best_ask": 0.996,
+     "stale_usd": 0,
+     "pre_stale_surviving_usd": 0,
+     "cost_200": 0.0,
+     "shares_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_200": 0.0,
+     "cost_all": 0.0,
+     "shares_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_all": 0.0
+    }
+   }
+  },
+  {
+   "event": "20261218T1030Z-E-bank-of-russia-decision-in-december",
+   "event_class": "intl central bank",
+   "outcome": "25 bps increase",
+   "condition_id": "0x7088f67a6c4ff12139265fa23b8e7bdbe51fef6ad3a4263dca1d2e3bbe06d462",
+   "release_ms": "1797589800000",
+   "release_source": "Bank of Russia scheduled press release 13:30:00 Moscow = 10:30:00Z (calendar clock; ms unverified)",
+   "note": "",
+   "data_from_ms_rel": -307051,
+   "data_to_ms_rel": 556307,
+   "winner": "No",
+   "pre_best_bid": 0.004,
+   "pre_best_ask": 0.018,
+   "result": "NO token book not in ML (YES-token books only)",
+   "derived_no_crosscheck": {
+    "100": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "500": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "1000": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "pre_stale_usd": 0
+   }
+  },
+  {
+   "event": "20261218T1030Z-E-bank-of-russia-decision-in-december",
+   "event_class": "intl central bank",
+   "outcome": "50+ bps increase",
+   "condition_id": "0x0823486eefacb2053538c11dbb3df102259e70d02ecbadb4aaad373d07c5d2cc",
+   "release_ms": "1797589800000",
+   "release_source": "Bank of Russia scheduled press release 13:30:00 Moscow = 10:30:00Z (calendar clock; ms unverified)",
+   "note": "",
+   "data_from_ms_rel": -307050,
+   "data_to_ms_rel": 551863,
+   "winner": "No",
+   "pre_best_bid": null,
+   "pre_best_ask": 0.001,
+   "result": "NO token book not in ML (YES-token books only)",
+   "derived_no_crosscheck": {
+    "100": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "500": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "1000": {
+     "stale_usd": 0,
+     "pnl_200": 0.0
+    },
+    "pre_stale_usd": 0
+   }
+  },
+  {
+   "event": "edgar-Oracle-ORCL",
+   "event_class": "KPI EPS-beat",
+   "outcome": "Will Oracle (ORCL) beat quarterly earnin",
+   "condition_id": "0x01e14a89d42c401a8bd886d79e3e6841ca000000000000000000000000000000",
+   "release_ms": "1797286158000",
+   "release_source": "none",
+   "note": "proxy or wrong release time (IT README-PK: ignore this folder)",
+   "result": "NOT USABLE: proxy or wrong release time (IT README-PK: ignore this folder)"
+  },
+  {
+   "event": "General-Mills-GIS",
+   "event_class": "KPI EPS-beat",
+   "outcome": "Will General Mills (GIS) beat quarterly ",
+   "condition_id": "0x013e4291bff571ecc38ca237b940a1ac54000000000000000000000000000000",
+   "release_ms": "1797368879000",
+   "release_source": "none",
+   "note": "proxy or wrong release time (IT README-PK: ignore this folder)",
+   "result": "NOT USABLE: proxy or wrong release time (IT README-PK: ignore this folder)"
+  },
+  {
+   "event": "edgar-Micron-MU",
+   "event_class": "KPI EPS-beat",
+   "outcome": "Will Micron (MU) beat quarterly earnings",
+   "condition_id": "0x2fd32219bca6818c385dd7f9c788d640475c84a12e67c04e95891c10952c5ce4",
+   "release_ms": "1797541320000",
+   "release_source": "SEC EDGAR 8-K Item 2.02 acceptance time (to the second; the wire release can precede it)",
+   "note": "",
+   "data_from_ms_rel": -616099,
+   "data_to_ms_rel": 595430,
+   "winner": "Yes",
+   "pre_best_bid": 0.999,
+   "pre_best_ask": null,
+   "result": "SCORED",
+   "pre_stale_usd": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_levels": 0,
+   "first_trade_ms": null,
+   "first_best_ask_change_ms": null,
+   "stale_gone_ms": null,
+   "data_to_ms": 595430,
+   "ceiling_pnl_all_any_instant": 0.0,
+   "ceiling_at_ms_rel": null,
+   "lat": {
+    "100": {
+     "best_ask": null,
+     "stale_usd": 0,
+     "pre_stale_surviving_usd": 0,
+     "cost_200": 0.0,
+     "shares_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_200": 0.0,
+     "cost_all": 0.0,
+     "shares_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_all": 0.0
+    },
+    "500": {
+     "best_ask": null,
+     "stale_usd": 0,
+     "pre_stale_surviving_usd": 0,
+     "cost_200": 0.0,
+     "shares_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_200": 0.0,
+     "cost_all": 0.0,
+     "shares_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_all": 0.0
+    },
+    "1000": {
+     "best_ask": null,
+     "stale_usd": 0,
+     "pre_stale_surviving_usd": 0,
+     "cost_200": 0.0,
+     "shares_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_200": 0.0,
+     "cost_all": 0.0,
+     "shares_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_all": 0.0
+    }
+   }
+  },
+  {
+   "event": "edgar-Oracle-ORCL",
+   "event_class": "KPI EPS-beat",
+   "outcome": "Will Oracle (ORCL) beat quarterly earnin",
+   "condition_id": "0x01e14a89d42c401a8bd886d79e3e6841ca000000000000000000000000000000",
+   "release_ms": "1797282902000",
+   "release_source": "SEC EDGAR 8-K Item 2.02 acceptance time (to the second; the wire release can precede it)",
+   "note": "",
+   "data_from_ms_rel": -636829,
+   "data_to_ms_rel": 571672,
+   "winner": "Yes",
+   "pre_best_bid": 0.999,
+   "pre_best_ask": null,
+   "result": "SCORED",
+   "pre_stale_usd": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_levels": 0,
+   "first_trade_ms": null,
+   "first_best_ask_change_ms": null,
+   "stale_gone_ms": null,
+   "data_to_ms": 571672,
+   "ceiling_pnl_all_any_instant": 1.3367500000000003,
+   "ceiling_at_ms_rel": -636829,
+   "lat": {
+    "100": {
+     "best_ask": null,
+     "stale_usd": 0,
+     "pre_stale_surviving_usd": 0,
+     "cost_200": 0.0,
+     "shares_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_200": 0.0,
+     "cost_all": 0.0,
+     "shares_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_all": 0.0
+    },
+    "500": {
+     "best_ask": null,
+     "stale_usd": 0,
+     "pre_stale_surviving_usd": 0,
+     "cost_200": 0.0,
+     "shares_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_200": 0.0,
+     "cost_all": 0.0,
+     "shares_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_all": 0.0
+    },
+    "1000": {
+     "best_ask": null,
+     "stale_usd": 0,
+     "pre_stale_surviving_usd": 0,
+     "cost_200": 0.0,
+     "shares_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_200": 0.0,
+     "cost_all": 0.0,
+     "shares_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_all": 0.0
+    }
+   }
+  }
+ ],
+ "summary": {
+  "intl central bank": {
+   "events_listed": 4,
+   "events_scored": 3,
+   "markets_scored": 3,
+   "markets_winner_no_unpriced": 12,
+   "markets_not_covered": 5,
+   "events_with_stale_ask": 1,
+   "pre_stale_usd": 1243.1361399520001,
+   "lat": {
+    "100": {
+     "pnl_200": 1106.9029624685,
+     "pnl_all": 4031.7272725068974,
+     "stale_usd": 1243.1361399520001,
+     "markets_with_fill": 1,
+     "pnl_200_per_scored_event": 368.96765415616665
+    },
+    "500": {
+     "pnl_200": 1106.9029624685,
+     "pnl_all": 4031.7272725068974,
+     "stale_usd": 1243.1361399520001,
+     "markets_with_fill": 1,
+     "pnl_200_per_scored_event": 368.96765415616665
+    },
+    "1000": {
+     "pnl_200": 0.0,
+     "pnl_all": 0.0,
+     "stale_usd": 0.0,
+     "markets_with_fill": 0,
+     "pnl_200_per_scored_event": 0.0
+    }
+   },
+   "ceiling_pnl_all_any_instant": 8695.515372460999
+  },
+  "KPI EPS-beat": {
+   "events_listed": 3,
+   "events_scored": 2,
+   "markets_scored": 2,
+   "markets_winner_no_unpriced": 0,
+   "markets_not_covered": 3,
+   "events_with_stale_ask": 0,
+   "pre_stale_usd": 0.0,
+   "lat": {
+    "100": {
+     "pnl_200": 0.0,
+     "pnl_all": 0.0,
+     "stale_usd": 0.0,
+     "markets_with_fill": 0,
+     "pnl_200_per_scored_event": 0.0
+    },
+    "500": {
+     "pnl_200": 0.0,
+     "pnl_all": 0.0,
+     "stale_usd": 0.0,
+     "markets_with_fill": 0,
+     "pnl_200_per_scored_event": 0.0
+    },
+    "1000": {
+     "pnl_200": 0.0,
+     "pnl_all": 0.0,
+     "stale_usd": 0.0,
+     "markets_with_fill": 0,
+     "pnl_200_per_scored_event": 0.0
+    }
+   },
+   "ceiling_pnl_all_any_instant": 1.3367500000000003
+  }
+ }
+}

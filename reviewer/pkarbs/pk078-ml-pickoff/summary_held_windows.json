@@ -1,0 +1,68 @@
+{
+ "intl central bank": {
+  "events_listed": 4,
+  "events_scored": 3,
+  "markets_scored": 3,
+  "markets_winner_no_unpriced": 12,
+  "markets_not_covered": 5,
+  "events_with_stale_ask": 1,
+  "pre_stale_usd": 1243.1361399520001,
+  "lat": {
+   "100": {
+    "pnl_200": 1106.9029624685,
+    "pnl_all": 4031.7272725068974,
+    "stale_usd": 1243.1361399520001,
+    "markets_with_fill": 1,
+    "pnl_200_per_scored_event": 368.96765415616665
+   },
+   "500": {
+    "pnl_200": 1106.9029624685,
+    "pnl_all": 4031.7272725068974,
+    "stale_usd": 1243.1361399520001,
+    "markets_with_fill": 1,
+    "pnl_200_per_scored_event": 368.96765415616665
+   },
+   "1000": {
+    "pnl_200": 0.0,
+    "pnl_all": 0.0,
+    "stale_usd": 0.0,
+    "markets_with_fill": 0,
+    "pnl_200_per_scored_event": 0.0
+   }
+  },
+  "ceiling_pnl_all_any_instant": 8695.515372460999
+ },
+ "KPI EPS-beat": {
+  "events_listed": 3,
+  "events_scored": 2,
+  "markets_scored": 2,
+  "markets_winner_no_unpriced": 0,
+  "markets_not_covered": 3,
+  "events_with_stale_ask": 0,
+  "pre_stale_usd": 0.0,
+  "lat": {
+   "100": {
+    "pnl_200": 0.0,
+    "pnl_all": 0.0,
+    "stale_usd": 0.0,
+    "markets_with_fill": 0,
+    "pnl_200_per_scored_event": 0.0
+   },
+   "500": {
+    "pnl_200": 0.0,
+    "pnl_all": 0.0,
+    "stale_usd": 0.0,
+    "markets_with_fill": 0,
+    "pnl_200_per_scored_event": 0.0
+   },
+   "1000": {
+    "pnl_200": 0.0,
+    "pnl_all": 0.0,
+    "stale_usd": 0.0,
+    "markets_with_fill": 0,
+    "pnl_200_per_scored_event": 0.0
+   }
+  },
+  "ceiling_pnl_all_any_instant": 1.3367500000000003
+ }
+}
