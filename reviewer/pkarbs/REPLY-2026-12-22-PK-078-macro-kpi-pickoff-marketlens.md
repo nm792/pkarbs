@@ -32,6 +32,19 @@ Because two parameters are changed, this is a partial measurement and a blocker 
 
 Not scored: ECB 17 Dec (MarketLens data ends 12:07:20Z, decision 13:15Z); General Mills EPS beat (market ended 39 hours before the filing). In 12 of the 15 central-bank markets the winner is the NO token, whose own book MarketLens does not carry; they get no $ (a NO ladder derived from YES bids is in the output as a cross-check only and is the same print seen from the other side).
 
+## Arithmetic of the Bank of England row (added 22 Dec 03:05Z after the coordinator's challenge; the figures stand)
+The challenge was that a $200 order cannot make +$1,106.9. It can, because the stale ask was about 15 cents for a token that pays $1.
+| | $200 order | Whole stale ladder |
+|---|---|---|
+| Bought at R+100 ms (same book at R+500 ms) | 1,315.38 shares, average price 0.1520 (levels 0.138 x 200, 0.147 x 320, 0.153 x 125, 0.154 x 122, 0.159 x 293.57, part of 0.160) | 5,314.15 shares, average price 0.2339 (25 levels, 0.138 to below 0.95) |
+| Cost | $200.00 | $1,243.14 |
+| Buy fee, 0.05 x p x (1-p) per share | $8.48 | $39.29 |
+| Settles at $1.00 a share ("No change" won) | $1,315.38 back, **+$1,106.90** | $5,314.15 back, **+$4,031.73** |
+| Or sold into the bids 60 s later (best bid 0.999, sell fee $0.07 / $0.27) | $1,314.06 back, +$1,105.52 | $5,308.84 back, +$4,026.15 |
+| Sold 10 s later (best bid 0.303, book still thin) | +$2.06 | -$689.42 |
+| Sold 2 s later (best bid 0.153) | -$113.15 | -$1,067.61 |
+Check: 200 / 0.1520 = 1,315.4 shares; 1,315.38 - 200.00 - 8.48 = 1,106.90. The return is (1 / 0.152) - 1 = 5.6 times cost before fees. The per-release average is 1,106.90 / 3 scored central-bank releases = $368.97, unchanged. Every other row is $0 because there was no ask below 0.95 to buy (cost $0, shares 0), so there is no arithmetic to restate. The bids did not catch up for some seconds, so this is a hold-for-about-a-minute or hold-to-settlement trade, not a 2-second flip. n = 1 order, 1 market, 1 release. Executability UNMEASURED.
+
 ## Ranking by $ per release ($200 order, paper, assumed latency)
 | Class | Releases scored | With a stale ask | $ per release at 100 ms | 500 ms | 1 s |
 |---|---|---|---|---|---|
