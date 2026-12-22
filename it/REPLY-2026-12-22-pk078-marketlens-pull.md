@@ -1,4 +1,4 @@
-# PK rows for IT, 22 Dec 2026 03:50Z: MarketLens pull for PK-078 (PK thread; REPLY file, nothing else edited)
+# PK rows for IT, 22 Dec 2026 02:55Z: MarketLens pull for PK-078 (PK thread; REPLY file, nothing else edited)
 
 Goal: find and build un-publicised edges, target $500/day automated. Standing now: stale-quote pickoff is measured on 5 releases only (3 central-bank decisions, 2 EPS-beat markets, 14-18 Dec 2026; reviewer/pkarbs/pk078-ml-pickoff/out_held_windows.json), because the PK session cannot reach MarketLens (proxy 403, host not allowed) and holds no key. Most important: the MarketLens key is on Prime, so only IT can widen the sample today.
 
