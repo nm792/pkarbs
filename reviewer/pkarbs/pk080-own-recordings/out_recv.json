@@ -1,0 +1,2243 @@
+{
+ "params": {
+  "lats": [
+   100,
+   500,
+   1000
+  ],
+  "maxp": 0.95,
+  "fee": 0.05,
+  "order": 200.0,
+  "exits_ms": [
+   10000,
+   60000
+  ],
+  "basis": "recv"
+ },
+ "events": [
+  {
+   "event": "Canada CPI",
+   "event_class": "intl macro",
+   "release_ms": 1797341400000,
+   "release_source": "StatCan scheduled 08:30 ET (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 0
+  },
+  {
+   "event": "Korea unemployment",
+   "event_class": "intl macro",
+   "release_ms": 1797375600000,
+   "release_source": "scheduled per market file (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 6,
+   "first_row_utc_ms": 1797370201107,
+   "last_row_utc_ms": 1797370201107,
+   "window_covers_R": false
+  },
+  {
+   "event": "UK CPI",
+   "event_class": "intl macro",
+   "release_ms": 1797404400000,
+   "release_source": "ONS scheduled 07:00 UK (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 10742,
+   "first_row_utc_ms": 1797399001134,
+   "last_row_utc_ms": 1797409784435,
+   "window_covers_R": true
+  },
+  {
+   "event": "Bank of England",
+   "event_class": "intl central bank",
+   "release_ms": 1797508800000,
+   "release_source": "BoE scheduled 12:00 UK (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 79918,
+   "first_row_utc_ms": 1797503401330,
+   "last_row_utc_ms": 1797513032818,
+   "window_covers_R": true
+  },
+  {
+   "event": "ECB",
+   "event_class": "intl central bank",
+   "release_ms": 1797513300000,
+   "release_source": "ECB scheduled 13:15Z (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 5064,
+   "first_row_utc_ms": 1797507900568,
+   "last_row_utc_ms": 1797513039543,
+   "window_covers_R": false
+  },
+  {
+   "event": "Bank of Mexico",
+   "event_class": "intl central bank",
+   "release_ms": 1797534000000,
+   "release_source": "Banxico scheduled 13:00 Mexico City (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 10844,
+   "first_row_utc_ms": 1797528601446,
+   "last_row_utc_ms": 1797539120472,
+   "window_covers_R": true
+  },
+  {
+   "event": "Micron EPS beat",
+   "event_class": "KPI EPS-beat",
+   "release_ms": 1797541320000,
+   "release_source": "PLACEHOLDER = SEC 8-K acceptance time; newswire time NOT found, so R is unverified (see scan)",
+   "basis": "recv",
+   "n_rows": 84,
+   "first_row_utc_ms": 1797534000829,
+   "last_row_utc_ms": 1797548598408,
+   "window_covers_R": true
+  },
+  {
+   "event": "Bank of Russia",
+   "event_class": "intl central bank",
+   "release_ms": 1797589800000,
+   "release_source": "CBR scheduled 13:30 Moscow (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 2150,
+   "first_row_utc_ms": 1797584400276,
+   "last_row_utc_ms": 1797593969956,
+   "window_covers_R": true
+  }
+ ],
+ "rows": [
+  {
+   "event": "Canada CPI",
+   "event_class": "intl macro",
+   "release_ms": 1797341400000,
+   "release_source": "StatCan scheduled 08:30 ET (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 0,
+   "result": "NO ROWS"
+  },
+  {
+   "event": "Korea unemployment",
+   "event_class": "intl macro",
+   "release_ms": 1797375600000,
+   "release_source": "scheduled per market file (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 6,
+   "first_row_utc_ms": 1797370201107,
+   "last_row_utc_ms": 1797370201107,
+   "window_covers_R": false,
+   "cond": "0x942a480580b921c0578a2f15de1c177750f5bca63e3c637b6ba26daa2cb299bc",
+   "market": "Up",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "result": "NOT COVERED (rows span -5399 s to -5399 s relative to R; need R-1 ms to R+61 s)"
+  },
+  {
+   "event": "Korea unemployment",
+   "event_class": "intl macro",
+   "release_ms": 1797375600000,
+   "release_source": "scheduled per market file (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 6,
+   "first_row_utc_ms": 1797370201107,
+   "last_row_utc_ms": 1797370201107,
+   "window_covers_R": false,
+   "cond": "0x1c5fe7f8362a83c5a4b5540c3ceb8527552b4e68809024bb10867ff6d799b908",
+   "market": "No Change",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "result": "NOT COVERED (rows span -5399 s to -5399 s relative to R; need R-1 ms to R+61 s)"
+  },
+  {
+   "event": "Korea unemployment",
+   "event_class": "intl macro",
+   "release_ms": 1797375600000,
+   "release_source": "scheduled per market file (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 6,
+   "first_row_utc_ms": 1797370201107,
+   "last_row_utc_ms": 1797370201107,
+   "window_covers_R": false,
+   "cond": "0x1bf47f1d23f65db25d62a0361c296bb06191deff49903589ff4025c38edd6b6a",
+   "market": "Down",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "result": "NOT COVERED (rows span -5399 s to -5399 s relative to R; need R-1 ms to R+61 s)"
+  },
+  {
+   "event": "UK CPI",
+   "event_class": "intl macro",
+   "release_ms": 1797404400000,
+   "release_source": "ONS scheduled 07:00 UK (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 10742,
+   "first_row_utc_ms": 1797399001134,
+   "last_row_utc_ms": 1797409784435,
+   "window_covers_R": true,
+   "cond": "0x02a73fe9db1a122c338e2df2f4db5c9bdf008000000000000000000000000000",
+   "market": "\u22643.4%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -5398866,
+   "last_row_rel_ms": 3634584,
+   "pre_row_age_ms": 5398865,
+   "result": "SCORED",
+   "pre_best_ask": 0.999,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 1576,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "UK CPI",
+   "event_class": "intl macro",
+   "release_ms": 1797404400000,
+   "release_source": "ONS scheduled 07:00 UK (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 10742,
+   "first_row_utc_ms": 1797399001134,
+   "last_row_utc_ms": 1797409784435,
+   "window_covers_R": true,
+   "cond": "0x02a73fe9db1a122c338e2df2f4db5c9bdf008000000000000000000000000100",
+   "market": "3.5-3.6%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "Yes",
+   "first_row_rel_ms": -5398866,
+   "last_row_rel_ms": 2335578,
+   "pre_row_age_ms": 458,
+   "result": "SCORED",
+   "pre_best_ask": 0.54,
+   "pre_stale_levels": 3,
+   "pre_stale_shares": 476.82,
+   "pre_stale_usd": 263.312,
+   "first_best_ask_change_ms": 1495,
+   "stale_gone_ms": 1495,
+   "lat": {
+    "100": {
+     "best_ask": 0.54,
+     "shares_200": 363.7628571428571,
+     "avg_price_200": 0.5498087451008115,
+     "cost_200": 200.0,
+     "fee_200": 4.501549,
+     "pnl_settle_200": 159.2613081428571,
+     "shares_all": 476.82,
+     "cost_all": 263.312,
+     "fee_all": 5.894413000000001,
+     "pnl_settle_all": 207.61358699999997,
+     "exit": {
+      "10000": {
+       "sold": 60.0,
+       "pnl_200": -185.02295,
+       "unsold_shares": 303.7628571428571
+      },
+      "60000": {
+       "sold": 60.0,
+       "pnl_200": -185.02295,
+       "unsold_shares": 303.7628571428571
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.54,
+     "shares_200": 363.7628571428571,
+     "avg_price_200": 0.5498087451008115,
+     "cost_200": 200.0,
+     "fee_200": 4.501549,
+     "pnl_settle_200": 159.2613081428571,
+     "shares_all": 476.82,
+     "cost_all": 263.312,
+     "fee_all": 5.894413000000001,
+     "pnl_settle_all": 207.61358699999997,
+     "exit": {
+      "10000": {
+       "sold": 60.0,
+       "pnl_200": -185.02295,
+       "unsold_shares": 303.7628571428571
+      },
+      "60000": {
+       "sold": 60.0,
+       "pnl_200": -185.02295,
+       "unsold_shares": 303.7628571428571
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.54,
+     "shares_200": 363.7628571428571,
+     "avg_price_200": 0.5498087451008115,
+     "cost_200": 200.0,
+     "fee_200": 4.501549,
+     "pnl_settle_200": 159.2613081428571,
+     "shares_all": 476.82,
+     "cost_all": 263.312,
+     "fee_all": 5.894413000000001,
+     "pnl_settle_all": 207.61358699999997,
+     "exit": {
+      "10000": {
+       "sold": 60.0,
+       "pnl_200": -185.02295,
+       "unsold_shares": 303.7628571428571
+      },
+      "60000": {
+       "sold": 60.0,
+       "pnl_200": -185.02295,
+       "unsold_shares": 303.7628571428571
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "UK CPI",
+   "event_class": "intl macro",
+   "release_ms": 1797404400000,
+   "release_source": "ONS scheduled 07:00 UK (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 10742,
+   "first_row_utc_ms": 1797399001134,
+   "last_row_utc_ms": 1797409784435,
+   "window_covers_R": true,
+   "cond": "0x02a73fe9db1a122c338e2df2f4db5c9bdf008000000000000000000000000200",
+   "market": "3.7-3.8%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -5398866,
+   "last_row_rel_ms": 2335578,
+   "pre_row_age_ms": 3103,
+   "result": "SCORED",
+   "pre_best_ask": 0.53,
+   "pre_stale_levels": 3,
+   "pre_stale_shares": 292.5,
+   "pre_stale_usd": 158.64620000000002,
+   "first_best_ask_change_ms": 1535,
+   "stale_gone_ms": 1603,
+   "lat": {
+    "100": {
+     "best_ask": 0.53,
+     "shares_200": 292.5,
+     "avg_price_200": 0.542380170940171,
+     "cost_200": 158.64620000000002,
+     "fee_200": 3.6262594999999997,
+     "pnl_settle_200": 130.22754049999998,
+     "shares_all": 292.5,
+     "cost_all": 158.64620000000002,
+     "fee_all": 3.6262594999999997,
+     "pnl_settle_all": 130.22754049999998,
+     "exit": {
+      "10000": {
+       "sold": 18.700000000000003,
+       "pnl_200": -148.07500330000002,
+       "unsold_shares": 273.8
+      },
+      "60000": {
+       "sold": 18.53,
+       "pnl_200": -140.49160615000002,
+       "unsold_shares": 273.97
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.53,
+     "shares_200": 292.5,
+     "avg_price_200": 0.542380170940171,
+     "cost_200": 158.64620000000002,
+     "fee_200": 3.6262594999999997,
+     "pnl_settle_200": 130.22754049999998,
+     "shares_all": 292.5,
+     "cost_all": 158.64620000000002,
+     "fee_all": 3.6262594999999997,
+     "pnl_settle_all": 130.22754049999998,
+     "exit": {
+      "10000": {
+       "sold": 18.700000000000003,
+       "pnl_200": -148.07500330000002,
+       "unsold_shares": 273.8
+      },
+      "60000": {
+       "sold": 18.53,
+       "pnl_200": -140.49160615000002,
+       "unsold_shares": 273.97
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.53,
+     "shares_200": 292.5,
+     "avg_price_200": 0.542380170940171,
+     "cost_200": 158.64620000000002,
+     "fee_200": 3.6262594999999997,
+     "pnl_settle_200": 130.22754049999998,
+     "shares_all": 292.5,
+     "cost_all": 158.64620000000002,
+     "fee_all": 3.6262594999999997,
+     "pnl_settle_all": 130.22754049999998,
+     "exit": {
+      "10000": {
+       "sold": 18.700000000000003,
+       "pnl_200": -148.07500330000002,
+       "unsold_shares": 273.8
+      },
+      "60000": {
+       "sold": 18.53,
+       "pnl_200": -140.49160615000002,
+       "unsold_shares": 273.97
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "UK CPI",
+   "event_class": "intl macro",
+   "release_ms": 1797404400000,
+   "release_source": "ONS scheduled 07:00 UK (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 10742,
+   "first_row_utc_ms": 1797399001134,
+   "last_row_utc_ms": 1797409784435,
+   "window_covers_R": true,
+   "cond": "0x02a73fe9db1a122c338e2df2f4db5c9bdf008000000000000000000000000300",
+   "market": "3.9%+",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -5398866,
+   "last_row_rel_ms": 5384435,
+   "pre_row_age_ms": 631106,
+   "result": "SCORED",
+   "pre_best_ask": 0.99,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 1496,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.99,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.99,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.99,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "Bank of England",
+   "event_class": "intl central bank",
+   "release_ms": 1797508800000,
+   "release_source": "BoE scheduled 12:00 UK (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 79918,
+   "first_row_utc_ms": 1797503401330,
+   "last_row_utc_ms": 1797513032818,
+   "window_covers_R": true,
+   "cond": "0xde83e068075fce5e3ce8783287b2f15f51970899d17a7c796d1cba03e87b44bb",
+   "market": "50+ bps decrease",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -5398670,
+   "last_row_rel_ms": 3212643,
+   "pre_row_age_ms": 22677,
+   "result": "SCORED",
+   "pre_best_ask": null,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": null,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "Bank of England",
+   "event_class": "intl central bank",
+   "release_ms": 1797508800000,
+   "release_source": "BoE scheduled 12:00 UK (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 79918,
+   "first_row_utc_ms": 1797503401330,
+   "last_row_utc_ms": 1797513032818,
+   "window_covers_R": true,
+   "cond": "0x6f3a1959f3c9b06e76abcbb9349ca3846455a2cfd0ed5f44c995d3c6f5005dd7",
+   "market": "25 bps decrease",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -5398670,
+   "last_row_rel_ms": 3212221,
+   "pre_row_age_ms": 22677,
+   "result": "SCORED",
+   "pre_best_ask": null,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": null,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "Bank of England",
+   "event_class": "intl central bank",
+   "release_ms": 1797508800000,
+   "release_source": "BoE scheduled 12:00 UK (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 79918,
+   "first_row_utc_ms": 1797503401330,
+   "last_row_utc_ms": 1797513032818,
+   "window_covers_R": true,
+   "cond": "0xc0b8c838c69aa6765547ccbd3dc2774808433d416b2dd60578a5135039482f4e",
+   "market": "No change",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "Yes",
+   "first_row_rel_ms": -5398670,
+   "last_row_rel_ms": 3808736,
+   "pre_row_age_ms": 3563,
+   "result": "SCORED",
+   "pre_best_ask": 0.138,
+   "pre_stale_levels": 3,
+   "pre_stale_shares": 547.0,
+   "pre_stale_usd": 81.507,
+   "first_best_ask_change_ms": 942,
+   "stale_gone_ms": 942,
+   "lat": {
+    "100": {
+     "best_ask": 0.138,
+     "shares_200": 547.0,
+     "avg_price_200": 0.14900731261425962,
+     "cost_200": 81.507,
+     "fee_200": 3.4661791500000003,
+     "pnl_settle_200": 462.02682085,
+     "shares_all": 547.0,
+     "cost_all": 81.507,
+     "fee_all": 3.4661791500000003,
+     "pnl_settle_all": 462.02682085,
+     "exit": {
+      "10000": {
+       "sold": 105.84,
+       "pnl_200": -50.780381832,
+       "unsold_shares": 441.15999999999997
+      },
+      "60000": {
+       "sold": 547.0,
+       "pnl_200": 464.91867735,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.138,
+     "shares_200": 547.0,
+     "avg_price_200": 0.14900731261425962,
+     "cost_200": 81.507,
+     "fee_200": 3.4661791500000003,
+     "pnl_settle_200": 462.02682085,
+     "shares_all": 547.0,
+     "cost_all": 81.507,
+     "fee_all": 3.4661791500000003,
+     "pnl_settle_all": 462.02682085,
+     "exit": {
+      "10000": {
+       "sold": 105.84,
+       "pnl_200": -50.780381832,
+       "unsold_shares": 441.15999999999997
+      },
+      "60000": {
+       "sold": 547.0,
+       "pnl_200": 464.91867735,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.991,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "Bank of England",
+   "event_class": "intl central bank",
+   "release_ms": 1797508800000,
+   "release_source": "BoE scheduled 12:00 UK (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 79918,
+   "first_row_utc_ms": 1797503401330,
+   "last_row_utc_ms": 1797513032818,
+   "window_covers_R": true,
+   "cond": "0xd5175b9e717fb4cf4de5fe69ed13465c831917782f2224ac330e260ee35b02a8",
+   "market": "25 bps increase",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -5398670,
+   "last_row_rel_ms": 2781133,
+   "pre_row_age_ms": 3566,
+   "result": "SCORED",
+   "pre_best_ask": 0.136,
+   "pre_stale_levels": 3,
+   "pre_stale_shares": 105.0,
+   "pre_stale_usd": 14.395000000000001,
+   "first_best_ask_change_ms": 930,
+   "stale_gone_ms": 930,
+   "lat": {
+    "100": {
+     "best_ask": 0.136,
+     "shares_200": 105.0,
+     "avg_price_200": 0.1370952380952381,
+     "cost_200": 14.395,
+     "fee_200": 0.6210742500000002,
+     "pnl_settle_200": 89.98392575,
+     "shares_all": 105.0,
+     "cost_all": 14.395,
+     "fee_all": 0.6210742500000002,
+     "pnl_settle_all": 89.98392575,
+     "exit": {
+      "10000": {
+       "sold": 105.0,
+       "pnl_200": 89.39129724600001,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 105.0,
+       "pnl_200": 90.49475525,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.136,
+     "shares_200": 105.0,
+     "avg_price_200": 0.1370952380952381,
+     "cost_200": 14.395,
+     "fee_200": 0.6210742500000002,
+     "pnl_settle_200": 89.98392575,
+     "shares_all": 105.0,
+     "cost_all": 14.395,
+     "fee_all": 0.6210742500000002,
+     "pnl_settle_all": 89.98392575,
+     "exit": {
+      "10000": {
+       "sold": 105.0,
+       "pnl_200": 89.39129724600001,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 105.0,
+       "pnl_200": 90.49475525,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.987,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "Bank of England",
+   "event_class": "intl central bank",
+   "release_ms": 1797508800000,
+   "release_source": "BoE scheduled 12:00 UK (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 79918,
+   "first_row_utc_ms": 1797503401330,
+   "last_row_utc_ms": 1797513032818,
+   "window_covers_R": true,
+   "cond": "0x06b94f24a7e143376d4aa68c3d0a2e584029078788051f58a9a799f5f4f5b8eb",
+   "market": "50+ bps increase",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -5398670,
+   "last_row_rel_ms": 4232818,
+   "pre_row_age_ms": 22677,
+   "result": "SCORED",
+   "pre_best_ask": null,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": null,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "ECB",
+   "event_class": "intl central bank",
+   "release_ms": 1797513300000,
+   "release_source": "ECB scheduled 13:15Z (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 5064,
+   "first_row_utc_ms": 1797507900568,
+   "last_row_utc_ms": 1797513039543,
+   "window_covers_R": false,
+   "cond": "0x06d5dd4de26e72cb27c06cd266e3444b7419586fd8ca5d8930be39e0565f6bc5",
+   "market": "50+ bps decrease",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "result": "NOT COVERED (rows span -5399 s to -260 s relative to R; need R-1 ms to R+61 s)"
+  },
+  {
+   "event": "ECB",
+   "event_class": "intl central bank",
+   "release_ms": 1797513300000,
+   "release_source": "ECB scheduled 13:15Z (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 5064,
+   "first_row_utc_ms": 1797507900568,
+   "last_row_utc_ms": 1797513039543,
+   "window_covers_R": false,
+   "cond": "0x7d9d395143b2203aab70a80c291717442cab709d1fe50c7e5748eb2bab1f417d",
+   "market": "25 bps decrease",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "result": "NOT COVERED (rows span -5399 s to -260 s relative to R; need R-1 ms to R+61 s)"
+  },
+  {
+   "event": "ECB",
+   "event_class": "intl central bank",
+   "release_ms": 1797513300000,
+   "release_source": "ECB scheduled 13:15Z (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 5064,
+   "first_row_utc_ms": 1797507900568,
+   "last_row_utc_ms": 1797513039543,
+   "window_covers_R": false,
+   "cond": "0x45a03faa62bba14f1e5b5149787fc314264c88a66263a0f6d8875f06f4718f15",
+   "market": "No change",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "result": "NOT COVERED (rows span -5399 s to -260 s relative to R; need R-1 ms to R+61 s)"
+  },
+  {
+   "event": "ECB",
+   "event_class": "intl central bank",
+   "release_ms": 1797513300000,
+   "release_source": "ECB scheduled 13:15Z (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 5064,
+   "first_row_utc_ms": 1797507900568,
+   "last_row_utc_ms": 1797513039543,
+   "window_covers_R": false,
+   "cond": "0x27a97d1adfde916acf1866fab3c9da709cfa9c307e5bae334a5d0e4555277ca6",
+   "market": "25 bps increase",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "result": "NOT COVERED (rows span -5399 s to -260 s relative to R; need R-1 ms to R+61 s)"
+  },
+  {
+   "event": "ECB",
+   "event_class": "intl central bank",
+   "release_ms": 1797513300000,
+   "release_source": "ECB scheduled 13:15Z (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 5064,
+   "first_row_utc_ms": 1797507900568,
+   "last_row_utc_ms": 1797513039543,
+   "window_covers_R": false,
+   "cond": "0x8362eacdc8ceadb68b9f265305520e86bd957fb0e906cd12b18a478e7b1fd6f2",
+   "market": "50+ bps increase",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "result": "NOT COVERED (rows span -5399 s to -260 s relative to R; need R-1 ms to R+61 s)"
+  },
+  {
+   "event": "Bank of Mexico",
+   "event_class": "intl central bank",
+   "release_ms": 1797534000000,
+   "release_source": "Banxico scheduled 13:00 Mexico City (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 10844,
+   "first_row_utc_ms": 1797528601446,
+   "last_row_utc_ms": 1797539120472,
+   "window_covers_R": true,
+   "cond": "0x3f37a1366386f4413ea8c411f84d91e0f0cec77354d0d82140e2cdd053da07db",
+   "market": "50+ bps decrease",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -5398554,
+   "last_row_rel_ms": 4948865,
+   "pre_row_age_ms": 648687,
+   "result": "SCORED",
+   "pre_best_ask": null,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": null,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "Bank of Mexico",
+   "event_class": "intl central bank",
+   "release_ms": 1797534000000,
+   "release_source": "Banxico scheduled 13:00 Mexico City (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 10844,
+   "first_row_utc_ms": 1797528601446,
+   "last_row_utc_ms": 1797539120472,
+   "window_covers_R": true,
+   "cond": "0xad4b17d9d354c3ad0962c51a0dd5086da7a3befe85cd15955bc280dfa35fd32a",
+   "market": "25 bps decrease",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -5398554,
+   "last_row_rel_ms": 5120472,
+   "pre_row_age_ms": 366,
+   "result": "SCORED",
+   "pre_best_ask": null,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 233719,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "Bank of Mexico",
+   "event_class": "intl central bank",
+   "release_ms": 1797534000000,
+   "release_source": "Banxico scheduled 13:00 Mexico City (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 10844,
+   "first_row_utc_ms": 1797528601446,
+   "last_row_utc_ms": 1797539120472,
+   "window_covers_R": true,
+   "cond": "0x3c53e8e678bb3fd95d6f7167f4d019d28340e7e7fee026c8208e4d7f0dd83957",
+   "market": "No change",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "Yes",
+   "first_row_rel_ms": -5398554,
+   "last_row_rel_ms": 2561155,
+   "pre_row_age_ms": 4917,
+   "result": "SCORED",
+   "pre_best_ask": 0.993,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 58823,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.993,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.993,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.993,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "Bank of Mexico",
+   "event_class": "intl central bank",
+   "release_ms": 1797534000000,
+   "release_source": "Banxico scheduled 13:00 Mexico City (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 10844,
+   "first_row_utc_ms": 1797528601446,
+   "last_row_utc_ms": 1797539120472,
+   "window_covers_R": true,
+   "cond": "0x8e741e62bed6bfea657d54795de6076d51b26c55503fc349cb3d659d9ed5f1f9",
+   "market": "25 bps increase",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -5398554,
+   "last_row_rel_ms": 1836314,
+   "pre_row_age_ms": 4812,
+   "result": "SCORED",
+   "pre_best_ask": 0.998,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 58822,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.998,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.998,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.998,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "Bank of Mexico",
+   "event_class": "intl central bank",
+   "release_ms": 1797534000000,
+   "release_source": "Banxico scheduled 13:00 Mexico City (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 10844,
+   "first_row_utc_ms": 1797528601446,
+   "last_row_utc_ms": 1797539120472,
+   "window_covers_R": true,
+   "cond": "0x9e1aa3af020fa2d34ae150e0db6a0d88516ae6b2b22aa1e88530c7d5382d0299",
+   "market": "50+ bps increase",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -5398554,
+   "last_row_rel_ms": 4948995,
+   "pre_row_age_ms": 648687,
+   "result": "SCORED",
+   "pre_best_ask": null,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": null,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "Micron EPS beat",
+   "event_class": "KPI EPS-beat",
+   "release_ms": 1797541320000,
+   "release_source": "PLACEHOLDER = SEC 8-K acceptance time; newswire time NOT found, so R is unverified (see scan)",
+   "basis": "recv",
+   "n_rows": 84,
+   "first_row_utc_ms": 1797534000829,
+   "last_row_utc_ms": 1797548598408,
+   "window_covers_R": true,
+   "cond": "0x2fd32219bca6818c385dd7f9c788d640475c84a12e67c04e95891c10952c5ce4",
+   "market": "Will Micron (MU) beat quarterly earnings?",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "Yes",
+   "first_row_rel_ms": -7319171,
+   "last_row_rel_ms": 7278407,
+   "pre_row_age_ms": 24741,
+   "result": "SCORED",
+   "pre_best_ask": null,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": null,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "Bank of Russia",
+   "event_class": "intl central bank",
+   "release_ms": 1797589800000,
+   "release_source": "CBR scheduled 13:30 Moscow (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 2150,
+   "first_row_utc_ms": 1797584400276,
+   "last_row_utc_ms": 1797593969956,
+   "window_covers_R": true,
+   "cond": "0xf1dc6a96fb0fb3bb0713d65442d66a00c094089d1bc7df81834ca5b897d31b01",
+   "market": "50+ bps decrease",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -5399724,
+   "last_row_rel_ms": 4169955,
+   "pre_row_age_ms": 874206,
+   "result": "SCORED",
+   "pre_best_ask": null,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": null,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "Bank of Russia",
+   "event_class": "intl central bank",
+   "release_ms": 1797589800000,
+   "release_source": "CBR scheduled 13:30 Moscow (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 2150,
+   "first_row_utc_ms": 1797584400276,
+   "last_row_utc_ms": 1797593969956,
+   "window_covers_R": true,
+   "cond": "0x6f0d223fe2037b420870c0e77c7eb2c816472c75c68a73ab7d1320bc929aacb1",
+   "market": "25 bps decrease",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -5399724,
+   "last_row_rel_ms": 4169956,
+   "pre_row_age_ms": 1091064,
+   "result": "SCORED",
+   "pre_best_ask": 0.998,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 2335,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.998,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.998,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.998,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "Bank of Russia",
+   "event_class": "intl central bank",
+   "release_ms": 1797589800000,
+   "release_source": "CBR scheduled 13:30 Moscow (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 2150,
+   "first_row_utc_ms": 1797584400276,
+   "last_row_utc_ms": 1797593969956,
+   "window_covers_R": true,
+   "cond": "0x9764651521eafb42f51cbfa18f5a5b8c382767becb9d2d7b051833e20b0deb12",
+   "market": "No change",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "Yes",
+   "first_row_rel_ms": -5399724,
+   "last_row_rel_ms": 2725017,
+   "pre_row_age_ms": 4927,
+   "result": "SCORED",
+   "pre_best_ask": 0.996,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 2325,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.996,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.996,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.996,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "Bank of Russia",
+   "event_class": "intl central bank",
+   "release_ms": 1797589800000,
+   "release_source": "CBR scheduled 13:30 Moscow (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 2150,
+   "first_row_utc_ms": 1797584400276,
+   "last_row_utc_ms": 1797593969956,
+   "window_covers_R": true,
+   "cond": "0x7088f67a6c4ff12139265fa23b8e7bdbe51fef6ad3a4263dca1d2e3bbe06d462",
+   "market": "25 bps increase",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -5399724,
+   "last_row_rel_ms": 4169956,
+   "pre_row_age_ms": 142728,
+   "result": "SCORED",
+   "pre_best_ask": 0.996,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 2456,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.996,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.996,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.996,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "Bank of Russia",
+   "event_class": "intl central bank",
+   "release_ms": 1797589800000,
+   "release_source": "CBR scheduled 13:30 Moscow (calendar; ms unverified)",
+   "basis": "recv",
+   "n_rows": 2150,
+   "first_row_utc_ms": 1797584400276,
+   "last_row_utc_ms": 1797593969956,
+   "window_covers_R": true,
+   "cond": "0x0823486eefacb2053538c11dbb3df102259e70d02ecbadb4aaad373d07c5d2cc",
+   "market": "50+ bps increase",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -5399724,
+   "last_row_rel_ms": 2725018,
+   "pre_row_age_ms": 253001,
+   "result": "SCORED",
+   "pre_best_ask": null,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": null,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  }
+ ]
+}
