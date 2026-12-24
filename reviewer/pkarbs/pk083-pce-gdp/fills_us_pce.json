@@ -1,0 +1,1207 @@
+[
+ {
+  "market": "Will Core PCE MoM be 0.0% or less in November?",
+  "winner": "No",
+  "100": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "500": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "1000": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  }
+ },
+ {
+  "market": "Will Core PCE MoM be 0.1% in November?",
+  "winner": "No",
+  "100": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "500": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "1000": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  }
+ },
+ {
+  "market": "Will Core PCE MoM be 0.2% in November?",
+  "winner": "Yes",
+  "100": {
+   "shares": 309.7989230769231,
+   "cost": 200.0,
+   "fee": 3.5438175999999997,
+   "pnl": 106.25510547692308,
+   "levels_used": 2,
+   "asks_below_maxp": 3,
+   "depth_limited": false,
+   "levels": [
+    [
+     0.64,
+     136.93,
+     136.93
+    ],
+    [
+     0.65,
+     172.87,
+     199.13
+    ]
+   ]
+  },
+  "500": {
+   "shares": 311.7956923076923,
+   "cost": 200.0,
+   "fee": 3.5846730999999994,
+   "pnl": 108.21101920769232,
+   "levels_used": 3,
+   "asks_below_maxp": 3,
+   "depth_limited": false,
+   "levels": [
+    [
+     0.63,
+     67.73,
+     67.73
+    ],
+    [
+     0.64,
+     131.26,
+     131.26
+    ],
+    [
+     0.65,
+     112.81,
+     176.71
+    ]
+   ]
+  },
+  "1000": {
+   "shares": 311.7956923076923,
+   "cost": 200.0,
+   "fee": 3.5846730999999994,
+   "pnl": 108.21101920769232,
+   "levels_used": 3,
+   "asks_below_maxp": 3,
+   "depth_limited": false,
+   "levels": [
+    [
+     0.63,
+     67.73,
+     67.73
+    ],
+    [
+     0.64,
+     131.26,
+     131.26
+    ],
+    [
+     0.65,
+     112.81,
+     176.71
+    ]
+   ]
+  }
+ },
+ {
+  "market": "Will Core PCE MoM be 0.3% in November?",
+  "winner": "No",
+  "100": {
+   "shares": 313.82390625,
+   "cost": 200.0,
+   "fee": 3.62668995,
+   "pnl": 110.1972163,
+   "levels_used": 2,
+   "asks_below_maxp": 3,
+   "depth_limited": false,
+   "levels": [
+    [
+     0.63,
+     84.73,
+     84.73
+    ],
+    [
+     0.64,
+     229.09,
+     246.153737
+    ]
+   ]
+  },
+  "500": {
+   "shares": 314.34421875,
+   "cost": 200.0,
+   "fee": 3.6371794499999996,
+   "pnl": 110.70703929999998,
+   "levels_used": 2,
+   "asks_below_maxp": 3,
+   "depth_limited": false,
+   "levels": [
+    [
+     0.63,
+     118.03,
+     118.03
+    ],
+    [
+     0.64,
+     196.31,
+     246.153737
+    ]
+   ]
+  },
+  "1000": {
+   "shares": 314.34421875,
+   "cost": 200.0,
+   "fee": 3.6371794499999996,
+   "pnl": 110.70703929999998,
+   "levels_used": 2,
+   "asks_below_maxp": 3,
+   "depth_limited": false,
+   "levels": [
+    [
+     0.63,
+     118.03,
+     118.03
+    ],
+    [
+     0.64,
+     196.31,
+     246.153737
+    ]
+   ]
+  }
+ },
+ {
+  "market": "Will Core PCE MoM be 0.4% in November?",
+  "winner": "No",
+  "100": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "500": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "1000": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  }
+ },
+ {
+  "market": "Will Core PCE MoM be 0.5% in November?",
+  "winner": "No",
+  "100": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "500": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "1000": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  }
+ },
+ {
+  "market": "Will Core PCE MoM be 0.6% or more in November?",
+  "winner": "No",
+  "100": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "500": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "1000": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  }
+ },
+ {
+  "market": "Will Core PCE YoY be 3.0% or less in November?",
+  "winner": "No",
+  "100": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "500": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "1000": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  }
+ },
+ {
+  "market": "Will Core PCE YoY be 3.1% in November?",
+  "winner": "No",
+  "100": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "500": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "1000": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  }
+ },
+ {
+  "market": "Will Core PCE YoY be 3.2% in November?",
+  "winner": "No",
+  "100": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "500": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "1000": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  }
+ },
+ {
+  "market": "Will Core PCE YoY be 3.3% in November?",
+  "winner": "No",
+  "100": {
+   "shares": 129.29000000000002,
+   "cost": 74.20240000000001,
+   "fee": 1.5779528000000003,
+   "pnl": 53.50964720000001,
+   "levels_used": 3,
+   "asks_below_maxp": 3,
+   "depth_limited": true,
+   "levels": [
+    [
+     0.56,
+     89.29,
+     89.29
+    ],
+    [
+     0.6,
+     20.0,
+     20.0
+    ],
+    [
+     0.61,
+     20.0,
+     20.0
+    ]
+   ]
+  },
+  "500": {
+   "shares": 129.29000000000002,
+   "cost": 74.20240000000001,
+   "fee": 1.5779528000000003,
+   "pnl": 53.50964720000001,
+   "levels_used": 3,
+   "asks_below_maxp": 3,
+   "depth_limited": true,
+   "levels": [
+    [
+     0.56,
+     89.29,
+     89.29
+    ],
+    [
+     0.6,
+     20.0,
+     20.0
+    ],
+    [
+     0.61,
+     20.0,
+     20.0
+    ]
+   ]
+  },
+  "1000": {
+   "shares": 129.29000000000002,
+   "cost": 74.20240000000001,
+   "fee": 1.5779528000000003,
+   "pnl": 53.50964720000001,
+   "levels_used": 3,
+   "asks_below_maxp": 3,
+   "depth_limited": true,
+   "levels": [
+    [
+     0.56,
+     89.29,
+     89.29
+    ],
+    [
+     0.6,
+     20.0,
+     20.0
+    ],
+    [
+     0.61,
+     20.0,
+     20.0
+    ]
+   ]
+  }
+ },
+ {
+  "market": "Will Core PCE YoY be 3.4% in November?",
+  "winner": "Yes",
+  "100": {
+   "shares": 268.2,
+   "cost": 134.0302,
+   "fee": 3.3516759000000005,
+   "pnl": 130.81812409999998,
+   "levels_used": 3,
+   "asks_below_maxp": 3,
+   "depth_limited": true,
+   "levels": [
+    [
+     0.49,
+     85.9,
+     85.9
+    ],
+    [
+     0.5,
+     103.38,
+     103.38
+    ],
+    [
+     0.51,
+     78.92,
+     78.92
+    ]
+   ]
+  },
+  "500": {
+   "shares": 268.2,
+   "cost": 134.0302,
+   "fee": 3.3516759000000005,
+   "pnl": 130.81812409999998,
+   "levels_used": 3,
+   "asks_below_maxp": 3,
+   "depth_limited": true,
+   "levels": [
+    [
+     0.49,
+     85.9,
+     85.9
+    ],
+    [
+     0.5,
+     103.38,
+     103.38
+    ],
+    [
+     0.51,
+     78.92,
+     78.92
+    ]
+   ]
+  },
+  "1000": {
+   "shares": 268.2,
+   "cost": 134.0302,
+   "fee": 3.3516759000000005,
+   "pnl": 130.81812409999998,
+   "levels_used": 3,
+   "asks_below_maxp": 3,
+   "depth_limited": true,
+   "levels": [
+    [
+     0.49,
+     85.9,
+     85.9
+    ],
+    [
+     0.5,
+     103.38,
+     103.38
+    ],
+    [
+     0.51,
+     78.92,
+     78.92
+    ]
+   ]
+  }
+ },
+ {
+  "market": "Will Core PCE YoY be 3.5% in November?",
+  "winner": "No",
+  "100": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "500": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "1000": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  }
+ },
+ {
+  "market": "Will Core PCE YoY be 3.6% or more in November?",
+  "winner": "No",
+  "100": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "500": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "1000": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  }
+ },
+ {
+  "market": "Will PCE YoY be 3.5% or less in November?",
+  "winner": "No",
+  "100": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "500": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "1000": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  }
+ },
+ {
+  "market": "Will PCE YoY be 3.6% in November?",
+  "winner": "No",
+  "100": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "500": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "1000": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  }
+ },
+ {
+  "market": "Will PCE YoY be 3.7% in November?",
+  "winner": "No",
+  "100": {
+   "shares": 231.94,
+   "cost": 133.3655,
+   "fee": 2.83372695,
+   "pnl": 95.74077305,
+   "levels_used": 2,
+   "asks_below_maxp": 2,
+   "depth_limited": true,
+   "levels": [
+    [
+     0.57,
+     115.97,
+     115.97
+    ],
+    [
+     0.58,
+     115.97,
+     115.97
+    ]
+   ]
+  },
+  "500": {
+   "shares": 231.94,
+   "cost": 133.3655,
+   "fee": 2.83372695,
+   "pnl": 95.74077305,
+   "levels_used": 2,
+   "asks_below_maxp": 2,
+   "depth_limited": true,
+   "levels": [
+    [
+     0.57,
+     115.97,
+     115.97
+    ],
+    [
+     0.58,
+     115.97,
+     115.97
+    ]
+   ]
+  },
+  "1000": {
+   "shares": 231.94,
+   "cost": 133.3655,
+   "fee": 2.83372695,
+   "pnl": 95.74077305,
+   "levels_used": 2,
+   "asks_below_maxp": 2,
+   "depth_limited": true,
+   "levels": [
+    [
+     0.57,
+     115.97,
+     115.97
+    ],
+    [
+     0.58,
+     115.97,
+     115.97
+    ]
+   ]
+  }
+ },
+ {
+  "market": "Will PCE YoY be 3.8% in November?",
+  "winner": "Yes",
+  "100": {
+   "shares": 40.48,
+   "cost": 13.6241,
+   "fee": 0.39020044500000006,
+   "pnl": 26.465699554999997,
+   "levels_used": 3,
+   "asks_below_maxp": 3,
+   "depth_limited": true,
+   "levels": [
+    [
+     0.1,
+     14.28,
+     14.28
+    ],
+    [
+     0.465,
+     13.1,
+     13.1
+    ],
+    [
+     0.466,
+     13.1,
+     13.1
+    ]
+   ]
+  },
+  "500": {
+   "shares": 40.48,
+   "cost": 13.6241,
+   "fee": 0.39020044500000006,
+   "pnl": 26.465699554999997,
+   "levels_used": 3,
+   "asks_below_maxp": 3,
+   "depth_limited": true,
+   "levels": [
+    [
+     0.1,
+     14.28,
+     14.28
+    ],
+    [
+     0.465,
+     13.1,
+     13.1
+    ],
+    [
+     0.466,
+     13.1,
+     13.1
+    ]
+   ]
+  },
+  "1000": {
+   "shares": 40.48,
+   "cost": 13.6241,
+   "fee": 0.39020044500000006,
+   "pnl": 26.465699554999997,
+   "levels_used": 3,
+   "asks_below_maxp": 3,
+   "depth_limited": true,
+   "levels": [
+    [
+     0.1,
+     14.28,
+     14.28
+    ],
+    [
+     0.465,
+     13.1,
+     13.1
+    ],
+    [
+     0.466,
+     13.1,
+     13.1
+    ]
+   ]
+  }
+ },
+ {
+  "market": "Will PCE YoY be 3.9% in November?",
+  "winner": "No",
+  "100": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "500": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "1000": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  }
+ },
+ {
+  "market": "Will PCE YoY be 4.0% in November?",
+  "winner": "No",
+  "100": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "500": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "1000": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  }
+ },
+ {
+  "market": "Will PCE YoY be 4.1% or more in November?",
+  "winner": "No",
+  "100": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "500": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "1000": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  }
+ },
+ {
+  "market": "Will PCE MoM be 0.0% or less in November?",
+  "winner": "No",
+  "100": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "500": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "1000": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  }
+ },
+ {
+  "market": "Will PCE MoM be 0.1% in November?",
+  "winner": "Yes",
+  "100": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "500": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "1000": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  }
+ },
+ {
+  "market": "Will PCE MoM be 0.2% in November?",
+  "winner": "No",
+  "100": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "500": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "1000": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  }
+ },
+ {
+  "market": "Will PCE MoM be 0.3% in November?",
+  "winner": "No",
+  "100": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "500": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "1000": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  }
+ },
+ {
+  "market": "Will PCE MoM be 0.4% in November?",
+  "winner": "No",
+  "100": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "500": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "1000": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  }
+ },
+ {
+  "market": "Will PCE MoM be 0.5% in November?",
+  "winner": "No",
+  "100": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "500": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "1000": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  }
+ },
+ {
+  "market": "Will PCE MoM be 0.6% or more in November?",
+  "winner": "No",
+  "100": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "500": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  },
+  "1000": {
+   "shares": 0.0,
+   "cost": 0.0,
+   "fee": 0.0,
+   "pnl": 0.0,
+   "levels_used": 0,
+   "asks_below_maxp": 0,
+   "depth_limited": true,
+   "levels": []
+  }
+ }
+]
