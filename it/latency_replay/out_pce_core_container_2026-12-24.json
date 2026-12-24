@@ -1,0 +1,37 @@
+{
+ "n_rows": 1686300,
+ "n_triggers": 800,
+ "ready_us": {
+  "n": 800,
+  "median": 7.4079999999999995,
+  "p95": 31.748,
+  "max": 123.648
+ },
+ "parse_us": {
+  "n": 800,
+  "median": 3.3155,
+  "p95": 5.207,
+  "max": 31.549
+ },
+ "build_us": {
+  "n": 800,
+  "median": 2.1605,
+  "p95": 17.341,
+  "max": 36.09
+ },
+ "sign_us": {
+  "n": 800,
+  "median": 0.0,
+  "p95": 0.0,
+  "max": 0.0
+ },
+ "feed_lag_ms": {
+  "n": 800,
+  "median": 50.0,
+  "p95": 123,
+  "max": 123
+ },
+ "repeat": 50,
+ "host": "vm",
+ "distinct_triggers_per_replay": 16
+}
