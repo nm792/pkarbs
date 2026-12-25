@@ -1,0 +1,2105 @@
+{
+ "params": {
+  "lats": [
+   100,
+   500,
+   1000
+  ],
+  "maxp": 0.95,
+  "fee": 0.05,
+  "order": 200.0,
+  "exits_ms": [
+   10000,
+   60000
+  ],
+  "basis": "recv"
+ },
+ "ack_ms_prior": {
+  "median": 206,
+  "p90": 1281,
+  "n": 30,
+  "note": "21-22 Oct 2026, not at a release"
+ },
+ "total": {
+  "releases_in_spec": 12,
+  "releases_scored": 8,
+  "releases_paying": 5,
+  "markets": 93,
+  "markets_scored": 78,
+  "markets_paying": 19,
+  "pnl": {
+   "100": 1554.3909817692245,
+   "500": 1578.0006219999939,
+   "1000": 1018.2104144777717
+  },
+  "pnl_not_depth_limited": {
+   "100": 397.1491743642246,
+   "500": 399.61491109499383,
+   "1000": 399.40158887277164
+  },
+  "cost": {
+   "100": 1920.9016,
+   "500": 2008.2026,
+   "1000": 1901.6804
+  },
+  "fee": {
+   "100": 33.897549145,
+   "500": 34.803990645,
+   "1000": 30.434175945
+  }
+ },
+ "events": {
+  "US PCE and core PCE (Oct)": {
+   "class": "US macro",
+   "markets": 14,
+   "scored": 14,
+   "paying": 3,
+   "not_scored": {},
+   "pnl": {
+    "100": 89.94780065000002,
+    "500": 89.94780065000002,
+    "1000": 89.94780065000002
+   },
+   "pnl_not_depth_limited": {
+    "100": 0.0,
+    "500": 0.0,
+    "1000": 0.0
+   },
+   "stale_gone_ms": [
+    6441,
+    4848,
+    6619
+   ]
+  },
+  "US jobs report (Nov)": {
+   "class": "US macro",
+   "markets": 16,
+   "scored": 16,
+   "paying": 6,
+   "not_scored": {},
+   "pnl": {
+    "100": 99.95702019444445,
+    "500": 121.10092369444445,
+    "1000": 113.32146277222225
+   },
+   "pnl_not_depth_limited": {
+    "100": 21.435544444444428,
+    "500": 21.435544444444428,
+    "1000": 21.22222222222223
+   },
+   "stale_gone_ms": [
+    2784,
+    3564,
+    3755,
+    1959,
+    2265,
+    2191
+   ]
+  },
+  "Canada CPI": {
+   "class": "intl macro",
+   "markets": 1,
+   "scored": 0,
+   "paying": 0,
+   "not_scored": {
+    "NO ROWS": 1
+   },
+   "pnl": {
+    "100": 0.0,
+    "500": 0.0,
+    "1000": 0.0
+   },
+   "pnl_not_depth_limited": {
+    "100": 0.0,
+    "500": 0.0,
+    "1000": 0.0
+   },
+   "stale_gone_ms": []
+  },
+  "Korea unemployment": {
+   "class": "intl macro",
+   "markets": 3,
+   "scored": 0,
+   "paying": 0,
+   "not_scored": {
+    "NOT COVERED": 3
+   },
+   "pnl": {
+    "100": 0.0,
+    "500": 0.0,
+    "1000": 0.0
+   },
+   "pnl_not_depth_limited": {
+    "100": 0.0,
+    "500": 0.0,
+    "1000": 0.0
+   },
+   "stale_gone_ms": []
+  },
+  "UK CPI": {
+   "class": "intl macro",
+   "markets": 4,
+   "scored": 4,
+   "paying": 2,
+   "not_scored": {},
+   "pnl": {
+    "100": 289.4888486428571,
+    "500": 289.4888486428571,
+    "1000": 289.4888486428571
+   },
+   "pnl_not_depth_limited": {
+    "100": 159.2613081428571,
+    "500": 159.2613081428571,
+    "1000": 159.2613081428571
+   },
+   "stale_gone_ms": [
+    1495,
+    1603
+   ]
+  },
+  "Bank of England": {
+   "class": "intl central bank",
+   "markets": 5,
+   "scored": 5,
+   "paying": 2,
+   "not_scored": {},
+   "pnl": {
+    "100": 552.0107466,
+    "500": 552.0107466,
+    "1000": 0.0
+   },
+   "pnl_not_depth_limited": {
+    "100": 0.0,
+    "500": 0.0,
+    "1000": 0.0
+   },
+   "stale_gone_ms": [
+    942,
+    930
+   ]
+  },
+  "ECB": {
+   "class": "intl central bank",
+   "markets": 5,
+   "scored": 0,
+   "paying": 0,
+   "not_scored": {
+    "NOT COVERED": 5
+   },
+   "pnl": {
+    "100": 0.0,
+    "500": 0.0,
+    "1000": 0.0
+   },
+   "pnl_not_depth_limited": {
+    "100": 0.0,
+    "500": 0.0,
+    "1000": 0.0
+   },
+   "stale_gone_ms": []
+  },
+  "Bank of Mexico": {
+   "class": "intl central bank",
+   "markets": 5,
+   "scored": 5,
+   "paying": 0,
+   "not_scored": {},
+   "pnl": {
+    "100": 0.0,
+    "500": 0.0,
+    "1000": 0.0
+   },
+   "pnl_not_depth_limited": {
+    "100": 0.0,
+    "500": 0.0,
+    "1000": 0.0
+   },
+   "stale_gone_ms": []
+  },
+  "Micron EPS beat": {
+   "class": "KPI EPS-beat",
+   "markets": 1,
+   "scored": 1,
+   "paying": 0,
+   "not_scored": {},
+   "pnl": {
+    "100": 0.0,
+    "500": 0.0,
+    "1000": 0.0
+   },
+   "pnl_not_depth_limited": {
+    "100": 0.0,
+    "500": 0.0,
+    "1000": 0.0
+   },
+   "stale_gone_ms": []
+  },
+  "Bank of Russia": {
+   "class": "intl central bank",
+   "markets": 5,
+   "scored": 5,
+   "paying": 0,
+   "not_scored": {},
+   "pnl": {
+    "100": 0.0,
+    "500": 0.0,
+    "1000": 0.0
+   },
+   "pnl_not_depth_limited": {
+    "100": 0.0,
+    "500": 0.0,
+    "1000": 0.0
+   },
+   "stale_gone_ms": []
+  },
+  "US PCE and core PCE (Nov)": {
+   "class": "US macro",
+   "markets": 28,
+   "scored": 28,
+   "paying": 6,
+   "not_scored": {},
+   "pnl": {
+    "100": 522.986565681923,
+    "500": 525.4523024126923,
+    "1000": 525.4523024126923
+   },
+   "pnl_not_depth_limited": {
+    "100": 216.45232177692307,
+    "500": 218.9180585076923,
+    "1000": 218.9180585076923
+   },
+   "stale_gone_ms": [
+    8857,
+    8857,
+    8791,
+    8791,
+    8694,
+    8727
+   ]
+  },
+  "Canada GDP (Oct) m/m": {
+   "class": "intl macro",
+   "markets": 6,
+   "scored": 0,
+   "paying": 0,
+   "not_scored": {
+    "INVALID": 6
+   },
+   "pnl": {
+    "100": 0.0,
+    "500": 0.0,
+    "1000": 0.0
+   },
+   "pnl_not_depth_limited": {
+    "100": 0.0,
+    "500": 0.0,
+    "1000": 0.0
+   },
+   "stale_gone_ms": [],
+   "invalid_reason": "RECORDING GAP: rows end 13:00:00Z; books unresolved at the last row (0.2 to 0.3% bid 0.52 / ask 0.59) and the print (+0.2%, StatCan 23 Dec 2026) came after it; the 2 rows the scorer marks SCORED are unresolved near-zero Yes tokens, not print winners"
+  }
+ },
+ "fills": [
+  {
+   "event": "US PCE and core PCE (Oct)",
+   "class": "US macro",
+   "market": "Will Core PCE MoM be 0.3% in October?",
+   "winner": "Yes",
+   "pre_best_ask": 0.91,
+   "pre_row_age_ms": 1173,
+   "stale_gone_ms": 6441,
+   "budget_ms": {
+    "at_ack_median": 6235,
+    "at_ack_p90": 5160
+   },
+   "lat": {
+    "100": {
+     "shares": 29.02,
+     "avg": 0.9175809786354239,
+     "cost": 26.6282,
+     "fee": 0.10970689999999997,
+     "pnl": 2.2820931,
+     "pnl_exit_10s": -10.312257599999999,
+     "unsold_10s": 0.0,
+     "levels_used": 2,
+     "levels_below_maxp": 2,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.91,
+       7.02,
+       7.02
+      ],
+      [
+       0.92,
+       22.0,
+       22.0
+      ]
+     ]
+    },
+    "500": {
+     "shares": 29.02,
+     "avg": 0.9175809786354239,
+     "cost": 26.6282,
+     "fee": 0.10970689999999997,
+     "pnl": 2.2820931,
+     "pnl_exit_10s": -10.312257599999999,
+     "unsold_10s": 0.0,
+     "levels_used": 2,
+     "levels_below_maxp": 2,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.91,
+       7.02,
+       7.02
+      ],
+      [
+       0.92,
+       22.0,
+       22.0
+      ]
+     ]
+    },
+    "1000": {
+     "shares": 29.02,
+     "avg": 0.9175809786354239,
+     "cost": 26.6282,
+     "fee": 0.10970689999999997,
+     "pnl": 2.2820931,
+     "pnl_exit_10s": -10.312257599999999,
+     "unsold_10s": 0.0,
+     "levels_used": 2,
+     "levels_below_maxp": 2,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.91,
+       7.02,
+       7.02
+      ],
+      [
+       0.92,
+       22.0,
+       22.0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Oct)",
+   "class": "US macro",
+   "market": "Will Core PCE YoY be 3.2% in October?",
+   "winner": "No",
+   "pre_best_ask": 0.74,
+   "pre_row_age_ms": 11445,
+   "stale_gone_ms": 4848,
+   "budget_ms": {
+    "at_ack_median": 4642,
+    "at_ack_p90": 3567
+   },
+   "lat": {
+    "100": {
+     "shares": 79.99000000000001,
+     "avg": 0.7874946868358543,
+     "cost": 62.991699999999994,
+     "fee": 0.6620294500000001,
+     "pnl": 16.336270550000016,
+     "pnl_exit_10s": -54.26705,
+     "unsold_10s": 41.99000000000001,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.74,
+       20.0,
+       20.0
+      ],
+      [
+       0.75,
+       20.0,
+       20.0
+      ],
+      [
+       0.83,
+       39.99,
+       39.99
+      ]
+     ]
+    },
+    "500": {
+     "shares": 79.99000000000001,
+     "avg": 0.7874946868358543,
+     "cost": 62.991699999999994,
+     "fee": 0.6620294500000001,
+     "pnl": 16.336270550000016,
+     "pnl_exit_10s": -54.26705,
+     "unsold_10s": 41.99000000000001,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.74,
+       20.0,
+       20.0
+      ],
+      [
+       0.75,
+       20.0,
+       20.0
+      ],
+      [
+       0.83,
+       39.99,
+       39.99
+      ]
+     ]
+    },
+    "1000": {
+     "shares": 79.99000000000001,
+     "avg": 0.7874946868358543,
+     "cost": 62.991699999999994,
+     "fee": 0.6620294500000001,
+     "pnl": 16.336270550000016,
+     "pnl_exit_10s": -54.26705,
+     "unsold_10s": 41.99000000000001,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.74,
+       20.0,
+       20.0
+      ],
+      [
+       0.75,
+       20.0,
+       20.0
+      ],
+      [
+       0.83,
+       39.99,
+       39.99
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Oct)",
+   "class": "US macro",
+   "market": "Will Core PCE YoY be 3.3% in October?",
+   "winner": "Yes",
+   "pre_best_ask": 0.35,
+   "pre_row_age_ms": 15277,
+   "stale_gone_ms": 6619,
+   "budget_ms": {
+    "at_ack_median": 6413,
+    "at_ack_p90": 5338
+   },
+   "lat": {
+    "100": {
+     "shares": 113.82000000000001,
+     "avg": 0.36177297487260585,
+     "cost": 41.177,
+     "fee": 1.3135629999999998,
+     "pnl": 71.329437,
+     "pnl_exit_10s": -18.8763414,
+     "unsold_10s": 62.10000000000001,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.35,
+       36.77,
+       36.77
+      ],
+      [
+       0.36,
+       20.1,
+       20.1
+      ],
+      [
+       0.37,
+       56.95,
+       56.95
+      ]
+     ]
+    },
+    "500": {
+     "shares": 113.82000000000001,
+     "avg": 0.36177297487260585,
+     "cost": 41.177,
+     "fee": 1.3135629999999998,
+     "pnl": 71.329437,
+     "pnl_exit_10s": -18.8763414,
+     "unsold_10s": 62.10000000000001,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.35,
+       36.77,
+       36.77
+      ],
+      [
+       0.36,
+       20.1,
+       20.1
+      ],
+      [
+       0.37,
+       56.95,
+       56.95
+      ]
+     ]
+    },
+    "1000": {
+     "shares": 113.82000000000001,
+     "avg": 0.36177297487260585,
+     "cost": 41.177,
+     "fee": 1.3135629999999998,
+     "pnl": 71.329437,
+     "pnl_exit_10s": -18.8763414,
+     "unsold_10s": 62.10000000000001,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.35,
+       36.77,
+       36.77
+      ],
+      [
+       0.36,
+       20.1,
+       20.1
+      ],
+      [
+       0.37,
+       56.95,
+       56.95
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "event": "US jobs report (Nov)",
+   "class": "US macro",
+   "market": "Will the November 2026 unemployment rate be 4.0%?",
+   "winner": "Yes",
+   "pre_best_ask": 0.7,
+   "pre_row_age_ms": 259,
+   "stale_gone_ms": 2784,
+   "budget_ms": {
+    "at_ack_median": 2578,
+    "at_ack_p90": 1503
+   },
+   "lat": {
+    "100": {
+     "shares": 110.0,
+     "avg": 0.7661818181818182,
+     "cost": 84.28,
+     "fee": 0.9441999999999999,
+     "pnl": 24.7758,
+     "pnl_exit_10s": 24.56555,
+     "unsold_10s": 0.0,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.7,
+       30.0,
+       30.0
+      ],
+      [
+       0.71,
+       44.0,
+       44.0
+      ],
+      [
+       0.89,
+       36.0,
+       36.0
+      ]
+     ]
+    },
+    "500": {
+     "shares": 192.0,
+     "avg": 0.7816666666666666,
+     "cost": 150.07999999999998,
+     "fee": 1.5684400000000003,
+     "pnl": 40.35156000000001,
+     "pnl_exit_10s": 39.90495999999999,
+     "unsold_10s": 0.0,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.7,
+       70.0,
+       70.0
+      ],
+      [
+       0.74,
+       50.0,
+       50.0
+      ],
+      [
+       0.89,
+       72.0,
+       72.0
+      ]
+     ]
+    },
+    "1000": {
+     "shares": 119.0,
+     "avg": 0.8101680672268907,
+     "cost": 96.41,
+     "fee": 0.856955,
+     "pnl": 21.733045000000004,
+     "pnl_exit_10s": 21.34109500000001,
+     "unsold_10s": 0.0,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.68,
+       10.0,
+       10.0
+      ],
+      [
+       0.69,
+       37.0,
+       37.0
+      ],
+      [
+       0.89,
+       72.0,
+       72.0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "event": "US jobs report (Nov)",
+   "class": "US macro",
+   "market": "Will the November 2026 unemployment rate be 4.1%?",
+   "winner": "No",
+   "pre_best_ask": 0.89,
+   "pre_row_age_ms": 182,
+   "stale_gone_ms": 3564,
+   "budget_ms": {
+    "at_ack_median": 3358,
+    "at_ack_p90": 2283
+   },
+   "lat": {
+    "100": {
+     "shares": 222.44444444444443,
+     "avg": 0.8991008991008992,
+     "cost": 200.0,
+     "fee": 1.0089,
+     "pnl": 21.435544444444428,
+     "pnl_exit_10s": 20.10988999999998,
+     "unsold_10s": 0.0,
+     "levels_used": 2,
+     "levels_below_maxp": 3,
+     "depth_limited": false,
+     "levels": [
+      [
+       0.89,
+       20.0,
+       20.0
+      ],
+      [
+       0.9,
+       202.44,
+       241.97
+      ]
+     ]
+    },
+    "500": {
+     "shares": 222.44444444444443,
+     "avg": 0.8991008991008992,
+     "cost": 200.0,
+     "fee": 1.0089,
+     "pnl": 21.435544444444428,
+     "pnl_exit_10s": 20.10988999999998,
+     "unsold_10s": 0.0,
+     "levels_used": 2,
+     "levels_below_maxp": 3,
+     "depth_limited": false,
+     "levels": [
+      [
+       0.89,
+       20.0,
+       20.0
+      ],
+      [
+       0.9,
+       202.44,
+       241.97
+      ]
+     ]
+    },
+    "1000": {
+     "shares": 222.22222222222223,
+     "avg": 0.9,
+     "cost": 200.0,
+     "fee": 1.0,
+     "pnl": 21.22222222222223,
+     "pnl_exit_10s": 19.889999999999986,
+     "unsold_10s": 0.0,
+     "levels_used": 1,
+     "levels_below_maxp": 2,
+     "depth_limited": false,
+     "levels": [
+      [
+       0.9,
+       222.22,
+       435.13
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "event": "US jobs report (Nov)",
+   "class": "US macro",
+   "market": "Will the November 2026 unemployment rate be 4.2%?",
+   "winner": "No",
+   "pre_best_ask": 0.7,
+   "pre_row_age_ms": 376,
+   "stale_gone_ms": 3755,
+   "budget_ms": {
+    "at_ack_median": 3549,
+    "at_ack_p90": 2474
+   },
+   "lat": {
+    "100": {
+     "shares": 50.739999999999995,
+     "avg": 0.8725541978715019,
+     "cost": 44.2734,
+     "fee": 0.2635303,
+     "pnl": 6.203069699999992,
+     "pnl_exit_10s": 5.934083699999995,
+     "unsold_10s": 0.0,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.7,
+       10.0,
+       10.0
+      ],
+      [
+       0.91,
+       20.74,
+       20.74
+      ],
+      [
+       0.92,
+       20.0,
+       20.0
+      ]
+     ]
+    },
+    "500": {
+     "shares": 50.739999999999995,
+     "avg": 0.8725541978715019,
+     "cost": 44.2734,
+     "fee": 0.2635303,
+     "pnl": 6.203069699999992,
+     "pnl_exit_10s": 5.934083699999995,
+     "unsold_10s": 0.0,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.7,
+       10.0,
+       10.0
+      ],
+      [
+       0.91,
+       20.74,
+       20.74
+      ],
+      [
+       0.92,
+       20.0,
+       20.0
+      ]
+     ]
+    },
+    "1000": {
+     "shares": 50.739999999999995,
+     "avg": 0.8725541978715019,
+     "cost": 44.2734,
+     "fee": 0.2635303,
+     "pnl": 6.203069699999992,
+     "pnl_exit_10s": 5.934083699999995,
+     "unsold_10s": 0.0,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.7,
+       10.0,
+       10.0
+      ],
+      [
+       0.91,
+       20.74,
+       20.74
+      ],
+      [
+       0.92,
+       20.0,
+       20.0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "event": "US jobs report (Nov)",
+   "class": "US macro",
+   "market": "Will the US add less than 25k jobs in November?",
+   "winner": "Yes",
+   "pre_best_ask": 0.76,
+   "pre_row_age_ms": 1236,
+   "stale_gone_ms": 1959,
+   "budget_ms": {
+    "at_ack_median": 1753,
+    "at_ack_p90": 678
+   },
+   "lat": {
+    "100": {
+     "shares": 75.0,
+     "avg": 0.7826666666666667,
+     "cost": 58.7,
+     "fee": 0.6374500000000001,
+     "pnl": 15.662549999999998,
+     "pnl_exit_10s": 15.512874999999994,
+     "unsold_10s": 0.0,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.76,
+       5.0,
+       5.0
+      ],
+      [
+       0.77,
+       20.0,
+       20.0
+      ],
+      [
+       0.79,
+       50.0,
+       50.0
+      ]
+     ]
+    },
+    "500": {
+     "shares": 110.0,
+     "avg": 0.79,
+     "cost": 86.9,
+     "fee": 0.91185,
+     "pnl": 22.188149999999993,
+     "pnl_exit_10s": 21.945549999999997,
+     "unsold_10s": 0.0,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.77,
+       20.0,
+       20.0
+      ],
+      [
+       0.79,
+       50.0,
+       50.0
+      ],
+      [
+       0.8,
+       40.0,
+       40.0
+      ]
+     ]
+    },
+    "1000": {
+     "shares": 130.0,
+     "avg": 0.7684615384615385,
+     "cost": 99.9,
+     "fee": 1.1543500000000002,
+     "pnl": 28.945649999999993,
+     "pnl_exit_10s": 28.735649999999993,
+     "unsold_10s": 0.0,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.75,
+       60.0,
+       60.0
+      ],
+      [
+       0.77,
+       20.0,
+       20.0
+      ],
+      [
+       0.79,
+       50.0,
+       50.0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "event": "US jobs report (Nov)",
+   "class": "US macro",
+   "market": "Will the US add between 75k and 100k jobs in November?",
+   "winner": "No",
+   "pre_best_ask": 0.84,
+   "pre_row_age_ms": 340,
+   "stale_gone_ms": 2265,
+   "budget_ms": {
+    "at_ack_median": 2059,
+    "at_ack_p90": 984
+   },
+   "lat": {
+    "100": {
+     "shares": 198.68,
+     "avg": 0.8495163076303602,
+     "cost": 168.78189999999998,
+     "fee": 1.2699004500000002,
+     "pnl": 28.628199550000026,
+     "pnl_exit_10s": 27.812953400000026,
+     "unsold_10s": 0.0,
+     "levels_used": 2,
+     "levels_below_maxp": 2,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.84,
+       9.61,
+       9.61
+      ],
+      [
+       0.85,
+       189.07,
+       189.07
+      ]
+     ]
+    },
+    "500": {
+     "shares": 198.68,
+     "avg": 0.8495163076303602,
+     "cost": 168.78189999999998,
+     "fee": 1.2699004500000002,
+     "pnl": 28.628199550000026,
+     "pnl_exit_10s": 27.812953400000026,
+     "unsold_10s": 0.0,
+     "levels_used": 2,
+     "levels_below_maxp": 2,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.84,
+       9.61,
+       9.61
+      ],
+      [
+       0.85,
+       189.07,
+       189.07
+      ]
+     ]
+    },
+    "1000": {
+     "shares": 198.68,
+     "avg": 0.8495163076303602,
+     "cost": 168.78189999999998,
+     "fee": 1.2699004500000002,
+     "pnl": 28.628199550000026,
+     "pnl_exit_10s": 27.812953400000026,
+     "unsold_10s": 0.0,
+     "levels_used": 2,
+     "levels_below_maxp": 2,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.84,
+       9.61,
+       9.61
+      ],
+      [
+       0.85,
+       189.07,
+       189.07
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "event": "US jobs report (Nov)",
+   "class": "US macro",
+   "market": "Will the US add at least 150k jobs in November?",
+   "winner": "No",
+   "pre_best_ask": 0.87,
+   "pre_row_age_ms": 27,
+   "stale_gone_ms": 2191,
+   "budget_ms": {
+    "at_ack_median": 1985,
+    "at_ack_p90": 910
+   },
+   "lat": {
+    "100": {
+     "shares": 27.7,
+     "avg": 0.8772202166064982,
+     "cost": 24.299,
+     "fee": 0.1491435,
+     "pnl": 3.2518564999999997,
+     "pnl_exit_10s": 3.1102884999999993,
+     "unsold_10s": 0.0,
+     "levels_used": 2,
+     "levels_below_maxp": 2,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.87,
+       7.7,
+       7.7
+      ],
+      [
+       0.88,
+       20.0,
+       20.0
+      ]
+     ]
+    },
+    "500": {
+     "shares": 20.0,
+     "avg": 0.8800000000000001,
+     "cost": 17.6,
+     "fee": 0.1056,
+     "pnl": 2.2943999999999987,
+     "pnl_exit_10s": 2.190100000000001,
+     "unsold_10s": 0.0,
+     "levels_used": 1,
+     "levels_below_maxp": 1,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.88,
+       20.0,
+       20.0
+      ]
+     ]
+    },
+    "1000": {
+     "shares": 54.54,
+     "avg": 0.8736670333700036,
+     "cost": 47.6498,
+     "fee": 0.3009237,
+     "pnl": 6.5892763,
+     "pnl_exit_10s": 6.317802700000001,
+     "unsold_10s": 0.0,
+     "levels_used": 2,
+     "levels_below_maxp": 2,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.87,
+       34.54,
+       34.54
+      ],
+      [
+       0.88,
+       20.0,
+       20.0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "event": "UK CPI",
+   "class": "intl macro",
+   "market": "Will UK annual inflation be between 3.5% and 3.6% in November?",
+   "winner": "Yes",
+   "pre_best_ask": 0.54,
+   "pre_row_age_ms": 458,
+   "stale_gone_ms": 1495,
+   "budget_ms": {
+    "at_ack_median": 1289,
+    "at_ack_p90": 214
+   },
+   "lat": {
+    "100": {
+     "shares": 363.7628571428571,
+     "avg": 0.5498087451008115,
+     "cost": 200.0,
+     "fee": 4.501549,
+     "pnl": 159.2613081428571,
+     "pnl_exit_10s": -185.02295,
+     "unsold_10s": 303.7628571428571,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": false,
+     "levels": [
+      [
+       0.54,
+       39.9,
+       39.9
+      ],
+      [
+       0.55,
+       290.92,
+       290.92
+      ],
+      [
+       0.56,
+       32.94,
+       146.0
+      ]
+     ]
+    },
+    "500": {
+     "shares": 363.7628571428571,
+     "avg": 0.5498087451008115,
+     "cost": 200.0,
+     "fee": 4.501549,
+     "pnl": 159.2613081428571,
+     "pnl_exit_10s": -185.02295,
+     "unsold_10s": 303.7628571428571,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": false,
+     "levels": [
+      [
+       0.54,
+       39.9,
+       39.9
+      ],
+      [
+       0.55,
+       290.92,
+       290.92
+      ],
+      [
+       0.56,
+       32.94,
+       146.0
+      ]
+     ]
+    },
+    "1000": {
+     "shares": 363.7628571428571,
+     "avg": 0.5498087451008115,
+     "cost": 200.0,
+     "fee": 4.501549,
+     "pnl": 159.2613081428571,
+     "pnl_exit_10s": -185.02295,
+     "unsold_10s": 303.7628571428571,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": false,
+     "levels": [
+      [
+       0.54,
+       39.9,
+       39.9
+      ],
+      [
+       0.55,
+       290.92,
+       290.92
+      ],
+      [
+       0.56,
+       32.94,
+       146.0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "event": "UK CPI",
+   "class": "intl macro",
+   "market": "Will UK annual inflation be between 3.7% and 3.8% in November?",
+   "winner": "No",
+   "pre_best_ask": 0.53,
+   "pre_row_age_ms": 3103,
+   "stale_gone_ms": 1603,
+   "budget_ms": {
+    "at_ack_median": 1397,
+    "at_ack_p90": 322
+   },
+   "lat": {
+    "100": {
+     "shares": 292.5,
+     "avg": 0.542380170940171,
+     "cost": 158.64620000000002,
+     "fee": 3.6262594999999997,
+     "pnl": 130.22754049999998,
+     "pnl_exit_10s": -148.07500330000002,
+     "unsold_10s": 273.8,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.53,
+       49.06,
+       49.06
+      ],
+      [
+       0.54,
+       223.66,
+       223.66
+      ],
+      [
+       0.6,
+       19.78,
+       19.78
+      ]
+     ]
+    },
+    "500": {
+     "shares": 292.5,
+     "avg": 0.542380170940171,
+     "cost": 158.64620000000002,
+     "fee": 3.6262594999999997,
+     "pnl": 130.22754049999998,
+     "pnl_exit_10s": -148.07500330000002,
+     "unsold_10s": 273.8,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.53,
+       49.06,
+       49.06
+      ],
+      [
+       0.54,
+       223.66,
+       223.66
+      ],
+      [
+       0.6,
+       19.78,
+       19.78
+      ]
+     ]
+    },
+    "1000": {
+     "shares": 292.5,
+     "avg": 0.542380170940171,
+     "cost": 158.64620000000002,
+     "fee": 3.6262594999999997,
+     "pnl": 130.22754049999998,
+     "pnl_exit_10s": -148.07500330000002,
+     "unsold_10s": 273.8,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.53,
+       49.06,
+       49.06
+      ],
+      [
+       0.54,
+       223.66,
+       223.66
+      ],
+      [
+       0.6,
+       19.78,
+       19.78
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "event": "Bank of England",
+   "class": "intl central bank",
+   "market": "No change in Bank of England\u2019s interest rates after December 2026 meeting?",
+   "winner": "Yes",
+   "pre_best_ask": 0.138,
+   "pre_row_age_ms": 3563,
+   "stale_gone_ms": 942,
+   "budget_ms": {
+    "at_ack_median": 736,
+    "at_ack_p90": -339
+   },
+   "lat": {
+    "100": {
+     "shares": 547.0,
+     "avg": 0.14900731261425962,
+     "cost": 81.507,
+     "fee": 3.4661791500000003,
+     "pnl": 462.02682085,
+     "pnl_exit_10s": -50.780381832,
+     "unsold_10s": 441.15999999999997,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.138,
+       200.0,
+       200.0
+      ],
+      [
+       0.155,
+       225.0,
+       225.0
+      ],
+      [
+       0.156,
+       122.0,
+       122.0
+      ]
+     ]
+    },
+    "500": {
+     "shares": 547.0,
+     "avg": 0.14900731261425962,
+     "cost": 81.507,
+     "fee": 3.4661791500000003,
+     "pnl": 462.02682085,
+     "pnl_exit_10s": -50.780381832,
+     "unsold_10s": 441.15999999999997,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.138,
+       200.0,
+       200.0
+      ],
+      [
+       0.155,
+       225.0,
+       225.0
+      ],
+      [
+       0.156,
+       122.0,
+       122.0
+      ]
+     ]
+    },
+    "1000": {
+     "shares": 0.0,
+     "avg": null,
+     "cost": 0.0,
+     "fee": 0.0,
+     "pnl": 0.0,
+     "pnl_exit_10s": 0.0,
+     "unsold_10s": 0.0,
+     "levels_used": 0,
+     "levels_below_maxp": 0,
+     "depth_limited": true,
+     "levels": []
+    }
+   }
+  },
+  {
+   "event": "Bank of England",
+   "class": "intl central bank",
+   "market": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+   "winner": "No",
+   "pre_best_ask": 0.136,
+   "pre_row_age_ms": 3566,
+   "stale_gone_ms": 930,
+   "budget_ms": {
+    "at_ack_median": 724,
+    "at_ack_p90": -351
+   },
+   "lat": {
+    "100": {
+     "shares": 105.0,
+     "avg": 0.1370952380952381,
+     "cost": 14.395,
+     "fee": 0.6210742500000002,
+     "pnl": 89.98392575,
+     "pnl_exit_10s": 89.39129724600001,
+     "unsold_10s": 0.0,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.136,
+       10.0,
+       10.0
+      ],
+      [
+       0.137,
+       75.0,
+       75.0
+      ],
+      [
+       0.138,
+       20.0,
+       20.0
+      ]
+     ]
+    },
+    "500": {
+     "shares": 105.0,
+     "avg": 0.1370952380952381,
+     "cost": 14.395,
+     "fee": 0.6210742500000002,
+     "pnl": 89.98392575,
+     "pnl_exit_10s": 89.39129724600001,
+     "unsold_10s": 0.0,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.136,
+       10.0,
+       10.0
+      ],
+      [
+       0.137,
+       75.0,
+       75.0
+      ],
+      [
+       0.138,
+       20.0,
+       20.0
+      ]
+     ]
+    },
+    "1000": {
+     "shares": 0.0,
+     "avg": null,
+     "cost": 0.0,
+     "fee": 0.0,
+     "pnl": 0.0,
+     "pnl_exit_10s": 0.0,
+     "unsold_10s": 0.0,
+     "levels_used": 0,
+     "levels_below_maxp": 0,
+     "depth_limited": true,
+     "levels": []
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "class": "US macro",
+   "market": "Will Core PCE MoM be 0.2% in November?",
+   "winner": "Yes",
+   "pre_best_ask": 0.64,
+   "pre_row_age_ms": 5750,
+   "stale_gone_ms": 8857,
+   "budget_ms": {
+    "at_ack_median": 8651,
+    "at_ack_p90": 7576
+   },
+   "lat": {
+    "100": {
+     "shares": 309.7989230769231,
+     "avg": 0.645580036281598,
+     "cost": 200.0,
+     "fee": 3.5438175999999997,
+     "pnl": 106.25510547692308,
+     "pnl_exit_10s": 106.54758337923073,
+     "unsold_10s": 0.0,
+     "levels_used": 2,
+     "levels_below_maxp": 3,
+     "depth_limited": false,
+     "levels": [
+      [
+       0.64,
+       136.93,
+       136.93
+      ],
+      [
+       0.65,
+       172.87,
+       199.13
+      ]
+     ]
+    },
+    "500": {
+     "shares": 311.7956923076923,
+     "avg": 0.6414456804061042,
+     "cost": 200.0,
+     "fee": 3.5846730999999994,
+     "pnl": 108.21101920769232,
+     "pnl_exit_10s": 108.52339651692307,
+     "unsold_10s": 0.0,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": false,
+     "levels": [
+      [
+       0.63,
+       67.73,
+       67.73
+      ],
+      [
+       0.64,
+       131.26,
+       131.26
+      ],
+      [
+       0.65,
+       112.81,
+       176.71
+      ]
+     ]
+    },
+    "1000": {
+     "shares": 311.7956923076923,
+     "avg": 0.6414456804061042,
+     "cost": 200.0,
+     "fee": 3.5846730999999994,
+     "pnl": 108.21101920769232,
+     "pnl_exit_10s": 108.52339651692307,
+     "unsold_10s": 0.0,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": false,
+     "levels": [
+      [
+       0.63,
+       67.73,
+       67.73
+      ],
+      [
+       0.64,
+       131.26,
+       131.26
+      ],
+      [
+       0.65,
+       112.81,
+       176.71
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "class": "US macro",
+   "market": "Will Core PCE MoM be 0.3% in November?",
+   "winner": "No",
+   "pre_best_ask": 0.63,
+   "pre_row_age_ms": 5336,
+   "stale_gone_ms": 8857,
+   "budget_ms": {
+    "at_ack_median": 8651,
+    "at_ack_p90": 7576
+   },
+   "lat": {
+    "100": {
+     "shares": 313.82390625,
+     "avg": 0.6373000782186268,
+     "cost": 200.0,
+     "fee": 3.62668995,
+     "pnl": 110.1972163,
+     "pnl_exit_10s": 110.53032435390622,
+     "unsold_10s": 0.0,
+     "levels_used": 2,
+     "levels_below_maxp": 3,
+     "depth_limited": false,
+     "levels": [
+      [
+       0.63,
+       84.73,
+       84.73
+      ],
+      [
+       0.64,
+       229.09,
+       246.153737
+      ]
+     ]
+    },
+    "500": {
+     "shares": 314.34421875,
+     "avg": 0.6362451989583473,
+     "cost": 200.0,
+     "fee": 3.6371794499999996,
+     "pnl": 110.70703929999998,
+     "pnl_exit_10s": 111.04517617421874,
+     "unsold_10s": 0.0,
+     "levels_used": 2,
+     "levels_below_maxp": 3,
+     "depth_limited": false,
+     "levels": [
+      [
+       0.63,
+       118.03,
+       118.03
+      ],
+      [
+       0.64,
+       196.31,
+       246.153737
+      ]
+     ]
+    },
+    "1000": {
+     "shares": 314.34421875,
+     "avg": 0.6362451989583473,
+     "cost": 200.0,
+     "fee": 3.6371794499999996,
+     "pnl": 110.70703929999998,
+     "pnl_exit_10s": 111.04517617421874,
+     "unsold_10s": 0.0,
+     "levels_used": 2,
+     "levels_below_maxp": 3,
+     "depth_limited": false,
+     "levels": [
+      [
+       0.63,
+       118.03,
+       118.03
+      ],
+      [
+       0.64,
+       196.31,
+       246.153737
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "class": "US macro",
+   "market": "Will Core PCE YoY be 3.3% in November?",
+   "winner": "No",
+   "pre_best_ask": 0.56,
+   "pre_row_age_ms": 4095,
+   "stale_gone_ms": 8791,
+   "budget_ms": {
+    "at_ack_median": 8585,
+    "at_ack_p90": 7510
+   },
+   "lat": {
+    "100": {
+     "shares": 129.29000000000002,
+     "avg": 0.5739221904246268,
+     "cost": 74.20240000000001,
+     "fee": 1.5779528000000003,
+     "pnl": 53.50964720000001,
+     "pnl_exit_10s": 53.73070145000001,
+     "unsold_10s": 0.0,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.56,
+       89.29,
+       89.29
+      ],
+      [
+       0.6,
+       20.0,
+       20.0
+      ],
+      [
+       0.61,
+       20.0,
+       20.0
+      ]
+     ]
+    },
+    "500": {
+     "shares": 129.29000000000002,
+     "avg": 0.5739221904246268,
+     "cost": 74.20240000000001,
+     "fee": 1.5779528000000003,
+     "pnl": 53.50964720000001,
+     "pnl_exit_10s": 53.73070145000001,
+     "unsold_10s": 0.0,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.56,
+       89.29,
+       89.29
+      ],
+      [
+       0.6,
+       20.0,
+       20.0
+      ],
+      [
+       0.61,
+       20.0,
+       20.0
+      ]
+     ]
+    },
+    "1000": {
+     "shares": 129.29000000000002,
+     "avg": 0.5739221904246268,
+     "cost": 74.20240000000001,
+     "fee": 1.5779528000000003,
+     "pnl": 53.50964720000001,
+     "pnl_exit_10s": 53.73070145000001,
+     "unsold_10s": 0.0,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.56,
+       89.29,
+       89.29
+      ],
+      [
+       0.6,
+       20.0,
+       20.0
+      ],
+      [
+       0.61,
+       20.0,
+       20.0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "class": "US macro",
+   "market": "Will Core PCE YoY be 3.4% in November?",
+   "winner": "Yes",
+   "pre_best_ask": 0.49,
+   "pre_row_age_ms": 8944,
+   "stale_gone_ms": 8791,
+   "budget_ms": {
+    "at_ack_median": 8585,
+    "at_ack_p90": 7510
+   },
+   "lat": {
+    "100": {
+     "shares": 268.2,
+     "avg": 0.49973974645786734,
+     "cost": 134.0302,
+     "fee": 3.3516759000000005,
+     "pnl": 130.81812409999998,
+     "pnl_exit_10s": 131.35504099999994,
+     "unsold_10s": 0.0,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.49,
+       85.9,
+       85.9
+      ],
+      [
+       0.5,
+       103.38,
+       103.38
+      ],
+      [
+       0.51,
+       78.92,
+       78.92
+      ]
+     ]
+    },
+    "500": {
+     "shares": 268.2,
+     "avg": 0.49973974645786734,
+     "cost": 134.0302,
+     "fee": 3.3516759000000005,
+     "pnl": 130.81812409999998,
+     "pnl_exit_10s": 131.35504099999994,
+     "unsold_10s": 0.0,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.49,
+       85.9,
+       85.9
+      ],
+      [
+       0.5,
+       103.38,
+       103.38
+      ],
+      [
+       0.51,
+       78.92,
+       78.92
+      ]
+     ]
+    },
+    "1000": {
+     "shares": 268.2,
+     "avg": 0.49973974645786734,
+     "cost": 134.0302,
+     "fee": 3.3516759000000005,
+     "pnl": 130.81812409999998,
+     "pnl_exit_10s": 131.35504099999994,
+     "unsold_10s": 0.0,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.49,
+       85.9,
+       85.9
+      ],
+      [
+       0.5,
+       103.38,
+       103.38
+      ],
+      [
+       0.51,
+       78.92,
+       78.92
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "class": "US macro",
+   "market": "Will PCE YoY be 3.7% in November?",
+   "winner": "No",
+   "pre_best_ask": 0.57,
+   "pre_row_age_ms": 49288,
+   "stale_gone_ms": 8694,
+   "budget_ms": {
+    "at_ack_median": 8488,
+    "at_ack_p90": 7413
+   },
+   "lat": {
+    "100": {
+     "shares": 231.94,
+     "avg": 0.575,
+     "cost": 133.3655,
+     "fee": 2.83372695,
+     "pnl": 95.74077305,
+     "pnl_exit_10s": 96.14028970000001,
+     "unsold_10s": 0.0,
+     "levels_used": 2,
+     "levels_below_maxp": 2,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.57,
+       115.97,
+       115.97
+      ],
+      [
+       0.58,
+       115.97,
+       115.97
+      ]
+     ]
+    },
+    "500": {
+     "shares": 231.94,
+     "avg": 0.575,
+     "cost": 133.3655,
+     "fee": 2.83372695,
+     "pnl": 95.74077305,
+     "pnl_exit_10s": 96.14028970000001,
+     "unsold_10s": 0.0,
+     "levels_used": 2,
+     "levels_below_maxp": 2,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.57,
+       115.97,
+       115.97
+      ],
+      [
+       0.58,
+       115.97,
+       115.97
+      ]
+     ]
+    },
+    "1000": {
+     "shares": 231.94,
+     "avg": 0.575,
+     "cost": 133.3655,
+     "fee": 2.83372695,
+     "pnl": 95.74077305,
+     "pnl_exit_10s": 96.14028970000001,
+     "unsold_10s": 0.0,
+     "levels_used": 2,
+     "levels_below_maxp": 2,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.57,
+       115.97,
+       115.97
+      ],
+      [
+       0.58,
+       115.97,
+       115.97
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "class": "US macro",
+   "market": "Will PCE YoY be 3.8% in November?",
+   "winner": "Yes",
+   "pre_best_ask": 0.1,
+   "pre_row_age_ms": 259982,
+   "stale_gone_ms": 8727,
+   "budget_ms": {
+    "at_ack_median": 8521,
+    "at_ack_p90": 7446
+   },
+   "lat": {
+    "100": {
+     "shares": 40.48,
+     "avg": 0.33656373517786564,
+     "cost": 13.6241,
+     "fee": 0.39020044500000006,
+     "pnl": 26.465699554999997,
+     "pnl_exit_10s": 26.813398023999994,
+     "unsold_10s": 0.0,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.1,
+       14.28,
+       14.28
+      ],
+      [
+       0.465,
+       13.1,
+       13.1
+      ],
+      [
+       0.466,
+       13.1,
+       13.1
+      ]
+     ]
+    },
+    "500": {
+     "shares": 40.48,
+     "avg": 0.33656373517786564,
+     "cost": 13.6241,
+     "fee": 0.39020044500000006,
+     "pnl": 26.465699554999997,
+     "pnl_exit_10s": 26.813398023999994,
+     "unsold_10s": 0.0,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.1,
+       14.28,
+       14.28
+      ],
+      [
+       0.465,
+       13.1,
+       13.1
+      ],
+      [
+       0.466,
+       13.1,
+       13.1
+      ]
+     ]
+    },
+    "1000": {
+     "shares": 40.48,
+     "avg": 0.33656373517786564,
+     "cost": 13.6241,
+     "fee": 0.39020044500000006,
+     "pnl": 26.465699554999997,
+     "pnl_exit_10s": 26.813398023999994,
+     "unsold_10s": 0.0,
+     "levels_used": 3,
+     "levels_below_maxp": 3,
+     "depth_limited": true,
+     "levels": [
+      [
+       0.1,
+       14.28,
+       14.28
+      ],
+      [
+       0.465,
+       13.1,
+       13.1
+      ],
+      [
+       0.466,
+       13.1,
+       13.1
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

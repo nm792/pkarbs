@@ -1,0 +1,87 @@
+[
+ {
+  "folder": "P170-pce-20261125",
+  "event": "US PCE and core PCE (Oct)",
+  "event_class": "US macro",
+  "release_ms": 1795613400000,
+  "source": "BEA scheduled 08:30 ET = 13:30:00Z 25 Nov 2026 (markets.jsonl release field; calendar, ms unverified). Folder = P170-pce-books-2026112513.jsonl.gz + P170-pce-markets.jsonl placed under one folder name"
+ },
+ {
+  "folder": "P245-jobs-20261204",
+  "event": "US jobs report (Nov)",
+  "event_class": "US macro",
+  "release_ms": 1796391000000,
+  "source": "BLS scheduled 08:30 ET = 13:30:00Z 4 Dec 2026 (markets.jsonl release field; calendar, ms unverified)"
+ },
+ {
+  "folder": "PK-MACRO-RELEASES-20261222/20261215T1330Z-E-november-inflation-canada-monthly-202612",
+  "event": "Canada CPI",
+  "event_class": "intl macro",
+  "release_ms": 1797341400000,
+  "source": "StatCan scheduled 08:30 ET (calendar; ms unverified)"
+ },
+ {
+  "folder": "PK-MACRO-RELEASES-20261222/20261215T2300Z-E-south-korean-sa-unemployment-updown-in-n",
+  "event": "Korea unemployment",
+  "event_class": "intl macro",
+  "release_ms": 1797375600000,
+  "source": "scheduled per market file (calendar; ms unverified)"
+ },
+ {
+  "folder": "PK-MACRO-RELEASES-20261222/20261216T0700Z-E-november-inflation-uk-annual-20261216",
+  "event": "UK CPI",
+  "event_class": "intl macro",
+  "release_ms": 1797404400000,
+  "source": "ONS scheduled 07:00 UK (calendar; ms unverified)"
+ },
+ {
+  "folder": "PK-MACRO-RELEASES-20261222/20261217T1200Z-E-bank-of-england-decision-in-december-202",
+  "event": "Bank of England",
+  "event_class": "intl central bank",
+  "release_ms": 1797508800000,
+  "source": "BoE scheduled 12:00 UK (calendar; ms unverified)"
+ },
+ {
+  "folder": "PK-MACRO-RELEASES-20261222/20261217T1315Z-E-ecb-interest-rates-december-2026",
+  "event": "ECB",
+  "event_class": "intl central bank",
+  "release_ms": 1797513300000,
+  "source": "ECB scheduled 13:15Z (calendar; ms unverified)"
+ },
+ {
+  "folder": "PK-MACRO-RELEASES-20261222/20261217T1900Z-E-bank-of-mexico-decision-in-december-2026",
+  "event": "Bank of Mexico",
+  "event_class": "intl central bank",
+  "release_ms": 1797534000000,
+  "source": "Banxico scheduled 13:00 Mexico City (calendar; ms unverified)"
+ },
+ {
+  "folder": "PK-MACRO-RELEASES-20261222/20261217T2200Z-E-mu-quarterly-earnings-nongaap-eps-12-17-",
+  "event": "Micron EPS beat",
+  "event_class": "KPI EPS-beat",
+  "release_ms": 1797541320000,
+  "source": "PLACEHOLDER = SEC 8-K acceptance time; newswire time NOT found, so R is unverified (see scan)"
+ },
+ {
+  "folder": "PK-MACRO-RELEASES-20261222/20261218T1030Z-E-bank-of-russia-decision-in-december",
+  "event": "Bank of Russia",
+  "event_class": "intl central bank",
+  "release_ms": 1797589800000,
+  "source": "CBR scheduled 13:30 Moscow (calendar; ms unverified)"
+ },
+ {
+  "folder": "PK-MACRO-PCE-GDP-20261223/20261223T1330Z-X-core-pce-mom-november-2026",
+  "event": "US PCE and core PCE (Nov)",
+  "event_class": "US macro",
+  "release_ms": 1798032600000,
+  "source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)"
+ },
+ {
+  "folder": "PK-MACRO-PCE-GDP-20261223/20261223T1230Z-X-canada-gdp-october-2026-mom",
+  "event": "Canada GDP (Oct) m/m",
+  "event_class": "intl macro",
+  "release_ms": 1798029000000,
+  "source": "markets.jsonl release field 12:30:00Z (calendar; see window check, StatCan publishes 08:30 ET = 13:30Z)",
+  "invalid_reason": "RECORDING GAP: rows end 13:00:00Z; books unresolved at the last row (0.2 to 0.3% bid 0.52 / ask 0.59) and the print (+0.2%, StatCan 23 Dec 2026) came after it; the 2 rows the scorer marks SCORED are unresolved near-zero Yes tokens, not print winners"
+ }
+]
