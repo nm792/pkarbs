@@ -1,5 +1,7 @@
 # REPLY 2026-12-24 PK-082: company-KPI releases on the pickoff model (same model as PK-080)
 
+> Correction 25 Dec 2026 (PK-087, PK-082-N1): the forward list in section 1 below ("ZERO open KPI ... events" to 5 Jan, first KPI = AMD 3 Feb) rested on Gamma endDate and is replaced. Tesla Q4 deliveries (9 markets) is expected about 2 Jan 2027 and TSMC 4Q26 results (6 markets) is 14 Jan 2027. See reviewer/pkarbs/REPLY-2026-12-25-PK-087-open-kpi-markets.md.
+
 Coverage: US 0 valid/0 scored | international 4 scored (PK-080, unchanged) | KPI 1 scored (EPS-beat 1, Micron, $0, restated from PK-080, not rerun) | recorded books: US 0 (PCE 23 Dec recorded, not scored), intl 6 releases with rows, KPI 1 (Micron EPS-beat) | KPI releases listed 1-17 Dec: 15 events / 76 markets, 0 recorded; KPI releases 23 Dec to 5 Jan with a Polymarket market: 0 | period 15-18 Dec 2026 (scored), 1-17 Dec (KPI list), 23 Dec to 5 Jan (forward list)
 
 Checked against Nick's brief: on track on scope (KPI is now a named line, same model as macro), but the KPI result is a recording gap, not a score. Sent back nothing; one cause found below.
