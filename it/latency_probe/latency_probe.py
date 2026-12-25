@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
 """One far-from-market, post-only, 5-share limit order to measure OUR send-to-ack delay to Polymarket.
-Spec: specs/latency-probe-2026-12-23.md. Places AT MOST ONE order. dry mode never signs or sends.
-Run (Prime, pilot venv):  python3 -I latency_probe.py --mode live --out /data/latency-probe-2026-12-23
+Spec: specs/latency-probe-2027-01-05.md (slot moved from 23 Dec 2026, which did not run). Places AT MOST ONE order. dry mode never signs or sends.
+Run (Prime, pilot venv):  python3 -I latency_probe.py --mode live --out /data/latency-probe-2027-01-05
 """
 import argparse, asyncio, datetime as dt, json, os, sys, time, urllib.request
 
 # ---- hard constants (the approved probe; guards refuse anything else) ----
-COND = '0x78d99bbaddff99c9a3ca380657636760dd0c6a91fd76eba9419d59fd0e409adf'
-TOKEN = '31154876268372281385305017112799935549332926547348104613280325508278913550460'  # YES, "PCE YoY 4.1% or more"
+COND = '0x0250fac247d61c31e98ac0476d1b909a13008000000000000000000000000100'
+TOKEN = '1047704136730407101138193129794838324376696808824742295779462445213425860864'  # YES, "JOLTS Job Openings between 7.4M and 7.5M in November" (event 1495798)
 PRICE, SIZE = '0.002', '5'
 MAX_USD = 0.05          # refuse if price*size exceeds this (the planned stake is $0.01)
-SEND_AT = '2026-12-23T13:30:00Z'
+SEND_AT = '2027-01-05T15:00:00Z'   # BLS JOLTS, 10:00 AM ET per the market rules
+TICK = 0.001            # 0.002 is only a valid price on a 0.001-tick book
 EXPIRE_AFTER_S = 600    # GTD expiry = send time + 600 s (docs: effective expiry is 1 min earlier)
 KEY_FILE = os.environ.get('PM_KEY_FILE', '/etc/pkarbs/pm-session.env')
 CLOB = 'https://clob.polymarket.com'
@@ -23,13 +24,14 @@ def get(url):
     return json.loads(body), t0, time.time_ns()
 
 
-def guards(price, size, token, cond, seconds_delay, accepting, best_bid, best_ask):
+def guards(price, size, token, cond, seconds_delay, accepting, best_bid, best_ask, tick):
     """Return list of refusal reasons; empty = OK. Every branch can fail (see test)."""
     bad = []
     if token != TOKEN or cond != COND: bad.append('token/cond is not the approved market')
     if str(price) != PRICE or str(size) != SIZE: bad.append('price/size differ from spec')
     if float(price) * float(size) > MAX_USD: bad.append('stake above hard cap')
     if not accepting: bad.append('market not accepting orders')
+    if tick is None or abs(float(tick) - TICK) > 1e-12: bad.append(f'tick={tick}, spec price needs tick {TICK}')
     if seconds_delay != 0: bad.append(f'seconds_delay={seconds_delay}, spec assumes 0')
     if best_bid is None or float(price) >= best_bid: bad.append('price not strictly below best bid (would not be far from market)')
     if best_ask is not None and float(price) >= best_ask: bad.append('price crosses ask')
@@ -76,9 +78,9 @@ async def main():
     bids = [float(x['price']) for x in bk['bids']]; asks = [float(x['price']) for x in bk['asks']]
     clm, _, _ = get(f'{CLOB}/clob-markets/{COND}')
     srv0, t0, t1 = get(f'{CLOB}/time')
-    L('preflight', seconds_delay=mk.get('seconds_delay'), itode=clm.get('itode'), accepting=mk.get('accepting_orders'),
+    L('preflight', seconds_delay=mk.get('seconds_delay'), itode=clm.get('itode'), accepting=mk.get('accepting_orders'), tick=mk.get('minimum_tick_size'),
       best_bid=max(bids, default=None), best_ask=min(asks, default=None), clob_time=srv0, rtt_ms=(t1 - t0) / 1e6, local_mid_ns=(t0 + t1) // 2)
-    bad = guards(PRICE, SIZE, TOKEN, COND, mk.get('seconds_delay'), mk.get('accepting_orders'), max(bids, default=None), min(asks, default=None))
+    bad = guards(PRICE, SIZE, TOKEN, COND, mk.get('seconds_delay'), mk.get('accepting_orders'), max(bids, default=None), min(asks, default=None), mk.get('minimum_tick_size'))
     if a.mode == 'live' and not os.path.exists(os.path.join(a.out, 'LIVE_OK')): bad.append('OUT/LIVE_OK missing (a person must write it)')
     if bad: L('refuse', reasons=bad); print('REFUSED', bad); return 2
     if a.mode == 'dry': L('dry_ok'); print('dry ok: guards pass, nothing signed or sent'); return 0
