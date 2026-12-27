@@ -1,0 +1,44 @@
+diff --git a/feeds/predictfun_capture.py b/feeds/predictfun_capture.py
+index a9759834cb..4d41104ddf 100644
+--- a/feeds/predictfun_capture.py
++++ b/feeds/predictfun_capture.py
+@@ -11,8 +11,12 @@ PF = "https://api.predict.fun/v1"
+ GAMMA = "https://gamma-api.polymarket.com"
+ CLOB = "https://clob.polymarket.com"
+ 
++UA = "pkarbs-readonly/1.0"   # Cloudflare error 1010 blocks urllib's default UA on api.predict.fun (403); an honest custom UA gets 401/200
++
+ def http(url, headers=None, data=None, timeout=15):
+-    req = urllib.request.Request(url, headers=headers or {}, data=data)
++    h = {"User-Agent": UA}
++    h.update(headers or {})
++    req = urllib.request.Request(url, headers=h, data=data)
+     with urllib.request.urlopen(req, timeout=timeout) as r:
+         return json.loads(r.read())
+ 
+diff --git a/feeds/test_predictfun.py b/feeds/test_predictfun.py
+index cf842721d5..828cc9ab05 100644
+--- a/feeds/test_predictfun.py
++++ b/feeds/test_predictfun.py
+@@ -36,6 +36,21 @@ def test_extract_books_shapes():
+     b = {"marketId": 7, "asks": [[0.5, 1]], "bids": [[0.4, 1]]}
+     assert 7 in L.extract_books({"data": [b]}) and 7 in L.extract_books({"data": b}) and 7 in L.extract_books({"data": {"7": b}})
+ 
++def test_http_sets_honest_user_agent():
++    import predictfun_capture as C, urllib.request as U
++    seen = {}
++    class R:
++        def read(self): return b"{}"
++        def __enter__(self): return self
++        def __exit__(self, *a): pass
++    orig = U.urlopen
++    U.urlopen = lambda req, timeout=0: (seen.update(dict(req.header_items())), R())[1]
++    try:
++        C.http("https://example.invalid/", {"x-api-key": "k"})
++    finally:
++        U.urlopen = orig
++    assert seen.get("User-agent") == "pkarbs-readonly/1.0" and seen.get("X-api-key") == "k", seen
++
+ def mk_dir(lag_s, n_markets=3, seed=1):
+     """Synthetic capture: PM mid does a step every 120 s; predict follows after lag_s. 2 s sampling over 1 h."""
+     import random

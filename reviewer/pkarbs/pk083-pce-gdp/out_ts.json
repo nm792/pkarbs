@@ -1,0 +1,3111 @@
+{
+ "params": {
+  "lats": [
+   100,
+   500,
+   1000
+  ],
+  "maxp": 0.95,
+  "fee": 0.05,
+  "order": 200.0,
+  "exits_ms": [
+   10000,
+   60000
+  ],
+  "basis": "ts"
+ },
+ "events": [
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true
+  },
+  {
+   "event": "Canada GDP (Oct) m/m",
+   "event_class": "intl macro",
+   "release_ms": 1798029000000,
+   "release_source": "markets.jsonl release field 12:30:00Z (calendar; see window check, StatCan publishes 08:30 ET = 13:30Z)",
+   "basis": "ts",
+   "n_rows": 6918,
+   "first_row_utc_ms": 1798027166354,
+   "last_row_utc_ms": 1798030800024,
+   "window_covers_R": true
+  }
+ ],
+ "rows": [
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0x7ee357c60d5c6934e83ac1a8b18f5ad85f6bd8fa7a60704a268b662139f9a82c",
+   "market": "\u22640.0%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1799057,
+   "last_row_rel_ms": 1710745,
+   "pre_row_age_ms": 240678,
+   "result": "SCORED",
+   "pre_best_ask": null,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": null,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0xdd0fd6d058429bd63c1585bd2db5493d0b71feee8c11ad5a58e1d6e4c66e5e7c",
+   "market": "0.1%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1799334,
+   "last_row_rel_ms": 1710800,
+   "pre_row_age_ms": 40750,
+   "result": "SCORED",
+   "pre_best_ask": 0.999,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 8803,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0x4cc56a15152139d5b29e6c225640eaec09348b73bb9e59ab3d428d952243856a",
+   "market": "0.2%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "Yes",
+   "first_row_rel_ms": -1799334,
+   "last_row_rel_ms": 1710749,
+   "pre_row_age_ms": 5766,
+   "result": "SCORED",
+   "pre_best_ask": 0.64,
+   "pre_stale_levels": 3,
+   "pre_stale_shares": 435.89,
+   "pre_stale_usd": 302.9235,
+   "first_best_ask_change_ms": 233,
+   "stale_gone_ms": 8799,
+   "lat": {
+    "100": {
+     "best_ask": 0.64,
+     "shares_200": 309.7989230769231,
+     "avg_price_200": 0.645580036281598,
+     "cost_200": 200.0,
+     "fee_200": 3.5438175999999997,
+     "pnl_settle_200": 106.25510547692308,
+     "shares_all": 435.89,
+     "cost_all": 302.9235,
+     "fee_all": 4.44351395,
+     "pnl_settle_all": 128.52298605,
+     "exit": {
+      "10000": {
+       "sold": 309.7989230769231,
+       "pnl_200": 106.54758337923073,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 309.7989230769231,
+       "pnl_200": 106.54758337923073,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.63,
+     "shares_200": 311.7956923076923,
+     "avg_price_200": 0.6414456804061042,
+     "cost_200": 200.0,
+     "fee_200": 3.5846730999999994,
+     "pnl_settle_200": 108.21101920769232,
+     "shares_all": 375.70000000000005,
+     "cost_all": 241.5378,
+     "fee_all": 4.3115846,
+     "pnl_settle_all": 129.85061540000004,
+     "exit": {
+      "10000": {
+       "sold": 311.7956923076923,
+       "pnl_200": 108.52339651692307,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 311.7956923076923,
+       "pnl_200": 108.52339651692307,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.63,
+     "shares_200": 311.7956923076923,
+     "avg_price_200": 0.6414456804061042,
+     "cost_200": 200.0,
+     "fee_200": 3.5846730999999994,
+     "pnl_settle_200": 108.21101920769232,
+     "shares_all": 375.70000000000005,
+     "cost_all": 241.5378,
+     "fee_all": 4.3115846,
+     "pnl_settle_all": 129.85061540000004,
+     "exit": {
+      "10000": {
+       "sold": 311.7956923076923,
+       "pnl_200": 108.52339651692307,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 311.7956923076923,
+       "pnl_200": 108.52339651692307,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0x6f43a7807e901417813192b3d67bf1f6881a409d69b2a1aa83a133560cbed76f",
+   "market": "0.3%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1799325,
+   "last_row_rel_ms": 1710747,
+   "pre_row_age_ms": 5353,
+   "result": "SCORED",
+   "pre_best_ask": 0.63,
+   "pre_stale_levels": 3,
+   "pre_stale_shares": 344.743737,
+   "pre_stale_usd": 222.56069168000002,
+   "first_best_ask_change_ms": 8795,
+   "stale_gone_ms": 8799,
+   "lat": {
+    "100": {
+     "best_ask": 0.63,
+     "shares_200": 313.82390625,
+     "avg_price_200": 0.6373000782186268,
+     "cost_200": 200.0,
+     "fee_200": 3.62668995,
+     "pnl_settle_200": 110.1972163,
+     "shares_all": 344.743737,
+     "cost_all": 222.56069168000005,
+     "fee_all": 3.91635840024,
+     "pnl_settle_all": 118.26668691975996,
+     "exit": {
+      "10000": {
+       "sold": 313.82390625,
+       "pnl_200": 110.53032435390622,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 313.82390625,
+       "pnl_200": 110.53032435390622,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.63,
+     "shares_200": 314.34421875,
+     "avg_price_200": 0.6362451989583473,
+     "cost_200": 200.0,
+     "fee_200": 3.6371794499999996,
+     "pnl_settle_200": 110.70703929999998,
+     "shares_all": 378.043737,
+     "cost_all": 243.53969168000003,
+     "fee_all": 4.30446990024,
+     "pnl_settle_all": 130.19957541975998,
+     "exit": {
+      "10000": {
+       "sold": 314.34421875,
+       "pnl_200": 111.04517617421874,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 314.34421875,
+       "pnl_200": 111.04517617421874,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.63,
+     "shares_200": 314.34421875,
+     "avg_price_200": 0.6362451989583473,
+     "cost_200": 200.0,
+     "fee_200": 3.6371794499999996,
+     "pnl_settle_200": 110.70703929999998,
+     "shares_all": 378.043737,
+     "cost_all": 243.53969168000003,
+     "fee_all": 4.30446990024,
+     "pnl_settle_all": 130.19957541975998,
+     "exit": {
+      "10000": {
+       "sold": 314.34421875,
+       "pnl_200": 111.04517617421874,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 314.34421875,
+       "pnl_200": 111.04517617421874,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0x950b880cc1bcc2be3623c6bf4b84937fbe043cf180fa38c4947b7ced100b3538",
+   "market": "0.4%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1799054,
+   "last_row_rel_ms": 1710867,
+   "pre_row_age_ms": 77501,
+   "result": "SCORED",
+   "pre_best_ask": 0.999,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 8803,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0x5ac2b00ae9c60621af938521cd59254fdc714d0c4aea51abf2fcd7c698fdde5a",
+   "market": "0.5%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1799009,
+   "last_row_rel_ms": 1710791,
+   "pre_row_age_ms": 1780761,
+   "result": "SCORED",
+   "pre_best_ask": null,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": null,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0xa7667a325f84f75282f4f127870bdf8777cfb7cab6b4038d9541adcbd5e6f740",
+   "market": "0.6%+",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1799569,
+   "last_row_rel_ms": 1710859,
+   "pre_row_age_ms": 1799568,
+   "result": "SCORED",
+   "pre_best_ask": null,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": null,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0x2368c718a2a927f37db1a0c7b762dde4cbde5bd3629f2c442fdd257a30703858",
+   "market": "\u22643.0%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1801389,
+   "last_row_rel_ms": 1710845,
+   "pre_row_age_ms": 94430,
+   "result": "SCORED",
+   "pre_best_ask": 0.999,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 9017,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0x67d72f8658669012d233804b50d71999ca786d531736b782f53bf82e3cd25c0a",
+   "market": "3.1%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1826750,
+   "last_row_rel_ms": 1710849,
+   "pre_row_age_ms": 53634,
+   "result": "SCORED",
+   "pre_best_ask": 0.997,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 8729,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.997,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.997,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.997,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0xd9a8cf6f82886fad18d0c7e3c552adc8ed4b7d047aa08471e0f96189988ba7b1",
+   "market": "3.2%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1801978,
+   "last_row_rel_ms": 1710862,
+   "pre_row_age_ms": 27806,
+   "result": "SCORED",
+   "pre_best_ask": 0.964,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 8723,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.964,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.964,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.964,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0x30f45bb425d0fdfb1e1af732690d2e8639a9f4c3e892395567fb2b60e298ca30",
+   "market": "3.3%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1824523,
+   "last_row_rel_ms": 1710745,
+   "pre_row_age_ms": 4112,
+   "result": "SCORED",
+   "pre_best_ask": 0.56,
+   "pre_stale_levels": 3,
+   "pre_stale_shares": 129.29000000000002,
+   "pre_stale_usd": 74.20240000000001,
+   "first_best_ask_change_ms": 8723,
+   "stale_gone_ms": 8723,
+   "lat": {
+    "100": {
+     "best_ask": 0.56,
+     "shares_200": 129.29000000000002,
+     "avg_price_200": 0.5739221904246268,
+     "cost_200": 74.20240000000001,
+     "fee_200": 1.5779528000000003,
+     "pnl_settle_200": 53.50964720000001,
+     "shares_all": 129.29000000000002,
+     "cost_all": 74.20240000000001,
+     "fee_all": 1.5779528000000003,
+     "pnl_settle_all": 53.50964720000001,
+     "exit": {
+      "10000": {
+       "sold": 129.29000000000002,
+       "pnl_200": 53.73070145000001,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 129.29000000000002,
+       "pnl_200": 53.73070145000001,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.56,
+     "shares_200": 129.29000000000002,
+     "avg_price_200": 0.5739221904246268,
+     "cost_200": 74.20240000000001,
+     "fee_200": 1.5779528000000003,
+     "pnl_settle_200": 53.50964720000001,
+     "shares_all": 129.29000000000002,
+     "cost_all": 74.20240000000001,
+     "fee_all": 1.5779528000000003,
+     "pnl_settle_all": 53.50964720000001,
+     "exit": {
+      "10000": {
+       "sold": 129.29000000000002,
+       "pnl_200": 53.73070145000001,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 129.29000000000002,
+       "pnl_200": 53.73070145000001,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.56,
+     "shares_200": 129.29000000000002,
+     "avg_price_200": 0.5739221904246268,
+     "cost_200": 74.20240000000001,
+     "fee_200": 1.5779528000000003,
+     "pnl_settle_200": 53.50964720000001,
+     "shares_all": 129.29000000000002,
+     "cost_all": 74.20240000000001,
+     "fee_all": 1.5779528000000003,
+     "pnl_settle_all": 53.50964720000001,
+     "exit": {
+      "10000": {
+       "sold": 129.29000000000002,
+       "pnl_200": 53.73070145000001,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 129.29000000000002,
+       "pnl_200": 53.73070145000001,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0x1f9e72f47431a52e6c3be07d4f251e622721bc6003a5b32d3eccfea74e9c578d",
+   "market": "3.4%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "Yes",
+   "first_row_rel_ms": -1807575,
+   "last_row_rel_ms": 1710745,
+   "pre_row_age_ms": 8961,
+   "result": "SCORED",
+   "pre_best_ask": 0.49,
+   "pre_stale_levels": 3,
+   "pre_stale_shares": 268.2,
+   "pre_stale_usd": 134.0302,
+   "first_best_ask_change_ms": 6255,
+   "stale_gone_ms": 8723,
+   "lat": {
+    "100": {
+     "best_ask": 0.49,
+     "shares_200": 268.2,
+     "avg_price_200": 0.49973974645786734,
+     "cost_200": 134.0302,
+     "fee_200": 3.3516759000000005,
+     "pnl_settle_200": 130.81812409999998,
+     "shares_all": 268.2,
+     "cost_all": 134.0302,
+     "fee_all": 3.3516759000000005,
+     "pnl_settle_all": 130.81812409999998,
+     "exit": {
+      "10000": {
+       "sold": 268.2,
+       "pnl_200": 131.35504099999994,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 268.2,
+       "pnl_200": 131.35504099999994,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.49,
+     "shares_200": 268.2,
+     "avg_price_200": 0.49973974645786734,
+     "cost_200": 134.0302,
+     "fee_200": 3.3516759000000005,
+     "pnl_settle_200": 130.81812409999998,
+     "shares_all": 268.2,
+     "cost_all": 134.0302,
+     "fee_all": 3.3516759000000005,
+     "pnl_settle_all": 130.81812409999998,
+     "exit": {
+      "10000": {
+       "sold": 268.2,
+       "pnl_200": 131.35504099999994,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 268.2,
+       "pnl_200": 131.35504099999994,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.49,
+     "shares_200": 268.2,
+     "avg_price_200": 0.49973974645786734,
+     "cost_200": 134.0302,
+     "fee_200": 3.3516759000000005,
+     "pnl_settle_200": 130.81812409999998,
+     "shares_all": 268.2,
+     "cost_all": 134.0302,
+     "fee_all": 3.3516759000000005,
+     "pnl_settle_all": 130.81812409999998,
+     "exit": {
+      "10000": {
+       "sold": 268.2,
+       "pnl_200": 131.35504099999994,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 268.2,
+       "pnl_200": 131.35504099999994,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0x284da39fb57e7cd8a7023ef17f94ee7a358e234f979f0fad2f983ecaeaeec470",
+   "market": "3.5%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1801879,
+   "last_row_rel_ms": 1710787,
+   "pre_row_age_ms": 107,
+   "result": "SCORED",
+   "pre_best_ask": 0.98,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 8728,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.98,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.98,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.98,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0x9674579f0add6c7110a34783bc5e60555d4ecf87530c322bee1182efb635eff9",
+   "market": "3.6%+",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1798856,
+   "last_row_rel_ms": 1710561,
+   "pre_row_age_ms": 122,
+   "result": "SCORED",
+   "pre_best_ask": 0.985,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 8728,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.985,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.985,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.985,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0xa87587245cbbb8f2f9bbd4792b25d3b436e704bd75e335cad21953a4a3c99360",
+   "market": "\u22643.5%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1809470,
+   "last_row_rel_ms": 1710743,
+   "pre_row_age_ms": 33995,
+   "result": "SCORED",
+   "pre_best_ask": null,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 100471,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0x6f64314437222f5679765a04e0d2771b4e8d6ba29f99e7abbf6fb1f555ed86b7",
+   "market": "3.6%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1809470,
+   "last_row_rel_ms": 1710745,
+   "pre_row_age_ms": 18597,
+   "result": "SCORED",
+   "pre_best_ask": null,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 100454,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0x9015922f51bb156d4b6c07c26d0ebfb15a10398d8cee70f6999d992bf766ea27",
+   "market": "3.7%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1863421,
+   "last_row_rel_ms": 1710743,
+   "pre_row_age_ms": 49306,
+   "result": "SCORED",
+   "pre_best_ask": 0.57,
+   "pre_stale_levels": 2,
+   "pre_stale_shares": 231.94,
+   "pre_stale_usd": 133.3655,
+   "first_best_ask_change_ms": 8677,
+   "stale_gone_ms": 8677,
+   "lat": {
+    "100": {
+     "best_ask": 0.57,
+     "shares_200": 231.94,
+     "avg_price_200": 0.575,
+     "cost_200": 133.3655,
+     "fee_200": 2.83372695,
+     "pnl_settle_200": 95.74077305,
+     "shares_all": 231.94,
+     "cost_all": 133.3655,
+     "fee_all": 2.83372695,
+     "pnl_settle_all": 95.74077305,
+     "exit": {
+      "10000": {
+       "sold": 231.94,
+       "pnl_200": 96.14028970000001,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 231.94,
+       "pnl_200": 96.14028970000001,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.57,
+     "shares_200": 231.94,
+     "avg_price_200": 0.575,
+     "cost_200": 133.3655,
+     "fee_200": 2.83372695,
+     "pnl_settle_200": 95.74077305,
+     "shares_all": 231.94,
+     "cost_all": 133.3655,
+     "fee_all": 2.83372695,
+     "pnl_settle_all": 95.74077305,
+     "exit": {
+      "10000": {
+       "sold": 231.94,
+       "pnl_200": 96.14028970000001,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 231.94,
+       "pnl_200": 96.14028970000001,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.57,
+     "shares_200": 231.94,
+     "avg_price_200": 0.575,
+     "cost_200": 133.3655,
+     "fee_200": 2.83372695,
+     "pnl_settle_200": 95.74077305,
+     "shares_all": 231.94,
+     "cost_all": 133.3655,
+     "fee_all": 2.83372695,
+     "pnl_settle_all": 95.74077305,
+     "exit": {
+      "10000": {
+       "sold": 231.94,
+       "pnl_200": 96.14028970000001,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 231.94,
+       "pnl_200": 96.14028970000001,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0x30a012a8aee25a3fe9c8316cfbb2458676da90cf4a6a518989614eb738eb118e",
+   "market": "3.8%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "Yes",
+   "first_row_rel_ms": -1809470,
+   "last_row_rel_ms": 1710744,
+   "pre_row_age_ms": 259999,
+   "result": "SCORED",
+   "pre_best_ask": 0.1,
+   "pre_stale_levels": 3,
+   "pre_stale_shares": 40.48,
+   "pre_stale_usd": 13.6241,
+   "first_best_ask_change_ms": 8677,
+   "stale_gone_ms": 8677,
+   "lat": {
+    "100": {
+     "best_ask": 0.1,
+     "shares_200": 40.48,
+     "avg_price_200": 0.33656373517786564,
+     "cost_200": 13.6241,
+     "fee_200": 0.39020044500000006,
+     "pnl_settle_200": 26.465699554999997,
+     "shares_all": 40.48,
+     "cost_all": 13.6241,
+     "fee_all": 0.39020044500000006,
+     "pnl_settle_all": 26.465699554999997,
+     "exit": {
+      "10000": {
+       "sold": 40.48,
+       "pnl_200": 26.813398023999994,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 40.48,
+       "pnl_200": 26.813398023999994,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.1,
+     "shares_200": 40.48,
+     "avg_price_200": 0.33656373517786564,
+     "cost_200": 13.6241,
+     "fee_200": 0.39020044500000006,
+     "pnl_settle_200": 26.465699554999997,
+     "shares_all": 40.48,
+     "cost_all": 13.6241,
+     "fee_all": 0.39020044500000006,
+     "pnl_settle_all": 26.465699554999997,
+     "exit": {
+      "10000": {
+       "sold": 40.48,
+       "pnl_200": 26.813398023999994,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 40.48,
+       "pnl_200": 26.813398023999994,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.1,
+     "shares_200": 40.48,
+     "avg_price_200": 0.33656373517786564,
+     "cost_200": 13.6241,
+     "fee_200": 0.39020044500000006,
+     "pnl_settle_200": 26.465699554999997,
+     "shares_all": 40.48,
+     "cost_all": 13.6241,
+     "fee_all": 0.39020044500000006,
+     "pnl_settle_all": 26.465699554999997,
+     "exit": {
+      "10000": {
+       "sold": 40.48,
+       "pnl_200": 26.813398023999994,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 40.48,
+       "pnl_200": 26.813398023999994,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0x1718f4cfcffd8699cb22b26ec04727ec16eb65684fd85adf71fd8987fde7609a",
+   "market": "3.9%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1809060,
+   "last_row_rel_ms": 1710794,
+   "pre_row_age_ms": 180990,
+   "result": "SCORED",
+   "pre_best_ask": 0.999,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 8683,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0x38aac6ef16aa1a344c1bb3a8aee54090f9ac4d34df8bb191cd8ed342dfcf4068",
+   "market": "4.0%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1851250,
+   "last_row_rel_ms": 1710860,
+   "pre_row_age_ms": 32679,
+   "result": "SCORED",
+   "pre_best_ask": 0.999,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 8682,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0x78d99bbaddff99c9a3ca380657636760dd0c6a91fd76eba9419d59fd0e409adf",
+   "market": "4.1%+",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1805790,
+   "last_row_rel_ms": 1710860,
+   "pre_row_age_ms": 9358,
+   "result": "SCORED",
+   "pre_best_ask": 0.999,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 8682,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0xfc9cda2be5bfd3a728f1f368c89adfdca635c3828e5b93b2df1eb1c8237fb1ae",
+   "market": "\u22640.0%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1819291,
+   "last_row_rel_ms": 1710745,
+   "pre_row_age_ms": 28000,
+   "result": "SCORED",
+   "pre_best_ask": null,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 100471,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0x2db584486f297441944d13d1c7a2cd3a03d0f69cfee636080ee507c2d7b09517",
+   "market": "0.1%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "Yes",
+   "first_row_rel_ms": -1802332,
+   "last_row_rel_ms": 1710744,
+   "pre_row_age_ms": 2999,
+   "result": "SCORED",
+   "pre_best_ask": 0.99,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 121,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.99,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0x27f369081d19be74195883f95bbb12ecd67ffb2a5a3f93f0bfcb208419c7fb43",
+   "market": "0.2%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1830573,
+   "last_row_rel_ms": 1710570,
+   "pre_row_age_ms": 42463,
+   "result": "SCORED",
+   "pre_best_ask": null,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": null,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0xdc4342856822dc54e73863f2250a65b9eb417d6dc85053b06b92607e4bee435f",
+   "market": "0.3%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1799697,
+   "last_row_rel_ms": 1710795,
+   "pre_row_age_ms": 588,
+   "result": "SCORED",
+   "pre_best_ask": 0.999,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 9079,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0x1f8c8913185d78307908c3186ba431b0eae0915655cae699d090c40b57ffdcbd",
+   "market": "0.4%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1830573,
+   "last_row_rel_ms": 1778880,
+   "pre_row_age_ms": 175,
+   "result": "SCORED",
+   "pre_best_ask": null,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": null,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0x1177241454e7fa3f8357f866b8f87223f812d2dfefc5f0d871686404d70e4b84",
+   "market": "0.5%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1800134,
+   "last_row_rel_ms": 1710792,
+   "pre_row_age_ms": 20557,
+   "result": "SCORED",
+   "pre_best_ask": null,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": null,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": null,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "US PCE and core PCE (Nov)",
+   "event_class": "US macro",
+   "release_ms": 1798032600000,
+   "release_source": "BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)",
+   "basis": "ts",
+   "n_rows": 33726,
+   "first_row_utc_ms": 1798030736579,
+   "last_row_utc_ms": 1798034378880,
+   "window_covers_R": true,
+   "cond": "0xeabab9c4ef4a01014fdc4905a2aeb54e5dfef4da376bd95cee2880626f2fd0e2",
+   "market": "0.6%+",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1801389,
+   "last_row_rel_ms": 1710864,
+   "pre_row_age_ms": 7830,
+   "result": "SCORED",
+   "pre_best_ask": 0.999,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 5238,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "Canada GDP (Oct) m/m",
+   "event_class": "intl macro",
+   "release_ms": 1798029000000,
+   "release_source": "markets.jsonl release field 12:30:00Z (calendar; see window check, StatCan publishes 08:30 ET = 13:30Z)",
+   "basis": "ts",
+   "n_rows": 6918,
+   "first_row_utc_ms": 1798027166354,
+   "last_row_utc_ms": 1798030800024,
+   "window_covers_R": true,
+   "cond": "0x02fc911ce4aee37291921b00f3da3e9b60008000000000000000000000000000",
+   "market": "<0.0%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": null,
+   "result": "NO WINNER READABLE FROM FINAL BOOK"
+  },
+  {
+   "event": "Canada GDP (Oct) m/m",
+   "event_class": "intl macro",
+   "release_ms": 1798029000000,
+   "release_source": "markets.jsonl release field 12:30:00Z (calendar; see window check, StatCan publishes 08:30 ET = 13:30Z)",
+   "basis": "ts",
+   "n_rows": 6918,
+   "first_row_utc_ms": 1798027166354,
+   "last_row_utc_ms": 1798030800024,
+   "window_covers_R": true,
+   "cond": "0x02fc911ce4aee37291921b00f3da3e9b60008000000000000000000000000100",
+   "market": "0.0 to 0.1%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": null,
+   "result": "NO WINNER READABLE FROM FINAL BOOK"
+  },
+  {
+   "event": "Canada GDP (Oct) m/m",
+   "event_class": "intl macro",
+   "release_ms": 1798029000000,
+   "release_source": "markets.jsonl release field 12:30:00Z (calendar; see window check, StatCan publishes 08:30 ET = 13:30Z)",
+   "basis": "ts",
+   "n_rows": 6918,
+   "first_row_utc_ms": 1798027166354,
+   "last_row_utc_ms": 1798030800024,
+   "window_covers_R": true,
+   "cond": "0x02fc911ce4aee37291921b00f3da3e9b60008000000000000000000000000200",
+   "market": "0.2 to 0.3%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": null,
+   "result": "NO WINNER READABLE FROM FINAL BOOK"
+  },
+  {
+   "event": "Canada GDP (Oct) m/m",
+   "event_class": "intl macro",
+   "release_ms": 1798029000000,
+   "release_source": "markets.jsonl release field 12:30:00Z (calendar; see window check, StatCan publishes 08:30 ET = 13:30Z)",
+   "basis": "ts",
+   "n_rows": 6918,
+   "first_row_utc_ms": 1798027166354,
+   "last_row_utc_ms": 1798030800024,
+   "window_covers_R": true,
+   "cond": "0x02fc911ce4aee37291921b00f3da3e9b60008000000000000000000000000300",
+   "market": "0.4 to 0.5%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": null,
+   "result": "NO WINNER READABLE FROM FINAL BOOK"
+  },
+  {
+   "event": "Canada GDP (Oct) m/m",
+   "event_class": "intl macro",
+   "release_ms": 1798029000000,
+   "release_source": "markets.jsonl release field 12:30:00Z (calendar; see window check, StatCan publishes 08:30 ET = 13:30Z)",
+   "basis": "ts",
+   "n_rows": 6918,
+   "first_row_utc_ms": 1798027166354,
+   "last_row_utc_ms": 1798030800024,
+   "window_covers_R": true,
+   "cond": "0x02fc911ce4aee37291921b00f3da3e9b60008000000000000000000000000400",
+   "market": "0.6 to 0.7%",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1804398,
+   "last_row_rel_ms": 1746205,
+   "pre_row_age_ms": 8358,
+   "result": "SCORED",
+   "pre_best_ask": 0.999,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": 516428,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  },
+  {
+   "event": "Canada GDP (Oct) m/m",
+   "event_class": "intl macro",
+   "release_ms": 1798029000000,
+   "release_source": "markets.jsonl release field 12:30:00Z (calendar; see window check, StatCan publishes 08:30 ET = 13:30Z)",
+   "basis": "ts",
+   "n_rows": 6918,
+   "first_row_utc_ms": 1798027166354,
+   "last_row_utc_ms": 1798030800024,
+   "window_covers_R": true,
+   "cond": "0x02fc911ce4aee37291921b00f3da3e9b60008000000000000000000000000500",
+   "market": "0.8%+",
+   "fee_rate_in_markets_file": 0.01,
+   "seconds_delay": 0,
+   "winner": "No",
+   "first_row_rel_ms": -1812967,
+   "last_row_rel_ms": 954159,
+   "pre_row_age_ms": 8057,
+   "result": "SCORED",
+   "pre_best_ask": 0.999,
+   "pre_stale_levels": 0,
+   "pre_stale_shares": 0,
+   "pre_stale_usd": 0,
+   "first_best_ask_change_ms": null,
+   "stale_gone_ms": null,
+   "lat": {
+    "100": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "500": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    },
+    "1000": {
+     "best_ask": 0.999,
+     "shares_200": 0.0,
+     "avg_price_200": null,
+     "cost_200": 0.0,
+     "fee_200": 0.0,
+     "pnl_settle_200": 0.0,
+     "shares_all": 0.0,
+     "cost_all": 0.0,
+     "fee_all": 0.0,
+     "pnl_settle_all": 0.0,
+     "exit": {
+      "10000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      },
+      "60000": {
+       "sold": 0.0,
+       "pnl_200": 0.0,
+       "unsold_shares": 0.0
+      }
+     }
+    }
+   }
+  }
+ ]
+}

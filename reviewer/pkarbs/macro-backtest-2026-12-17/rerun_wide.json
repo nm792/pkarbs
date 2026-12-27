@@ -1,0 +1,362 @@
+{
+ "us_jobs|cap200|L2": {
+  "events": 28,
+  "release_days": 19,
+  "total": 3786,
+  "stake": 13012,
+  "per_release_day": 199,
+  "per_calendar_day": 6.8,
+  "pct_per_dollar": 29.1
+ },
+ "us_cpi_prices|cap200|L2": {
+  "events": 41,
+  "release_days": 16,
+  "total": 3906,
+  "stake": 16788,
+  "per_release_day": 244,
+  "per_calendar_day": 7.1,
+  "pct_per_dollar": 23.3
+ },
+ "us_pce_gdp|cap200|L2": {
+  "events": 12,
+  "release_days": 6,
+  "total": 799,
+  "stake": 3488,
+  "per_release_day": 133,
+  "per_calendar_day": 1.4,
+  "pct_per_dollar": 22.9
+ },
+ "us_surveys_other|cap200|L2": {
+  "events": 24,
+  "release_days": 23,
+  "total": 2007,
+  "stake": 9459,
+  "per_release_day": 87,
+  "per_calendar_day": 3.6,
+  "pct_per_dollar": 21.2
+ },
+ "ALL|cap200|L2": {
+  "events": 105,
+  "release_days": 64,
+  "total": 10498,
+  "stake": 42747,
+  "per_release_day": 164,
+  "per_calendar_day": 19.0,
+  "pct_per_dollar": 24.6
+ },
+ "us_jobs|cap200|L5": {
+  "events": 28,
+  "release_days": 19,
+  "total": 3749,
+  "stake": 12763,
+  "per_release_day": 197,
+  "per_calendar_day": 6.8,
+  "pct_per_dollar": 29.4
+ },
+ "us_cpi_prices|cap200|L5": {
+  "events": 41,
+  "release_days": 16,
+  "total": 3814,
+  "stake": 16109,
+  "per_release_day": 238,
+  "per_calendar_day": 6.9,
+  "pct_per_dollar": 23.7
+ },
+ "us_pce_gdp|cap200|L5": {
+  "events": 12,
+  "release_days": 6,
+  "total": 809,
+  "stake": 3710,
+  "per_release_day": 135,
+  "per_calendar_day": 1.5,
+  "pct_per_dollar": 21.8
+ },
+ "us_surveys_other|cap200|L5": {
+  "events": 24,
+  "release_days": 23,
+  "total": 645,
+  "stake": 2691,
+  "per_release_day": 28,
+  "per_calendar_day": 1.2,
+  "pct_per_dollar": 24.0
+ },
+ "ALL|cap200|L5": {
+  "events": 105,
+  "release_days": 64,
+  "total": 9017,
+  "stake": 35274,
+  "per_release_day": 141,
+  "per_calendar_day": 16.3,
+  "pct_per_dollar": 25.6
+ },
+ "us_jobs|cap200|L15": {
+  "events": 28,
+  "release_days": 19,
+  "total": 2941,
+  "stake": 6932,
+  "per_release_day": 155,
+  "per_calendar_day": 5.3,
+  "pct_per_dollar": 42.4
+ },
+ "us_cpi_prices|cap200|L15": {
+  "events": 41,
+  "release_days": 16,
+  "total": 2807,
+  "stake": 9687,
+  "per_release_day": 175,
+  "per_calendar_day": 5.1,
+  "pct_per_dollar": 29.0
+ },
+ "us_pce_gdp|cap200|L15": {
+  "events": 12,
+  "release_days": 6,
+  "total": 135,
+  "stake": 1166,
+  "per_release_day": 23,
+  "per_calendar_day": 0.2,
+  "pct_per_dollar": 11.6
+ },
+ "us_surveys_other|cap200|L15": {
+  "events": 24,
+  "release_days": 23,
+  "total": 206,
+  "stake": 1345,
+  "per_release_day": 9,
+  "per_calendar_day": 0.4,
+  "pct_per_dollar": 15.3
+ },
+ "ALL|cap200|L15": {
+  "events": 105,
+  "release_days": 64,
+  "total": 6089,
+  "stake": 19130,
+  "per_release_day": 95,
+  "per_calendar_day": 11.0,
+  "pct_per_dollar": 31.8
+ },
+ "us_jobs|cap200|L60": {
+  "events": 28,
+  "release_days": 19,
+  "total": 106,
+  "stake": 705,
+  "per_release_day": 6,
+  "per_calendar_day": 0.2,
+  "pct_per_dollar": 15.1
+ },
+ "us_cpi_prices|cap200|L60": {
+  "events": 41,
+  "release_days": 16,
+  "total": 282,
+  "stake": 1846,
+  "per_release_day": 18,
+  "per_calendar_day": 0.5,
+  "pct_per_dollar": 15.3
+ },
+ "us_pce_gdp|cap200|L60": {
+  "events": 12,
+  "release_days": 6,
+  "total": 0,
+  "stake": 3,
+  "per_release_day": 0,
+  "per_calendar_day": 0.0,
+  "pct_per_dollar": 4.0
+ },
+ "us_surveys_other|cap200|L60": {
+  "events": 24,
+  "release_days": 23,
+  "total": 149,
+  "stake": 779,
+  "per_release_day": 6,
+  "per_calendar_day": 0.3,
+  "pct_per_dollar": 19.1
+ },
+ "ALL|cap200|L60": {
+  "events": 105,
+  "release_days": 64,
+  "total": 537,
+  "stake": 3333,
+  "per_release_day": 8,
+  "per_calendar_day": 1.0,
+  "pct_per_dollar": 16.1
+ },
+ "us_jobs|cap1000|L2": {
+  "events": 28,
+  "release_days": 19,
+  "total": 7257,
+  "stake": 32532,
+  "per_release_day": 382,
+  "per_calendar_day": 13.1,
+  "pct_per_dollar": 22.3
+ },
+ "us_cpi_prices|cap1000|L2": {
+  "events": 41,
+  "release_days": 16,
+  "total": 8277,
+  "stake": 45847,
+  "per_release_day": 517,
+  "per_calendar_day": 15.0,
+  "pct_per_dollar": 18.1
+ },
+ "us_pce_gdp|cap1000|L2": {
+  "events": 12,
+  "release_days": 6,
+  "total": 2095,
+  "stake": 10482,
+  "per_release_day": 349,
+  "per_calendar_day": 3.8,
+  "pct_per_dollar": 20.0
+ },
+ "us_surveys_other|cap1000|L2": {
+  "events": 24,
+  "release_days": 23,
+  "total": 4000,
+  "stake": 18777,
+  "per_release_day": 174,
+  "per_calendar_day": 7.2,
+  "pct_per_dollar": 21.3
+ },
+ "ALL|cap1000|L2": {
+  "events": 105,
+  "release_days": 64,
+  "total": 21629,
+  "stake": 107638,
+  "per_release_day": 338,
+  "per_calendar_day": 39.1,
+  "pct_per_dollar": 20.1
+ },
+ "us_jobs|cap1000|L5": {
+  "events": 28,
+  "release_days": 19,
+  "total": 7220,
+  "stake": 32283,
+  "per_release_day": 380,
+  "per_calendar_day": 13.1,
+  "pct_per_dollar": 22.4
+ },
+ "us_cpi_prices|cap1000|L5": {
+  "events": 41,
+  "release_days": 16,
+  "total": 8090,
+  "stake": 44343,
+  "per_release_day": 506,
+  "per_calendar_day": 14.6,
+  "pct_per_dollar": 18.2
+ },
+ "us_pce_gdp|cap1000|L5": {
+  "events": 12,
+  "release_days": 6,
+  "total": 2105,
+  "stake": 11090,
+  "per_release_day": 351,
+  "per_calendar_day": 3.8,
+  "pct_per_dollar": 19.0
+ },
+ "us_surveys_other|cap1000|L5": {
+  "events": 24,
+  "release_days": 23,
+  "total": 1617,
+  "stake": 6362,
+  "per_release_day": 70,
+  "per_calendar_day": 2.9,
+  "pct_per_dollar": 25.4
+ },
+ "ALL|cap1000|L5": {
+  "events": 105,
+  "release_days": 64,
+  "total": 19032,
+  "stake": 94079,
+  "per_release_day": 297,
+  "per_calendar_day": 34.4,
+  "pct_per_dollar": 20.2
+ },
+ "us_jobs|cap1000|L15": {
+  "events": 28,
+  "release_days": 19,
+  "total": 5672,
+  "stake": 19176,
+  "per_release_day": 299,
+  "per_calendar_day": 10.3,
+  "pct_per_dollar": 29.6
+ },
+ "us_cpi_prices|cap1000|L15": {
+  "events": 41,
+  "release_days": 16,
+  "total": 5508,
+  "stake": 25446,
+  "per_release_day": 344,
+  "per_calendar_day": 10.0,
+  "pct_per_dollar": 21.6
+ },
+ "us_pce_gdp|cap1000|L15": {
+  "events": 12,
+  "release_days": 6,
+  "total": 434,
+  "stake": 4371,
+  "per_release_day": 72,
+  "per_calendar_day": 0.8,
+  "pct_per_dollar": 9.9
+ },
+ "us_surveys_other|cap1000|L15": {
+  "events": 24,
+  "release_days": 23,
+  "total": 449,
+  "stake": 2756,
+  "per_release_day": 20,
+  "per_calendar_day": 0.8,
+  "pct_per_dollar": 16.3
+ },
+ "ALL|cap1000|L15": {
+  "events": 105,
+  "release_days": 64,
+  "total": 12064,
+  "stake": 51750,
+  "per_release_day": 188,
+  "per_calendar_day": 21.8,
+  "pct_per_dollar": 23.3
+ },
+ "us_jobs|cap1000|L60": {
+  "events": 28,
+  "release_days": 19,
+  "total": 159,
+  "stake": 1505,
+  "per_release_day": 8,
+  "per_calendar_day": 0.3,
+  "pct_per_dollar": 10.6
+ },
+ "us_cpi_prices|cap1000|L60": {
+  "events": 41,
+  "release_days": 16,
+  "total": 623,
+  "stake": 4958,
+  "per_release_day": 39,
+  "per_calendar_day": 1.1,
+  "pct_per_dollar": 12.6
+ },
+ "us_pce_gdp|cap1000|L60": {
+  "events": 12,
+  "release_days": 6,
+  "total": 0,
+  "stake": 3,
+  "per_release_day": 0,
+  "per_calendar_day": 0.0,
+  "pct_per_dollar": 4.0
+ },
+ "us_surveys_other|cap1000|L60": {
+  "events": 24,
+  "release_days": 23,
+  "total": 250,
+  "stake": 1218,
+  "per_release_day": 11,
+  "per_calendar_day": 0.5,
+  "pct_per_dollar": 20.5
+ },
+ "ALL|cap1000|L60": {
+  "events": 105,
+  "release_days": 64,
+  "total": 1032,
+  "stake": 7684,
+  "per_release_day": 16,
+  "per_calendar_day": 1.9,
+  "pct_per_dollar": 13.4
+ }
+}

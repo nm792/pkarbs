@@ -1,0 +1,4 @@
+[
+ {"folder":"20261223T1330Z-X-core-pce-mom-november-2026","event":"US PCE and core PCE (Nov)","event_class":"US macro","release_ms":1798032600000,"source":"BEA scheduled 08:30 ET = 13:30:00Z (markets.jsonl release field; calendar, ms unverified)"},
+ {"folder":"20261223T1230Z-X-canada-gdp-october-2026-mom","event":"Canada GDP (Oct) m/m","event_class":"intl macro","release_ms":1798029000000,"source":"markets.jsonl release field 12:30:00Z (calendar; see window check, StatCan publishes 08:30 ET = 13:30Z)"}
+]

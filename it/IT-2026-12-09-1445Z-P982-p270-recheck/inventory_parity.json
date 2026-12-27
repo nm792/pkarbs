@@ -1,0 +1,25 @@
+{
+ "totals_p268": {
+  "hours": 372,
+  "truncated_hours": 11,
+  "cs2_matches": 357,
+  "cs2_with_inround": 322,
+  "cs2_paired": 46,
+  "dota2_matches": 144,
+  "first_hour": "2026111315",
+  "last_hour": "2026120418"
+ },
+ "totals_rebuilt": {
+  "hours": 372,
+  "truncated_hours": 11,
+  "cs2_matches": 357,
+  "cs2_with_inround": 322,
+  "cs2_paired": 46,
+  "dota2_matches": 144,
+  "first_hour": "2026111315",
+  "last_hour": "2026120418"
+ },
+ "only_in_p268": [],
+ "only_in_rebuilt": [],
+ "field_diffs": []
+}

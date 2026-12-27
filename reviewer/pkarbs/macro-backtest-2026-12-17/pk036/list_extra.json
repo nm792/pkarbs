@@ -1,0 +1,170 @@
+[
+ {
+  "group": "NONUS",
+  "series": "UK",
+  "slug": "sept-nov-unemployment-rate-uk",
+  "title": "Sept-Nov Unemployment Rate - U.K.",
+  "R": 1768892400.0,
+  "basis": "STANDING ONS 07:00 UK, date=Gamma endDate (title says UK; map had mislabelled it US)"
+ },
+ {
+  "group": "NONUS",
+  "series": "UK",
+  "slug": "oct-dec-unemployment-rate-uk",
+  "title": "Oct-Dec Unemployment Rate - U.K.",
+  "R": 1771311600.0,
+  "basis": "STANDING ONS 07:00 UK, date=Gamma endDate (title says UK; map had mislabelled it US)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Canada",
+  "slug": "january-unemployment-rate-canada",
+  "title": "January Unemployment Rate - Canada",
+  "R": 1770384600.0,
+  "basis": "STANDING StatCan 08:30 ET, date=Gamma endDate (title says Canada; map had mislabelled it US)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Canada",
+  "slug": "february-unemployment-rate-canada",
+  "title": "February Unemployment Rate - Canada",
+  "R": 1773405000.0,
+  "basis": "STANDING StatCan 08:30 ET, date=Gamma endDate (title says Canada; map had mislabelled it US)"
+ },
+ {
+  "group": "NONUS",
+  "series": "UK",
+  "slug": "nov-jan-unemployment-rate-uk",
+  "title": "Nov-Jan Unemployment Rate - U.K.",
+  "R": 1773903600.0,
+  "basis": "STANDING ONS 07:00 UK, date=Gamma endDate (title says UK; map had mislabelled it US)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Canada",
+  "slug": "november-2026-unemployment-rate-canada",
+  "title": "November 2026 Unemployment Rate - Canada",
+  "R": 1796391000.0,
+  "basis": "STANDING StatCan 08:30 ET, date=Gamma endDate (title says Canada; map had mislabelled it US)"
+ },
+ {
+  "group": "NONUS",
+  "series": "UK",
+  "slug": "aug-oct-unemployment-rate-uptkpt",
+  "title": "Aug-Oct Unemployment Rate - U.K.",
+  "R": 1797318000.0,
+  "basis": "STANDING ONS 07:00 UK, date=Gamma endDate (title says UK; map had mislabelled it US)"
+ },
+ {
+  "group": "CB",
+  "series": "SARB (South Africa)",
+  "slug": "south-african-reserve-bank-decision-in-july",
+  "title": "South African Reserve Bank decision in July?",
+  "R": 1784811600.0,
+  "basis": "IT CSV 2026-07-23 13:00Z (SARB, found by Gamma public-search; not in the event map)"
+ },
+ {
+  "group": "CB",
+  "series": "SARB (South Africa)",
+  "slug": "south-african-reserve-bank-decision-in-may",
+  "title": "South African Reserve Bank Decision in May?",
+  "R": 1779973200.0,
+  "basis": "IT CSV 2026-05-28 13:00Z (SARB, found by Gamma public-search; not in the event map)"
+ },
+ {
+  "group": "CB",
+  "series": "SARB (South Africa)",
+  "slug": "south-african-reserve-bank-decision-in-november-2026",
+  "title": "South African Reserve Bank Decision in November?",
+  "R": 1795093200.0,
+  "basis": "IT CSV 2026-11-19 13:00Z (SARB, found by Gamma public-search; not in the event map)"
+ },
+ {
+  "group": "CB",
+  "series": "SARB (South Africa)",
+  "slug": "south-african-reserve-bank-decision-in-september-20260723230203732",
+  "title": "South African Reserve Bank Decision in September?",
+  "R": 1790168400.0,
+  "basis": "IT CSV 2026-09-23 13:00Z (SARB, found by Gamma public-search; not in the event map)"
+ },
+ {
+  "group": "CB",
+  "series": "SARB (South Africa)",
+  "slug": "south-african-reserve-bank-decision-in-january",
+  "title": "South African Reserve Bank Decision in January?",
+  "R": 1769691600.0,
+  "basis": "IT CSV 2026-01-29 13:00Z (SARB, found by Gamma public-search; not in the event map)"
+ },
+ {
+  "group": "CB",
+  "series": "SARB (South Africa)",
+  "slug": "south-african-reserve-bank-decision-in-march",
+  "title": "South African Reserve Bank Decision in March?",
+  "R": 1774530000.0,
+  "basis": "IT CSV 2026-03-26 13:00Z (SARB, found by Gamma public-search; not in the event map)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Eurozone / Germany / France etc",
+  "slug": "october-unemployment-rate-eurozone",
+  "title": "October Unemployment Rate - Eurozone",
+  "R": 1764669600.0,
+  "basis": "STANDING Eurostat 11:00 CET, date=Gamma endDate (title says non-US; map had mislabelled it US)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Japan",
+  "slug": "december-2025-unemployment-rate-japan",
+  "title": "December 2025 Unemployment Rate - Japan",
+  "R": 1769729400.0,
+  "basis": "STANDING Japan Statistics Bureau 08:30 JST, date=Gamma endDate (title says non-US; map had mislabelled it US)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Japan",
+  "slug": "january-2026-unemployment-rate-japan",
+  "title": "January 2026 Unemployment Rate - Japan",
+  "R": 1772494200.0,
+  "basis": "STANDING Japan Statistics Bureau 08:30 JST, date=Gamma endDate (title says non-US; map had mislabelled it US)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Mexico",
+  "slug": "january-unemployment-rate-mexico",
+  "title": "January Unemployment Rate - Mexico",
+  "R": 1772107200.0,
+  "basis": "STANDING INEGI 06:00 CT, date=Gamma endDate (title says non-US; map had mislabelled it US)"
+ },
+ {
+  "group": "NONUS",
+  "series": "India",
+  "slug": "indian-unemployment-rate-updown-in-january",
+  "title": "Indian Unemployment Rate Up/Down in January?",
+  "R": 1771237800.0,
+  "basis": "NOMINAL MOSPI 16:00 IST (convention), date=Gamma endDate (title says non-US; map had mislabelled it US)"
+ },
+ {
+  "group": "NONUS",
+  "series": "India",
+  "slug": "indian-unemployment-rate-updown-in-february",
+  "title": "Indian Unemployment Rate Up/Down in February?",
+  "R": 1773657000.0,
+  "basis": "NOMINAL MOSPI 16:00 IST (convention), date=Gamma endDate (title says non-US; map had mislabelled it US)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Mexico",
+  "slug": "february-unemployment-rate-mexico",
+  "title": "February Unemployment Rate - Mexico",
+  "R": 1774612800.0,
+  "basis": "STANDING INEGI 06:00 CT, date=Gamma endDate (title says non-US; map had mislabelled it US)"
+ },
+ {
+  "group": "NONUS",
+  "series": "Japan",
+  "slug": "february-unemployment-rate-japan",
+  "title": "February Unemployment Rate - Japan",
+  "R": 1774913400.0,
+  "basis": "STANDING Japan Statistics Bureau 08:30 JST, date=Gamma endDate (title says non-US; map had mislabelled it US)"
+ }
+]

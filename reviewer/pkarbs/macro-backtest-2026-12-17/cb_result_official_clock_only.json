@@ -1,0 +1,114 @@
+{
+ "ALL|cap200|L2": {
+  "events": 108,
+  "with_fills": 33,
+  "total": 3143,
+  "stake": 9486,
+  "per_cal_day": 5.7
+ },
+ "VALID|cap200|L2": {
+  "events": 39,
+  "with_fills": 24,
+  "total": 2624,
+  "stake": 7326,
+  "per_cal_day": 4.7
+ },
+ "ALL|cap200|L5": {
+  "events": 108,
+  "with_fills": 32,
+  "total": 3074,
+  "stake": 8919,
+  "per_cal_day": 5.6
+ },
+ "VALID|cap200|L5": {
+  "events": 39,
+  "with_fills": 23,
+  "total": 2589,
+  "stake": 6960,
+  "per_cal_day": 4.7
+ },
+ "ALL|cap200|L15": {
+  "events": 108,
+  "with_fills": 19,
+  "total": 1751,
+  "stake": 4866,
+  "per_cal_day": 3.2
+ },
+ "VALID|cap200|L15": {
+  "events": 39,
+  "with_fills": 13,
+  "total": 1336,
+  "stake": 3706,
+  "per_cal_day": 2.4
+ },
+ "ALL|cap200|L60": {
+  "events": 108,
+  "with_fills": 11,
+  "total": 4868,
+  "stake": 1626,
+  "per_cal_day": 8.8
+ },
+ "VALID|cap200|L60": {
+  "events": 39,
+  "with_fills": 6,
+  "total": 4585,
+  "stake": 714,
+  "per_cal_day": 8.3
+ },
+ "ALL|cap1000|L2": {
+  "events": 108,
+  "with_fills": 33,
+  "total": 6723,
+  "stake": 26059,
+  "per_cal_day": 12.2
+ },
+ "VALID|cap1000|L2": {
+  "events": 39,
+  "with_fills": 24,
+  "total": 5684,
+  "stake": 18325,
+  "per_cal_day": 10.3
+ },
+ "ALL|cap1000|L5": {
+  "events": 108,
+  "with_fills": 32,
+  "total": 6529,
+  "stake": 23892,
+  "per_cal_day": 11.8
+ },
+ "VALID|cap1000|L5": {
+  "events": 39,
+  "with_fills": 23,
+  "total": 5658,
+  "stake": 17158,
+  "per_cal_day": 10.2
+ },
+ "ALL|cap1000|L15": {
+  "events": 108,
+  "with_fills": 19,
+  "total": 2100,
+  "stake": 8667,
+  "per_cal_day": 3.8
+ },
+ "VALID|cap1000|L15": {
+  "events": 39,
+  "with_fills": 13,
+  "total": 1561,
+  "stake": 5810,
+  "per_cal_day": 2.8
+ },
+ "ALL|cap1000|L60": {
+  "events": 108,
+  "with_fills": 11,
+  "total": 5116,
+  "stake": 3453,
+  "per_cal_day": 9.3
+ },
+ "VALID|cap1000|L60": {
+  "events": 39,
+  "with_fills": 6,
+  "total": 4622,
+  "stake": 1643,
+  "per_cal_day": 8.4
+ }
+}

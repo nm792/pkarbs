@@ -1,0 +1,32 @@
+events 2134 excluded outside period 10
+region | scored | tape | valid | valid-with-fills | B $/day | A $/day | B3 $/day (L2)
+CB nominal clock: BCB Copom (Brazil) | 10 | 10 | 0 | 0 | 0 0.0 | 0 0.0 | 0 0.0
+CB nominal clock: Bank of Japan | 9 | 9 | 0 | 0 | 0 0.0 | 0 0.0 | 0 0.0
+CB nominal clock: Bank of Korea | 8 | 8 | 0 | 0 | 0 0.0 | 0 0.0 | 0 0.0
+CB nominal clock: PBoC (China LPR) | 4 | 4 | 0 | 0 | 0 0.0 | 0 0.0 | 0 0.0
+CB nominal clock: Reserve Bank of India | 5 | 5 | 0 | 0 | 0 0.0 | 0 0.0 | 0 0.0
+CB official clock: Bank of Canada | 11 | 11 | 6 | 2 | 461 0.8 | 412 0.7 | 0 0.0
+CB official clock: Bank of England | 10 | 10 | 4 | 1 | 19 0.0 | 17 0.0 | 0 0.0
+CB official clock: Banxico | 8 | 8 | 6 | 4 | 515 0.9 | 438 0.8 | 188 0.3
+CB official clock: ECB | 11 | 11 | 3 | 0 | 0 0.0 | 0 0.0 | 0 0.0
+CB official clock: FOMC / Fed rate decision | 47 | 47 | 14 | 13 | 41154 74.4 | 28934 52.3 | 2876 5.2
+CB official clock: RBA | 8 | 8 | 3 | 3 | 170 0.3 | 168 0.3 | 0 0.0
+CB official clock: RBNZ | 7 | 7 | 2 | 1 | 3701 6.7 | 2043 3.7 | 3121 5.6
+CB official clock: SARB (South Africa) | 6 | 6 | 0 | 0 | 0 0.0 | 0 0.0 | 0 0.0
+CB official clock: SNB | 3 | 3 | 1 | 0 | 0 0.0 | 0 0.0 | 0 0.0
+CORP EPS beat | 1468 | 1468 | 23 | 17 | 4455 8.1 | 3249 5.9 | 3084 5.6
+CORP KPI | 245 | 243 | 32 | 26 | 1001 1.8 | 947 1.7 | 622 1.1
+NON-US macro: Argentina | 17 | 17 | 8 | 8 | 731 1.3 | 633 1.1 | 451 0.8
+NON-US macro: Brazil | 6 | 6 | 2 | 2 | 350 0.6 | 187 0.3 | 296 0.5
+NON-US macro: Canada | 12 | 12 | 10 | 9 | 396 0.7 | 396 0.7 | 89 0.2
+NON-US macro: China | 24 | 24 | 5 | 5 | 1252 2.3 | 779 1.4 | 658 1.2
+NON-US macro: Eurozone / Germany / France etc | 14 | 14 | 4 | 4 | 269 0.5 | 228 0.4 | 154 0.3
+NON-US macro: India | 2 | 2 | 0 | 0 | 0 0.0 | 0 0.0 | 0 0.0
+NON-US macro: Japan | 7 | 7 | 4 | 4 | 1223 2.2 | 1052 1.9 | 884 1.6
+NON-US macro: Mexico | 6 | 6 | 4 | 4 | 279 0.5 | 222 0.4 | 144 0.3
+NON-US macro: South Korea | 4 | 4 | 0 | 0 | 0 0.0 | 0 0.0 | 0 0.0
+NON-US macro: UK | 15 | 15 | 9 | 7 | 1498 2.7 | 279 0.5 | 1263 2.3
+US: us_cpi_prices | 80 | 80 | 41 | 41 | 23674 42.8 | 12875 23.3 | 9904 17.9
+US: us_jobs | 41 | 41 | 28 | 28 | 16061 29.0 | 10656 19.3 | 10990 19.9
+US: us_pce_gdp | 19 | 19 | 12 | 11 | 4832 8.7 | 3144 5.7 | 3474 6.3
+US: us_surveys_other | 27 | 27 | 24 | 24 | 5839 10.6 | 5085 9.2 | 2637 4.8

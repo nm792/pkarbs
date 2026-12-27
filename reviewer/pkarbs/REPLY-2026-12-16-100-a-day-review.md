@@ -1,0 +1,28 @@
+# REPLY 16 December 2026: P1041 and every PK line against $100/day (from data already held; no new run)
+
+**Goal:** find and build an automated, un-publicised edge worth $500/day; the question here is which PK lines can reach $100/day and what is blocking each.
+**Where we stand (measured):** no PK line has a proven edge. Best evidence: macro pickoff paper replays on 2 releases (Core PCE 25 Nov +$91.62 on $130.80 staked, 3 fills; jobs 4 Dec +$108.44 on $600.79, 9 fills, L 0.5 s; replay.jsonl a1f6adefde, I-50, PK-010). Sources: STRATEGY.md and PNL.md lines through 15 Dec 22:10Z (codification d8bb0e85f3), register PK-001 to PK-014. Checked against the four gates (G1 to G4, gate/GATES-PK-TESTS-2026-12-14.md).
+**Matters most:** the only line whose one extra data point changes the answer cheaply is the macro pickoff, and its recorder has no visible owner: no it/ order file existed for the 14 Dec recording spec, and IT-STATUS (16 Dec 00:59Z) lists no row for it. Filed today: it/00-RUN-ORDER-PK-release-recording-2026-12-16.md.
+
+## P1041 report-window pickoff (earnings beat): CLOSED, nothing to run
+- Found: report-window entries looked like +22% to +29% per $ (176 to 205 trades) but were priced at the LAST TRADE (SCREEN, not executable; PK-003). At the YES ask the later half loses at every entry time, -22.2% per $ in the report window, ask 5.6c to 10.5c above last trade (PK-004; **source file still not located: UNSUPPORTED**). Outcome-free evening-before entry +15.2% per $ on 263 trades, p 0.088, later half -7.0% (PK-002).
+- Data supports now: no edge at the ask. Only 1 to 3 of 36 settled recorded markets qualify (PK-005, count from Duet, not re-derived), so no replay can decide. Nick closed it 14 Dec 14:04Z (PK-006). report_window_replay.py (20 planted checks) stays unused.
+- Stand-alone $/day: none. Stack layer: no. Next test: none unless Nick reopens; to reopen it needs a source for PK-004 and about 100 qualifying recorded markets (G3). Owner: nobody.
+
+## Every line against $100/day (figures: unit and sample as stated; "paper" = Nautilus or offline sim)
+| Line | Found | Data supports now | Stand-alone $/day | Next test | Owner |
+|---|---|---|---|---|---|
+| Macro release pickoff (row 7) | +$91.62 on $130.80 (PCE 25 Nov, 3 fills); +$108.44 on $600.79 (jobs 4 Dec, 9 fills; +$77.68 at L 2 s, 0 fills at 5 s). 2 of 8 releases | UNPROVEN (G3 fails). L unmeasured (10 Dec CPI poll: 50 of 54 got HTTP 503). One release is about $100 paper, but exact-time macro releases are a few per month, so about $100 on a release day and $0 between: **cannot reach $100/day alone**; STRATEGY says $10-30/day on macro days | none stated (UNSUPPORTED) | record 8 macro releases, measure L at the 8 Jan jobs print at 0.1 s polling | IT records, PK scores |
+| MECE buy-all-NO (row 4) | Old build +$132.43 on 81 sets, one set +$89.98; without it +$3.72 on 85 sets (95% -$1.17 to +$4.00). Running build (no in-play) -$43.85 cumulative, 7 settled (15 Dec PNL) | UNPROVEN, near zero; code fidelity UNKNOWN (Prime-only patch; --no-inplay not confirmed running) | about $0-1 | about 30 settled sets of the running build; IT must confirm its argv | IT confirms, PK scores |
+| Mentions (row 2) | Frozen rule on Nautilus 30 Nov-3 Dec: -$3,783.27 on 242 fills, 1 won. Gate cell: -$0.93 on 5 bets | FAILED as a taker rule; backtest +$1,378.67 on 175 bets is a print-based FLOOR | negative | stop rule 24 Dec (100 events or 14 days; will not reach 100) | PK closes on 24 Dec unless Nick says otherwise |
+| Late-resolving (row 6) | LATE-P3 final -$314.48 on 68 settled (43 wins), stopped 14 Dec (P1560); P3-D1 +$190.14 on 12; J1 -$5.86 on 124; LATE +$24.88 on 92 | no cell passes its exact test (P3 p 0.27 on 6 Dec); sizes $15 | about $0-2 | none until a cell reaches its pre-set n | IT runs, PK scores |
+| PandaScore CS2 kills (row 9) | P982: d_mid +0.09c (95% -0.02 to +0.20) on 3,655 events, 45 matches, vs about 4.3c cost; executable -$18.86 per $200 trade (PK-012) | does not beat the book; replaces the P270 +0.6c residual | negative | death-counter arm P1022 (expected null): see it/REPLY-2026-12-16-P1022-gates.md | IT runs, PK scores |
+| Perp catch-up (row 1) | +0.61c per share on 5 live trades (24 Nov) | UNPROVEN, needs a few hundred trades | about $2-4 FLOOR (print-based) | none queued | none |
+| Weekend perps / NVDA gap fade (rows 13, 14) | leg B equity +167 bp net on 5 signals, one weekend (+$16.70 at $200); NVDA gap fade 17 qualifying weekends, mean -125.6 bp (95% -438 to +87), INCONCLUSIVE; weekly "hit" family closed 23 Nov | no edge shown; the gap continued on the two largest | none | more weekends only | closed unless Nick reopens |
+| Goalserve, Dota, RN1-style (rows 8, 10, 12, 15) | Goalserve and Dota: no lead; RN1 taker +12.0% on $956K, interval spans 0, our timing overlap 0 | closed or parked | none | none | none |
+| ONSET / metric pickoff (row 16) | indicative only, e.g. tweets $57/day at L 5 s with hindsight R | UNPROVEN, R defined from price | UNSUPPORTED | needs R = first-public time (webb T113 skipped by Nick) | PK if Nick reopens |
+
+## Plain reading
+- Nothing here reaches $100/day stand-alone, and no figure above is a proven $/day. The nearest is the macro pickoff at about $100 per release day, UNPROVEN, 2 of 8 releases.
+- The blocker for the only live lead is data, not analysis: 6 releases to go and an L measurement that depends on 8 Jan. Every other line is closed, near zero or waiting on n it will not reach by its own stop date.
+- Confidence 7/10. Not re-derived today: PK-004, PK-005, the 15 Dec PNL figures (read from STRATEGY.md codification lines). To reach 9: PK-004's source file; IT's replies on the recording order.

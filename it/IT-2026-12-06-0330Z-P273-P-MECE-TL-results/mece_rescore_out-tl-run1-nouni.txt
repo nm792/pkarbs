@@ -1,0 +1,66 @@
+{"sid": "MECE-032", "file": "/mnt/HC_Volume_107257520/pkarbs/scratch/mece-tl/runs/tl-fills-hourly-e6e7bbb4dc.csv", "t0": 1796198289.328408, "phase": "UNKNOWN", "legs": 10, "sets": 1.95, "balanced": false, "sold": 73.7, "zero_fill_legs": 1, "pnl": -7.391259999999999, "open": false}
+{"sid": "MECE-032", "file": "/mnt/HC_Volume_107257520/pkarbs/scratch/mece-tl/runs/tl-fills-hourly-e6e7bbb4dc.csv", "t0": 1796222692.784711, "phase": "UNKNOWN", "legs": 1, "sets": 5.0, "balanced": true, "sold": 5.0, "zero_fill_legs": 10, "pnl": -0.12057999999999947, "open": false}
+{"sid": "MECE-054", "file": "/mnt/HC_Volume_107257520/pkarbs/scratch/mece-tl/runs/tl-fills-hourly-e6e7bbb4dc.csv", "t0": 1796209873.986956, "phase": "INPLAY", "legs": 3, "sets": 5.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": null, "open": true}
+{"sid": "MECE-054", "file": "/mnt/HC_Volume_107257520/pkarbs/scratch/mece-tl/runs/tl-fills-hourly-e6e7bbb4dc.csv", "t0": 1796222042.486197, "phase": "INPLAY", "legs": 3, "sets": 16.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": null, "open": true}
+{
+ "ALL": {
+  "fires": 4,
+  "settled": 2,
+  "open": 2,
+  "pnl": -7.51,
+  "balanced": 3,
+  "pnl_balanced": -0.12,
+  "pnl_unbalanced": -7.39,
+  "wins": 0
+ },
+ "phase_PREGAME": {
+  "fires": 0,
+  "settled": 0,
+  "open": 0,
+  "pnl": 0,
+  "balanced": 0,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": 0,
+  "wins": 0
+ },
+ "phase_INPLAY": {
+  "fires": 2,
+  "settled": 0,
+  "open": 2,
+  "pnl": 0,
+  "balanced": 2,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": 0,
+  "wins": 0
+ },
+ "phase_UNKNOWN": {
+  "fires": 2,
+  "settled": 2,
+  "open": 0,
+  "pnl": -7.51,
+  "balanced": 1,
+  "pnl_balanced": -0.12,
+  "pnl_unbalanced": -7.39,
+  "wins": 0
+ },
+ "A_no_inplay_buys": {
+  "fires": 0,
+  "settled": 0,
+  "open": 0,
+  "pnl": 0,
+  "balanced": 0,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": 0,
+  "wins": 0
+ },
+ "B_all_legs_equal_HINDSIGHT": {
+  "fires": 3,
+  "settled": 1,
+  "open": 2,
+  "pnl": -0.12,
+  "balanced": 3,
+  "pnl_balanced": -0.12,
+  "pnl_unbalanced": 0,
+  "wins": 0
+ }
+}

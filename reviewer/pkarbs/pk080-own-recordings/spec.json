@@ -1,0 +1,58 @@
+[
+ {
+  "folder": "20261215T1330Z-E-november-inflation-canada-monthly-202612",
+  "event": "Canada CPI",
+  "event_class": "intl macro",
+  "release_ms": 1797341400000,
+  "source": "StatCan scheduled 08:30 ET (calendar; ms unverified)"
+ },
+ {
+  "folder": "20261215T2300Z-E-south-korean-sa-unemployment-updown-in-n",
+  "event": "Korea unemployment",
+  "event_class": "intl macro",
+  "release_ms": 1797375600000,
+  "source": "scheduled per market file (calendar; ms unverified)"
+ },
+ {
+  "folder": "20261216T0700Z-E-november-inflation-uk-annual-20261216",
+  "event": "UK CPI",
+  "event_class": "intl macro",
+  "release_ms": 1797404400000,
+  "source": "ONS scheduled 07:00 UK (calendar; ms unverified)"
+ },
+ {
+  "folder": "20261217T1200Z-E-bank-of-england-decision-in-december-202",
+  "event": "Bank of England",
+  "event_class": "intl central bank",
+  "release_ms": 1797508800000,
+  "source": "BoE scheduled 12:00 UK (calendar; ms unverified)"
+ },
+ {
+  "folder": "20261217T1315Z-E-ecb-interest-rates-december-2026",
+  "event": "ECB",
+  "event_class": "intl central bank",
+  "release_ms": 1797513300000,
+  "source": "ECB scheduled 13:15Z (calendar; ms unverified)"
+ },
+ {
+  "folder": "20261217T1900Z-E-bank-of-mexico-decision-in-december-2026",
+  "event": "Bank of Mexico",
+  "event_class": "intl central bank",
+  "release_ms": 1797534000000,
+  "source": "Banxico scheduled 13:00 Mexico City (calendar; ms unverified)"
+ },
+ {
+  "folder": "20261217T2200Z-E-mu-quarterly-earnings-nongaap-eps-12-17-",
+  "event": "Micron EPS beat",
+  "event_class": "KPI EPS-beat",
+  "release_ms": 1797541320000,
+  "source": "PLACEHOLDER = SEC 8-K acceptance time; newswire time NOT found, so R is unverified (see scan)"
+ },
+ {
+  "folder": "20261218T1030Z-E-bank-of-russia-decision-in-december",
+  "event": "Bank of Russia",
+  "event_class": "intl central bank",
+  "release_ms": 1797589800000,
+  "source": "CBR scheduled 13:30 Moscow (calendar; ms unverified)"
+ }
+]

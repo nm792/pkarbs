@@ -1,0 +1,209 @@
+{"sid": "MECE-076", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796012823.273233, "phase": "UNKNOWN", "legs": 3, "sets": 10.0, "balanced": true, "sold": 0, "zero_fill_legs": 2, "pnl": null, "open": true}
+{"sid": "MECE-076", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796040447.330063, "phase": "UNKNOWN", "legs": 1, "sets": 10.0, "balanced": true, "sold": 0, "zero_fill_legs": null, "pnl": null, "open": true}
+{"sid": "MECE-016", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796029398.33716, "phase": "PREGAME", "legs": 3, "sets": 10.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 0.15417999999999932, "open": false}
+{"sid": "MECE-016", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796031426.933299, "phase": "PREGAME", "legs": 3, "sets": 5.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 0.034920000000000104, "open": false}
+{"sid": "MECE-016", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796031487.855248, "phase": "PREGAME", "legs": 2, "sets": 7.15, "balanced": false, "sold": 0, "zero_fill_legs": 1, "pnl": -0.07835999999999994, "open": false}
+{"sid": "MECE-016", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796031987.980893, "phase": "PREGAME", "legs": 3, "sets": 5.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 0.042600000000000075, "open": false}
+{"sid": "MECE-016", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796032083.501585, "phase": "PREGAME", "legs": 2, "sets": 10.0, "balanced": false, "sold": 0, "zero_fill_legs": 1, "pnl": -0.07091999999999996, "open": false}
+{"sid": "MECE-016", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796035558.72716, "phase": "PREGAME", "legs": 3, "sets": 20.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 0.8813999999999991, "open": false}
+{"sid": "MECE-016", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796035672.589111, "phase": "PREGAME", "legs": 3, "sets": 5.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 0.02405000000000006, "open": false}
+{"sid": "MECE-016", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796036833.389579, "phase": "PREGAME", "legs": 3, "sets": 20.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 0.07648000000000055, "open": false}
+{"sid": "MECE-016", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796049368.214162, "phase": "PREGAME", "legs": 3, "sets": 20.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 0.003110000000000168, "open": false}
+{"sid": "MECE-016", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796049940.656258, "phase": "PREGAME", "legs": 2, "sets": 0.66, "balanced": false, "sold": 0, "zero_fill_legs": 1, "pnl": -0.11316999999999999, "open": false}
+{"sid": "MECE-016", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796077598.64938, "phase": "INPLAY", "legs": 1, "sets": 20.0, "balanced": true, "sold": 0, "zero_fill_legs": 2, "pnl": 0.19010000000000019, "open": false}
+{"sid": "MECE-082", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796041520.811843, "phase": "INPLAY", "legs": 3, "sets": 5.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 0.0021199999999996777, "open": false}
+{"sid": "MECE-082", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796042159.965154, "phase": "INPLAY", "legs": 3, "sets": 5.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 0.016370000000000662, "open": false}
+{"sid": "MECE-082", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796042309.244142, "phase": "INPLAY", "legs": 1, "sets": 5.0, "balanced": true, "sold": 0, "zero_fill_legs": 2, "pnl": -2.21128, "open": false}
+{"sid": "MECE-082", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796042468.797753, "phase": "INPLAY", "legs": 3, "sets": 18.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 0.29864000000000157, "open": false}
+{"sid": "MECE-082", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796042565.561847, "phase": "INPLAY", "legs": 3, "sets": 10.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 0.02505000000000024, "open": false}
+{"sid": "MECE-082", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796043177.77782, "phase": "INPLAY", "legs": 3, "sets": 4.99, "balanced": false, "sold": 0, "zero_fill_legs": 0, "pnl": 0.1862999999999975, "open": false}
+{"sid": "MECE-021", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796043173.75893, "phase": "UNKNOWN", "legs": 8, "sets": 0.17, "balanced": false, "sold": 0, "zero_fill_legs": 3, "pnl": -1.0050200000000005, "open": false}
+{"sid": "MECE-023", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796045532.384172, "phase": "UNKNOWN", "legs": 5, "sets": 6.98, "balanced": false, "sold": 0, "zero_fill_legs": 2, "pnl": -6.28039, "open": false}
+{"sid": "MECE-077", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796055992.515541, "phase": "INPLAY", "legs": 2, "sets": 9.0, "balanced": true, "sold": 0, "zero_fill_legs": 1, "pnl": 7.451, "open": false}
+{"sid": "MECE-077", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796056066.797016, "phase": "INPLAY", "legs": 3, "sets": 9.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 0.004579999999999584, "open": false}
+{"sid": "MECE-077", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796056388.138541, "phase": "INPLAY", "legs": 3, "sets": 13.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 0.02564000000000144, "open": false}
+{"sid": "MECE-077", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796059078.179273, "phase": "INPLAY", "legs": 2, "sets": 5.0, "balanced": true, "sold": 0, "zero_fill_legs": 1, "pnl": 3.5441399999999996, "open": false}
+{"sid": "MECE-077", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796059251.490352, "phase": "INPLAY", "legs": 3, "sets": 5.56, "balanced": false, "sold": 0, "zero_fill_legs": 0, "pnl": 0.3238700000000003, "open": false}
+{"sid": "MECE-077", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796060689.256161, "phase": "INPLAY", "legs": 3, "sets": 10.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 0.09006999999999948, "open": false}
+{"sid": "MECE-077", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796060943.135699, "phase": "INPLAY", "legs": 2, "sets": 10.0, "balanced": true, "sold": 0, "zero_fill_legs": 1, "pnl": -0.2507499999999996, "open": false}
+{"sid": "MECE-077", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796061010.509334, "phase": "INPLAY", "legs": 1, "sets": 5.0, "balanced": true, "sold": 0, "zero_fill_legs": 2, "pnl": 0.14272000000000012, "open": false}
+{"sid": "MECE-077", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796061155.162393, "phase": "INPLAY", "legs": 2, "sets": 8.0, "balanced": true, "sold": 0, "zero_fill_legs": 1, "pnl": 0.5491599999999996, "open": false}
+{"sid": "MECE-022", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796060200.124896, "phase": "INPLAY", "legs": 1, "sets": 14.0, "balanced": true, "sold": 0, "zero_fill_legs": 2, "pnl": -4.347, "open": false}
+{"sid": "MECE-022", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796065522.273489, "phase": "INPLAY", "legs": 2, "sets": 10.0, "balanced": true, "sold": 0, "zero_fill_legs": 1, "pnl": -0.3409999999999995, "open": false}
+{"sid": "MECE-022", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796065586.138067, "phase": "INPLAY", "legs": 3, "sets": 29.0, "balanced": false, "sold": 0, "zero_fill_legs": 0, "pnl": 0.39392000000000216, "open": false}
+{"sid": "MECE-022", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796065666.792589, "phase": "INPLAY", "legs": 3, "sets": 69.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 0.07185000000000485, "open": false}
+{"sid": "MECE-040", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796064218.612719, "phase": "INPLAY", "legs": 2, "sets": 10.0, "balanced": true, "sold": 0, "zero_fill_legs": 1, "pnl": -0.7595499999999997, "open": false}
+{"sid": "MECE-064", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796064539.731837, "phase": "UNKNOWN", "legs": 4, "sets": 7.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 0.002960000000000119, "open": false}
+{"sid": "MECE-025", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796068426.575434, "phase": "INPLAY", "legs": 2, "sets": 36.0, "balanced": true, "sold": 0, "zero_fill_legs": 1, "pnl": 11.38626, "open": false}
+{"sid": "MECE-027", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796070043.969178, "phase": "INPLAY", "legs": 3, "sets": 20.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 0.8078999999999992, "open": false}
+{"sid": "MECE-027", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796074591.159239, "phase": "INPLAY", "legs": 2, "sets": 7.0, "balanced": true, "sold": 0, "zero_fill_legs": 1, "pnl": -0.56637, "open": false}
+{"sid": "MECE-027", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796075274.326153, "phase": "INPLAY", "legs": 2, "sets": 6.0, "balanced": true, "sold": 0, "zero_fill_legs": 1, "pnl": 1.8480000000000003, "open": false}
+{"sid": "MECE-027", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796075514.707704, "phase": "INPLAY", "legs": 3, "sets": 75.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 0.4233800000000032, "open": false}
+{"sid": "MECE-027", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796075654.125059, "phase": "INPLAY", "legs": 2, "sets": 10.0, "balanced": true, "sold": 0, "zero_fill_legs": 1, "pnl": -0.09545, "open": false}
+{"sid": "MECE-079", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796072585.834907, "phase": "INPLAY", "legs": 2, "sets": 6.0, "balanced": true, "sold": 0, "zero_fill_legs": 1, "pnl": 4.6733400000000005, "open": false}
+{"sid": "MECE-079", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796074032.621976, "phase": "INPLAY", "legs": 3, "sets": 48.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 1.7224799999999973, "open": false}
+{"sid": "MECE-079", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796075173.381559, "phase": "INPLAY", "legs": 3, "sets": 5.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 0.048450000000000215, "open": false}
+{"sid": "MECE-079", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796076664.768681, "phase": "INPLAY", "legs": 3, "sets": 5.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 0.8260700000000001, "open": false}
+{"sid": "MECE-079", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796076889.206547, "phase": "INPLAY", "legs": 3, "sets": 5.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 0.006559999999999955, "open": false}
+{"sid": "MECE-031", "file": "/mnt/HC_Volume_107257520/pkarbs/mm/live-20261129/fills.csv", "t0": 1796075032.666753, "phase": "INPLAY", "legs": 3, "sets": 10.0, "balanced": true, "sold": 0, "zero_fill_legs": 0, "pnl": 0.00422000000000014, "open": false}
+{
+ "ALL": {
+  "fires": 48,
+  "settled": 46,
+  "open": 2,
+  "pnl": 20.16,
+  "balanced": 40,
+  "pnl_balanced": 26.81,
+  "pnl_unbalanced": -6.64,
+  "wins": 34
+ },
+ "phase_PREGAME": {
+  "fires": 10,
+  "settled": 10,
+  "open": 0,
+  "pnl": 0.95,
+  "balanced": 7,
+  "pnl_balanced": 1.22,
+  "pnl_unbalanced": -0.26,
+  "wins": 7
+ },
+ "phase_INPLAY": {
+  "fires": 33,
+  "settled": 33,
+  "open": 0,
+  "pnl": 26.49,
+  "balanced": 30,
+  "pnl_balanced": 25.59,
+  "pnl_unbalanced": 0.9,
+  "wins": 26
+ },
+ "phase_UNKNOWN": {
+  "fires": 5,
+  "settled": 3,
+  "open": 2,
+  "pnl": -7.28,
+  "balanced": 3,
+  "pnl_balanced": 0.0,
+  "pnl_unbalanced": -7.29,
+  "wins": 1
+ },
+ "A_no_inplay_buys": {
+  "fires": 10,
+  "settled": 10,
+  "open": 0,
+  "pnl": 0.95,
+  "balanced": 7,
+  "pnl_balanced": 1.22,
+  "pnl_unbalanced": -0.26,
+  "wins": 7
+ },
+ "B_all_legs_equal_HINDSIGHT": {
+  "fires": 40,
+  "settled": 38,
+  "open": 2,
+  "pnl": 26.81,
+  "balanced": 40,
+  "pnl_balanced": 26.81,
+  "pnl_unbalanced": 0,
+  "wins": 31
+ },
+ "C_k1_age0": {
+  "fires": 1,
+  "settled": 1,
+  "open": 0,
+  "pnl": -6.28,
+  "balanced": 0,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": -6.28,
+  "wins": 0,
+  "considered": 41
+ },
+ "C_k1_age5": {
+  "fires": 1,
+  "settled": 1,
+  "open": 0,
+  "pnl": -6.28,
+  "balanced": 0,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": -6.28,
+  "wins": 0,
+  "considered": 41
+ },
+ "C_k1_age30": {
+  "fires": 0,
+  "settled": 0,
+  "open": 0,
+  "pnl": 0,
+  "balanced": 0,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": 0,
+  "wins": 0,
+  "considered": 41
+ },
+ "C_k2_age0": {
+  "fires": 1,
+  "settled": 1,
+  "open": 0,
+  "pnl": -6.28,
+  "balanced": 0,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": -6.28,
+  "wins": 0,
+  "considered": 41
+ },
+ "C_k2_age5": {
+  "fires": 1,
+  "settled": 1,
+  "open": 0,
+  "pnl": -6.28,
+  "balanced": 0,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": -6.28,
+  "wins": 0,
+  "considered": 41
+ },
+ "C_k2_age30": {
+  "fires": 0,
+  "settled": 0,
+  "open": 0,
+  "pnl": 0,
+  "balanced": 0,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": 0,
+  "wins": 0,
+  "considered": 41
+ },
+ "C_k3_age0": {
+  "fires": 1,
+  "settled": 1,
+  "open": 0,
+  "pnl": -6.28,
+  "balanced": 0,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": -6.28,
+  "wins": 0,
+  "considered": 41
+ },
+ "C_k3_age5": {
+  "fires": 1,
+  "settled": 1,
+  "open": 0,
+  "pnl": -6.28,
+  "balanced": 0,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": -6.28,
+  "wins": 0,
+  "considered": 41
+ },
+ "C_k3_age30": {
+  "fires": 0,
+  "settled": 0,
+  "open": 0,
+  "pnl": 0,
+  "balanced": 0,
+  "pnl_balanced": 0,
+  "pnl_unbalanced": 0,
+  "wins": 0,
+  "considered": 41
+ }
+}

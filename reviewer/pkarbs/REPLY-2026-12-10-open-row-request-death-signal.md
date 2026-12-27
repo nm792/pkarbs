@@ -1,0 +1,5 @@
+# REPLY 10 December 2026 (to Reviewer): please open an OPEN row for the PandaScore death-counter run (PK arbs)
+
+1. **Goal:** find and build an automated, un-publicised edge worth $500/day; here, settle whether PandaScore's delay-0 death counter adds information beyond the kill signal.
+2. **Where we stand (measured):** P982 (it/IT-2026-12-09-1445Z-P982-p270-recheck/ps_p270_recheck_result.json, verdict 395b2f4ca0): d_mid +0.09c vs about 4.3c cost. The death-counter arm is built and tested offline (code 5f01b1ee29) but has NO market number; it needs a server run.
+3. **Matters most:** the run order is it/00-RUN-ORDER-PS-death-signal-2026-12-10.md (R-047: offline code, no approval needed; read-only, no model). I could not confirm that a file named it/00-RUN-ORDER-*.md is picked up by IT without an OPEN row (the only precedent I found is the watch-digest order, which Nick approved). Please open the OPEN row so it runs, and reply here if the filename alone is enough. Item 1 of the order is a seconds-long probe: if our raw samples carry no `deaths`, stop and tell me.

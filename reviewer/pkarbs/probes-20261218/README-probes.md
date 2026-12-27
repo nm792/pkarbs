@@ -1,0 +1,24 @@
+# Probe pack for a 3-minute Fable run (PK, 18 Dec 2026)
+Built from PUBLIC trade tapes (Polymarket data-api v2/trades, taker side assumed, whole-second stamps) and the Prime P1041 replay heads. Code: pkarbs reviewer branch, reviewer/pkarbs/macro-backtest-2026-12-17/ (probe_extract.py, cb_bt.py, macro_bt.py) and reviewer/pkarbs/p1041-replay-20261217/. Total pack size under 100 KB. Nothing here is a trading result; each file is data plus a question.
+
+## Probe 1 (rank 1): how fast do release prices reprice and who moves first?  Unlocks: the whole macro/central-bank layer (+$19/calendar day at $200 cap, L 2 s, PK-022; $0.6 at L 60 s)
+File: macro_cb_reprice_events.csv (261 events: 142 US macro releases, 119 central-bank decisions, 6 Jun 2025 to 10 Dec 2026; summary in macro_cb_reprice_summary.json). Columns in probe_extract.py header. wp = price of the resolved-winning token.
+First numbers (burst-valid events only: at least 5 prints in 60 s after R and 3x the prior 120 s; US macro n 93, central bank n 39): median first print 8 s after R (US) and 7 s (central bank); wp reaches 0.90 at median 8 s and 7 s, 75th percentile 15 s and 14 s. First mover that lifts the winner 5 points: taker BUY of the winning token in 53 of 64 US events with a mover, 14 of 20 central bank; 8 and 6 are BUY of the losing token (wrong-way).
+Question to ask Fable: within the 6 to 15 s window, what separates events where a taker can still buy the winner at or below 0.80 (column stale_usd) from events already repriced? Test against pre_wp (was it priced in), release type, n_pre120 (pre-release activity), year. Give a rule that uses only data known before R, and the $/event it implies at $200 cap. Required output: sample size per bucket, and which buckets are n under 10.
+Builds on: PK-021, PK-022, PK-023, PK-010 (PCE +$91.62, jobs +$108.44 replays), and this report's PK-026 (central banks).
+
+## Probe 2 (rank 2): depth at stale prices  Unlocks: sizing, $19 to $39 per calendar day (cap $200 to $1,000, same file as above)
+Same CSV, columns buy_sh_0_10, stale_sh_0_10, stale_sh_10_60, stale_usd (taker-bought winning-token shares at price at or below 0.80, $). Total stale $ in burst-valid events: US macro $51,571 over 93 events (median $111 per event, 75th percentile $534; 64 events have any), central bank $6,589 over 39 events (14 with any).
+Question: is stale depth concentrated in few events (top 5 share), in the first 10 s or 10 to 60 s, and in which release types? What fraction of the $42,747 staked in PK-022 sat in the top 10 events? If 5 events carry most of it, the $19 per calendar day is fragile; say so with a bootstrap over events (release-day clusters).
+Builds on: PK-022, PK-025.
+
+**CORRECTION 18 Dec 02:00Z (PK-030): the P1913 replay below is NOT the P1041 spec (wrong script, no 0.03 floor, no R+300 s). Do not quote its -77.4%. The rerun as typed is ordered (PK-P1041-REPLAY-2). Public-tape P1041 at the spec band is 13 trades, -84.0% per $ (PK-017).**
+
+## Probe 3 (rank 3): earnings reports, stale 1c asks and who is on the book  Unlocks: little (n 13 of 46 markets); but settles whether recorded books show anything the public tape cannot
+File: earnings_p1041_replay_heads_of_8.md = first 18 lines of each of 8 Prime replay outputs (recorded P121 books, 46 to 47 earnings-beat markets, book span 8.9 to 22.9 days, rule: buy YES under 50c at the recorded ask, $200 cap). Full files stay on Prime (/mnt/HC_Volume_107257520/pkarbs/p1041-replay-20261217/eb_*.txt); the 400 MB books file is too large for a pack.
+Numbers: entry at first qualifying row, hold 0: -77.4% per $ on 13 trades (net -$236.39 on $305.61, placebo p 0.81); cut24/cut16/cut4 entries: 2 to 4 trades each, several with ask 0.01 (Marvell, Sprinklr, American Eagle) that lose 100%. All n under 100: UNPROVEN.
+Question: are the 0.01 asks real resting stale quotes or an empty-book artefact (a 0.01 best ask with depth sweeping to avg 0.17 for Marvell says thin book)? Ask for a rule that excludes empty books and report what remains. Needs from IT: per-market book snapshots at R-60 s to R+300 s for the 46 markets (not yet extracted).
+Builds on: PK-017 (public tapes, report window -19.6% per $ on 101 trades), PK-015, PK-024, PK-027.
+
+## Temperature and crypto
+Recordings exist but are not in this repo: temperature (trading-test reviewer/temperature/, project-files-mirror temperature P2-RESULTS-20261205.md, HK ladder and KDAL/KMIA files still requested from IT); crypto (Chainlink recorder rec-chainlink-pb on Prime, MFW cells K2S-tp3-L1). I have not extracted either, to keep this pack honest. One probe each, to run once IT supplies a 200 KB extract: temperature, does the nowcast move before the bucket price (lead in seconds, units per station, n days); crypto, is the Chainlink print later than the venue price by how many seconds, and does the 15-minute up/down book lag it (n markets, $ at depth).

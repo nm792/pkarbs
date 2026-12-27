@@ -1,0 +1,370 @@
+{
+ "0xde83e068075fce5e3ce8783287b2f15f51970899d17a7c796d1cba03e87b44bb": {
+  "question": "Bank of England decreases interest rates by 50+ bps after December 2026 meeting?",
+  "closed": true,
+  "outcomePrices": [
+   0.0,
+   1.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-17T23:59:00Z",
+  "volume": "39210.889313"
+ },
+ "0x6f3a1959f3c9b06e76abcbb9349ca3846455a2cfd0ed5f44c995d3c6f5005dd7": {
+  "question": "Bank of England decreases interest rates by 25 bps after December 2026 meeting?",
+  "closed": true,
+  "outcomePrices": [
+   0.0,
+   1.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-17T23:59:00Z",
+  "volume": "56630.426547"
+ },
+ "0xc0b8c838c69aa6765547ccbd3dc2774808433d416b2dd60578a5135039482f4e": {
+  "question": "No change in Bank of England\u2019s interest rates after December 2026 meeting?",
+  "closed": true,
+  "outcomePrices": [
+   1.0,
+   0.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-17T23:59:00Z",
+  "volume": "366374.423465"
+ },
+ "0xd5175b9e717fb4cf4de5fe69ed13465c831917782f2224ac330e260ee35b02a8": {
+  "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+  "closed": true,
+  "outcomePrices": [
+   0.0,
+   1.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-17T23:59:00Z",
+  "volume": "470365.169004"
+ },
+ "0x06b94f24a7e143376d4aa68c3d0a2e584029078788051f58a9a799f5f4f5b8eb": {
+  "question": "Bank of England increases interest rates by 50+ bps after December 2026 meeting?",
+  "closed": true,
+  "outcomePrices": [
+   0.0,
+   1.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-17T23:59:00Z",
+  "volume": "64635.111833"
+ },
+ "0x06d5dd4de26e72cb27c06cd266e3444b7419586fd8ca5d8930be39e0565f6bc5": {
+  "question": "Will the ECB announce a 50+ bps decrease at the December 2026 meeting?",
+  "closed": true,
+  "outcomePrices": [
+   0.0,
+   1.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-17T11:59:00Z",
+  "volume": "21208.280699"
+ },
+ "0x7d9d395143b2203aab70a80c291717442cab709d1fe50c7e5748eb2bab1f417d": {
+  "question": "Will the ECB announce a 25 bps decrease at the December 2026 meeting?",
+  "closed": true,
+  "outcomePrices": [
+   0.0,
+   1.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-17T11:59:00Z",
+  "volume": "188120.222517"
+ },
+ "0x45a03faa62bba14f1e5b5149787fc314264c88a66263a0f6d8875f06f4718f15": {
+  "question": "Will the ECB announce no change at the December 2026 meeting?",
+  "closed": true,
+  "outcomePrices": [
+   0.0,
+   1.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-17T11:59:00Z",
+  "volume": "234959.106813"
+ },
+ "0x27a97d1adfde916acf1866fab3c9da709cfa9c307e5bae334a5d0e4555277ca6": {
+  "question": "Will the ECB announce a 25 bps increase at the December 2026 meeting?",
+  "closed": true,
+  "outcomePrices": [
+   1.0,
+   0.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-17T11:59:00Z",
+  "volume": "191273.627149"
+ },
+ "0x8362eacdc8ceadb68b9f265305520e86bd957fb0e906cd12b18a478e7b1fd6f2": {
+  "question": "Will the ECB announce a 50+ bps increase at the December 2026 meeting?",
+  "closed": true,
+  "outcomePrices": [
+   0.0,
+   1.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-17T11:59:00Z",
+  "volume": "96349.480009"
+ },
+ "0x3f37a1366386f4413ea8c411f84d91e0f0cec77354d0d82140e2cdd053da07db": {
+  "question": "Bank of Mexico decreases interest rates by 50+ bps after December 2026 meeting?",
+  "closed": true,
+  "outcomePrices": [
+   0.0,
+   1.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-17T23:59:00Z",
+  "volume": "2034.527516"
+ },
+ "0xad4b17d9d354c3ad0962c51a0dd5086da7a3befe85cd15955bc280dfa35fd32a": {
+  "question": "Bank of Mexico decreases interest rates by 25 bps after December 2026 meeting?",
+  "closed": true,
+  "outcomePrices": [
+   0.0,
+   1.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-17T23:59:00Z",
+  "volume": "79269.50126"
+ },
+ "0x3c53e8e678bb3fd95d6f7167f4d019d28340e7e7fee026c8208e4d7f0dd83957": {
+  "question": "No change in Bank of Mexico\u2019s interest rates after December 2026 meeting?",
+  "closed": true,
+  "outcomePrices": [
+   1.0,
+   0.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-17T23:59:00Z",
+  "volume": "20202.733855"
+ },
+ "0x8e741e62bed6bfea657d54795de6076d51b26c55503fc349cb3d659d9ed5f1f9": {
+  "question": "Bank of Mexico increases interest rates by 25 bps after December 2026 meeting?",
+  "closed": true,
+  "outcomePrices": [
+   0.0,
+   1.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-17T23:59:00Z",
+  "volume": "11143.9964"
+ },
+ "0x9e1aa3af020fa2d34ae150e0db6a0d88516ae6b2b22aa1e88530c7d5382d0299": {
+  "question": "Bank of Mexico increases interest rates by 50+ bps after December 2026 meeting?",
+  "closed": true,
+  "outcomePrices": [
+   0.0,
+   1.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-17T23:59:00Z",
+  "volume": "1847.964573"
+ },
+ "0x2fd32219bca6818c385dd7f9c788d640475c84a12e67c04e95891c10952c5ce4": {
+  "question": "Will Micron (MU) beat quarterly earnings?",
+  "closed": true,
+  "outcomePrices": [
+   1.0,
+   0.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-17T22:00:00Z",
+  "volume": "12237.203067"
+ },
+ "0xf1dc6a96fb0fb3bb0713d65442d66a00c094089d1bc7df81834ca5b897d31b01": {
+  "question": "Will the Bank of Russia announce a 50+ bps decrease at the December 2026 meeting?",
+  "closed": true,
+  "outcomePrices": [
+   0.0,
+   1.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-18T23:59:00Z",
+  "volume": "16742.64508"
+ },
+ "0x6f0d223fe2037b420870c0e77c7eb2c816472c75c68a73ab7d1320bc929aacb1": {
+  "question": "Will the Bank of Russia announce a 25 bps decrease at the December 2026 meeting?",
+  "closed": true,
+  "outcomePrices": [
+   0.0,
+   1.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-18T23:59:00Z",
+  "volume": "86621.05284"
+ },
+ "0x9764651521eafb42f51cbfa18f5a5b8c382767becb9d2d7b051833e20b0deb12": {
+  "question": "Will the Bank of Russia announce no change at the December 2026 meeting?",
+  "closed": true,
+  "outcomePrices": [
+   1.0,
+   0.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-18T23:59:00Z",
+  "volume": "120078.486429"
+ },
+ "0x7088f67a6c4ff12139265fa23b8e7bdbe51fef6ad3a4263dca1d2e3bbe06d462": {
+  "question": "Will the Bank of Russia announce a 25 bps increase at the December 2026 meeting?",
+  "closed": true,
+  "outcomePrices": [
+   0.0,
+   1.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-18T23:59:00Z",
+  "volume": "57906.156393"
+ },
+ "0x0823486eefacb2053538c11dbb3df102259e70d02ecbadb4aaad373d07c5d2cc": {
+  "question": "Will the Bank of Russia announce a 50+ bps increase at the December 2026 meeting?",
+  "closed": true,
+  "outcomePrices": [
+   0.0,
+   1.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-18T23:59:00Z",
+  "volume": "46421.532054"
+ },
+ "0x01e14a89d42c401a8bd886d79e3e6841ca000000000000000000000000000000": {
+  "question": "Will Oracle (ORCL) beat quarterly earnings?",
+  "closed": true,
+  "outcomePrices": [
+   1.0,
+   0.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-14T22:00:00Z",
+  "volume": "4848.959455"
+ },
+ "0x013e4291bff571ecc38ca237b940a1ac54000000000000000000000000000000": {
+  "question": "Will General Mills (GIS) beat quarterly earnings?",
+  "closed": true,
+  "outcomePrices": [
+   1.0,
+   0.0
+  ],
+  "feeSchedule": {
+   "exponent": 1,
+   "rate": 0.01,
+   "takerOnly": true,
+   "rebateRate": 0.25
+  },
+  "endDate": "2026-12-15T21:00:00Z",
+  "volume": "564.186624"
+ }
+}

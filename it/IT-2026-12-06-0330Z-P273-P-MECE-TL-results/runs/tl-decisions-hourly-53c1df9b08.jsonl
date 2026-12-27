@@ -1,0 +1,119 @@
+{"strategy": "MENTIONS-000", "t": 1796312077.9567497, "slot": ["listing", 1796241092.0], "action": "MISSED"}
+{"strategy": "MENTIONS-000", "t": 1796312077.9567497, "slot": ["listing", 1796241392.0], "action": "MISSED"}
+{"strategy": "MENTIONS-000", "t": 1796312077.9567497, "slot": ["listing", 1796241692.0], "action": "MISSED"}
+{"strategy": "MENTIONS-000", "t": 1796312077.9567497, "slot": ["listing", 1796241992.0], "action": "MISSED"}
+{"strategy": "MENTIONS-000", "t": 1796312077.9567497, "slot": ["listing", 1796242292.0], "action": "MISSED"}
+{"strategy": "MENTIONS-000", "t": 1796312077.9567497, "slot": ["listing", 1796242592.0], "action": "MISSED"}
+{"strategy": "MENTIONS-000", "t": 1796312077.9567497, "slot": ["listing", 1796242892.0], "action": "MISSED"}
+{"strategy": "MENTIONS-000", "t": 1796312077.9567497, "slot": ["listing", 1796243192.0], "action": "MISSED"}
+{"strategy": "MENTIONS-000", "t": 1796312077.9567497, "slot": ["listing", 1796243492.0], "action": "MISSED"}
+{"strategy": "MENTIONS-000", "t": 1796312077.9567497, "slot": ["listing", 1796243792.0], "action": "MISSED"}
+{"strategy": "MENTIONS-000", "t": 1796312077.9567497, "slot": ["listing", 1796244092.0], "action": "MISSED"}
+{"strategy": "MENTIONS-000", "t": 1796312077.9567497, "slot": ["listing", 1796244392.0], "action": "MISSED"}
+{"strategy": "MENTIONS-000", "t": 1796312077.9567497, "slot": ["listing", 1796244692.0], "action": "MISSED"}
+{"strategy": "MENTIONS-000", "t": 1796312077.9567497, "slot": ["T-24h", 1796273940.0], "action": "MISSED"}
+{"strategy": "MENTIONS-001", "t": 1796312077.9590304, "slot": ["listing", 1796140255.0], "action": "MISSED"}
+{"strategy": "MENTIONS-001", "t": 1796312077.9590304, "slot": ["listing", 1796140555.0], "action": "MISSED"}
+{"strategy": "MENTIONS-001", "t": 1796312077.9590304, "slot": ["listing", 1796140855.0], "action": "MISSED"}
+{"strategy": "MENTIONS-001", "t": 1796312077.9590304, "slot": ["listing", 1796141155.0], "action": "MISSED"}
+{"strategy": "MENTIONS-001", "t": 1796312077.9590304, "slot": ["listing", 1796141455.0], "action": "MISSED"}
+{"strategy": "MENTIONS-001", "t": 1796312077.9590304, "slot": ["listing", 1796141755.0], "action": "MISSED"}
+{"strategy": "MENTIONS-001", "t": 1796312077.9590304, "slot": ["listing", 1796142055.0], "action": "MISSED"}
+{"strategy": "MENTIONS-001", "t": 1796312077.9590304, "slot": ["listing", 1796142355.0], "action": "MISSED"}
+{"strategy": "MENTIONS-001", "t": 1796312077.9590304, "slot": ["listing", 1796142655.0], "action": "MISSED"}
+{"strategy": "MENTIONS-001", "t": 1796312077.9590304, "slot": ["listing", 1796142955.0], "action": "MISSED"}
+{"strategy": "MENTIONS-001", "t": 1796312077.9590304, "slot": ["listing", 1796143255.0], "action": "MISSED"}
+{"strategy": "MENTIONS-001", "t": 1796312077.9590304, "slot": ["listing", 1796143555.0], "action": "MISSED"}
+{"strategy": "MENTIONS-001", "t": 1796312077.9590304, "slot": ["listing", 1796143855.0], "action": "MISSED"}
+{"strategy": "MENTIONS-002", "t": 1796312077.9611816, "slot": ["listing", 1795901417.0], "action": "MISSED"}
+{"strategy": "MENTIONS-002", "t": 1796312077.9611816, "slot": ["listing", 1795901717.0], "action": "MISSED"}
+{"strategy": "MENTIONS-002", "t": 1796312077.9611816, "slot": ["listing", 1795902017.0], "action": "MISSED"}
+{"strategy": "MENTIONS-002", "t": 1796312077.9611816, "slot": ["listing", 1795902317.0], "action": "MISSED"}
+{"strategy": "MENTIONS-002", "t": 1796312077.9611816, "slot": ["listing", 1795902617.0], "action": "MISSED"}
+{"strategy": "MENTIONS-002", "t": 1796312077.9611816, "slot": ["listing", 1795902917.0], "action": "MISSED"}
+{"strategy": "MENTIONS-002", "t": 1796312077.9611816, "slot": ["listing", 1795903217.0], "action": "MISSED"}
+{"strategy": "MENTIONS-002", "t": 1796312077.9611816, "slot": ["listing", 1795903517.0], "action": "MISSED"}
+{"strategy": "MENTIONS-002", "t": 1796312077.9611816, "slot": ["listing", 1795903817.0], "action": "MISSED"}
+{"strategy": "MENTIONS-002", "t": 1796312077.9611816, "slot": ["listing", 1795904117.0], "action": "MISSED"}
+{"strategy": "MENTIONS-002", "t": 1796312077.9611816, "slot": ["listing", 1795904417.0], "action": "MISSED"}
+{"strategy": "MENTIONS-002", "t": 1796312077.9611816, "slot": ["listing", 1795904717.0], "action": "MISSED"}
+{"strategy": "MENTIONS-002", "t": 1796312077.9611816, "slot": ["listing", 1795905017.0], "action": "MISSED"}
+{"strategy": "MENTIONS-002", "t": 1796312077.9611816, "slot": ["T-24h", 1796273940.0], "action": "MISSED"}
+{"strategy": "MENTIONS-003", "t": 1796312077.962331, "slot": ["listing", 1795901398.0], "action": "MISSED"}
+{"strategy": "MENTIONS-003", "t": 1796312077.962331, "slot": ["listing", 1795901698.0], "action": "MISSED"}
+{"strategy": "MENTIONS-003", "t": 1796312077.962331, "slot": ["listing", 1795901998.0], "action": "MISSED"}
+{"strategy": "MENTIONS-003", "t": 1796312077.962331, "slot": ["listing", 1795902298.0], "action": "MISSED"}
+{"strategy": "MENTIONS-003", "t": 1796312077.962331, "slot": ["listing", 1795902598.0], "action": "MISSED"}
+{"strategy": "MENTIONS-003", "t": 1796312077.962331, "slot": ["listing", 1795902898.0], "action": "MISSED"}
+{"strategy": "MENTIONS-003", "t": 1796312077.962331, "slot": ["listing", 1795903198.0], "action": "MISSED"}
+{"strategy": "MENTIONS-003", "t": 1796312077.962331, "slot": ["listing", 1795903498.0], "action": "MISSED"}
+{"strategy": "MENTIONS-003", "t": 1796312077.962331, "slot": ["listing", 1795903798.0], "action": "MISSED"}
+{"strategy": "MENTIONS-003", "t": 1796312077.962331, "slot": ["listing", 1795904098.0], "action": "MISSED"}
+{"strategy": "MENTIONS-003", "t": 1796312077.962331, "slot": ["listing", 1795904398.0], "action": "MISSED"}
+{"strategy": "MENTIONS-003", "t": 1796312077.962331, "slot": ["listing", 1795904698.0], "action": "MISSED"}
+{"strategy": "MENTIONS-003", "t": 1796312077.962331, "slot": ["listing", 1795904998.0], "action": "MISSED"}
+{"strategy": "MENTIONS-004", "t": 1796312077.9646127, "slot": ["listing", 1795901379.0], "action": "MISSED"}
+{"strategy": "MENTIONS-004", "t": 1796312077.9646127, "slot": ["listing", 1795901679.0], "action": "MISSED"}
+{"strategy": "MENTIONS-004", "t": 1796312077.9646127, "slot": ["listing", 1795901979.0], "action": "MISSED"}
+{"strategy": "MENTIONS-004", "t": 1796312077.9646127, "slot": ["listing", 1795902279.0], "action": "MISSED"}
+{"strategy": "MENTIONS-004", "t": 1796312077.9646127, "slot": ["listing", 1795902579.0], "action": "MISSED"}
+{"strategy": "MENTIONS-004", "t": 1796312077.9646127, "slot": ["listing", 1795902879.0], "action": "MISSED"}
+{"strategy": "MENTIONS-004", "t": 1796312077.9646127, "slot": ["listing", 1795903179.0], "action": "MISSED"}
+{"strategy": "MENTIONS-004", "t": 1796312077.9646127, "slot": ["listing", 1795903479.0], "action": "MISSED"}
+{"strategy": "MENTIONS-004", "t": 1796312077.9646127, "slot": ["listing", 1795903779.0], "action": "MISSED"}
+{"strategy": "MENTIONS-004", "t": 1796312077.9646127, "slot": ["listing", 1795904079.0], "action": "MISSED"}
+{"strategy": "MENTIONS-004", "t": 1796312077.9646127, "slot": ["listing", 1795904379.0], "action": "MISSED"}
+{"strategy": "MENTIONS-004", "t": 1796312077.9646127, "slot": ["listing", 1795904679.0], "action": "MISSED"}
+{"strategy": "MENTIONS-004", "t": 1796312077.9646127, "slot": ["listing", 1795904979.0], "action": "MISSED"}
+{"strategy": "MECE-007", "t": 1796329230.4043612, "slug": "epl-tot-ful-2026-12-03", "legs": 3, "shares": 6, "cost_per_set": 1.9344, "edge_per_set": 0.0656, "asks": [0.6, 0.71, 0.59]}
+{"strategy": "MECE-007", "t": 1796329230.7088473, "slug": "epl-tot-ful-2026-12-03", "fire": 0, "action": "flatten", "filled": [0.0, 6.0, 0.0], "complete_sets": 0.0, "sold": [{"leg": 1, "excess": 6.0, "bid": 0.7}]}
+{"strategy": "MECE-007", "t": 1796329781.106775, "slug": "epl-tot-ful-2026-12-03", "legs": 3, "shares": 12, "cost_per_set": 1.9437, "edge_per_set": 0.0563, "asks": [0.65, 0.73, 0.53]}
+{"strategy": "MECE-007", "t": 1796329781.3915646, "slug": "epl-tot-ful-2026-12-03", "fire": 0, "action": "flatten", "filled": [12.0, 12.0, 12.0], "complete_sets": 12.0, "sold": []}
+{"strategy": "MECE-007", "t": 1796330073.600886, "slug": "epl-tot-ful-2026-12-03", "legs": 3, "shares": 10, "cost_per_set": 1.9934, "edge_per_set": 0.0066, "asks": [0.68, 0.71, 0.57]}
+{"strategy": "MECE-007", "t": 1796330073.8703096, "slug": "epl-tot-ful-2026-12-03", "fire": 0, "action": "flatten", "filled": [10.0, 10.0, 10.0], "complete_sets": 10.0, "sold": []}
+{"strategy": "MECE-022", "t": 1796325010.8127568, "slug": "cdr-rea-get-2026-12-03", "legs": 3, "shares": 10, "cost_per_set": 1.9226, "edge_per_set": 0.0774, "asks": [0.76, 0.67, 0.46]}
+{"strategy": "MECE-022", "t": 1796325011.0922098, "slug": "cdr-rea-get-2026-12-03", "fire": 0, "action": "flatten", "filled": [10.0, 0.0, 10.0], "complete_sets": 0.0, "sold": [{"leg": 0, "excess": 10.0, "bid": 0.63}, {"leg": 2, "excess": 10.0, "bid": 0.45}]}
+{"strategy": "MECE-022", "t": 1796327308.2312288, "slug": "cdr-rea-get-2026-12-03", "legs": 3, "shares": 19, "cost_per_set": 1.9975, "edge_per_set": 0.0025, "asks": [0.1, 0.89, 0.998]}
+{"strategy": "MECE-022", "t": 1796327308.6598759, "slug": "cdr-rea-get-2026-12-03", "fire": 0, "action": "flatten", "filled": [19.0, 19.0, 19.0], "complete_sets": 19.0, "sold": []}
+{"strategy": "MECE-022", "t": 1796327384.5779054, "slug": "cdr-rea-get-2026-12-03", "legs": 3, "shares": 20, "cost_per_set": 1.996, "edge_per_set": 0.004, "asks": [0.07, 0.92, 0.999]}
+{"strategy": "MECE-022", "t": 1796327384.8883898, "slug": "cdr-rea-get-2026-12-03", "fire": 0, "action": "flatten", "filled": [20.0, 15.0, 20.0], "complete_sets": 15.0, "sold": [{"leg": 0, "excess": 5.0, "bid": 0.06}, {"leg": 2, "excess": 5.0, "bid": 0.99}]}
+{"strategy": "MECE-027", "t": 1796320878.0435956, "slug": "cdr-cd1-sev-2026-12-03", "legs": 3, "shares": 20, "cost_per_set": 1.9964, "edge_per_set": 0.0036, "asks": [0.91, 0.89, 0.18]}
+{"strategy": "MECE-027", "t": 1796320878.3112016, "slug": "cdr-cd1-sev-2026-12-03", "fire": 0, "action": "flatten", "filled": [20.0, 20.0, 20.0], "complete_sets": 20.0, "sold": []}
+{"strategy": "MECE-027", "t": 1796321476.023778, "slug": "cdr-cd1-sev-2026-12-03", "legs": 3, "shares": 20, "cost_per_set": 1.9836, "edge_per_set": 0.0164, "asks": [0.986, 0.92, 0.07]}
+{"strategy": "MECE-027", "t": 1796321476.2890768, "slug": "cdr-cd1-sev-2026-12-03", "fire": 0, "action": "flatten", "filled": [20.0, 0.0, 20.0], "complete_sets": 0.0, "sold": [{"leg": 0, "excess": 20.0, "bid": 0.953}, {"leg": 2, "excess": 20.0, "bid": 0.06}]}
+{"strategy": "MECE-027", "t": 1796322142.3126976, "slug": "cdr-cd1-sev-2026-12-03", "legs": 3, "shares": 6, "cost_per_set": 1.9972, "edge_per_set": 0.0028, "asks": [0.996, 0.99, 0.01]}
+{"strategy": "MECE-027", "t": 1796322142.587008, "slug": "cdr-cd1-sev-2026-12-03", "fire": 0, "action": "flatten", "filled": [6.0, 6.0, 6.0], "complete_sets": 6.0, "sold": []}
+{"strategy": "MECE-027", "t": 1796322382.4512978, "slug": "cdr-cd1-sev-2026-12-03", "legs": 3, "shares": 20, "cost_per_set": 1.9986, "edge_per_set": 0.0014, "asks": [0.998, 0.995, 0.005]}
+{"strategy": "MECE-027", "t": 1796322382.9361272, "slug": "cdr-cd1-sev-2026-12-03", "fire": 0, "action": "flatten", "filled": [20.0, 20.0, 20.0], "complete_sets": 20.0, "sold": []}
+{"strategy": "MECE-027", "t": 1796322443.6567771, "slug": "cdr-cd1-sev-2026-12-03", "legs": 3, "shares": 13, "cost_per_set": 1.9986, "edge_per_set": 0.0014, "asks": [0.998, 0.995, 0.005]}
+{"strategy": "MECE-027", "t": 1796322443.9115207, "slug": "cdr-cd1-sev-2026-12-03", "fire": 0, "action": "flatten", "filled": [13.0, 0.0, 13.0], "complete_sets": 0.0, "sold": [{"leg": 0, "excess": 13.0, "bid": 0.994}, {"leg": 2, "excess": 13.0, "bid": 0.003}]}
+{"strategy": "MECE-027", "t": 1796322697.0679686, "slug": "cdr-cd1-sev-2026-12-03", "legs": 3, "shares": 20, "cost_per_set": 1.9995, "edge_per_set": 0.0005, "asks": [0.999, 0.995, 0.005]}
+{"strategy": "MECE-027", "t": 1796322697.3271039, "slug": "cdr-cd1-sev-2026-12-03", "fire": 0, "action": "flatten", "filled": [20.0, 20.0, 20.0], "complete_sets": 20.0, "sold": []}
+{"strategy": "MECE-027", "t": 1796322828.7312753, "slug": "cdr-cd1-sev-2026-12-03", "legs": 3, "shares": 20, "cost_per_set": 1.9995, "edge_per_set": 0.0005, "asks": [0.999, 0.995, 0.005]}
+{"strategy": "MECE-027", "t": 1796322828.9894845, "slug": "cdr-cd1-sev-2026-12-03", "fire": 0, "action": "flatten", "filled": [20.0, 20.0, 20.0], "complete_sets": 20.0, "sold": []}
+{"strategy": "MECE-027", "t": 1796323639.236792, "slug": "cdr-cd1-sev-2026-12-03", "legs": 3, "shares": 20, "cost_per_set": 1.9998, "edge_per_set": 0.0002, "asks": [0.994, 0.976, 0.027]}
+{"strategy": "MECE-027", "t": 1796323639.4934182, "slug": "cdr-cd1-sev-2026-12-03", "fire": 0, "action": "flatten", "filled": [20.0, 20.0, 0.0], "complete_sets": 0.0, "sold": [{"leg": 0, "excess": 20.0, "bid": 0.993}, {"leg": 1, "excess": 20.0, "bid": 0.975}]}
+{"strategy": "MECE-027", "t": 1796325433.4898684, "slug": "cdr-cd1-sev-2026-12-03", "legs": 3, "shares": 6, "cost_per_set": 1.9905, "edge_per_set": 0.0095, "asks": [0.997, 0.971, 0.02]}
+{"strategy": "MECE-027", "t": 1796325433.7484732, "slug": "cdr-cd1-sev-2026-12-03", "fire": 0, "action": "flatten", "filled": [6.0, 6.0, 6.0], "complete_sets": 6.0, "sold": []}
+{"strategy": "MECE-027", "t": 1796325515.3872979, "slug": "cdr-cd1-sev-2026-12-03", "legs": 3, "shares": 10, "cost_per_set": 1.9991, "edge_per_set": 0.0009, "asks": [0.999, 0.989, 0.01]}
+{"strategy": "MECE-027", "t": 1796325515.6414964, "slug": "cdr-cd1-sev-2026-12-03", "fire": 0, "action": "flatten", "filled": [10.0, 10.0, 10.0], "complete_sets": 10.0, "sold": []}
+{"strategy": "MECE-027", "t": 1796325684.1993191, "slug": "cdr-cd1-sev-2026-12-03", "legs": 3, "shares": 100, "cost_per_set": 1.9986, "edge_per_set": 0.0014, "asks": [0.999, 0.994, 0.005]}
+{"strategy": "MECE-027", "t": 1796325684.4630723, "slug": "cdr-cd1-sev-2026-12-03", "fire": 0, "action": "flatten", "filled": [100.0, 100.0, 100.0], "complete_sets": 100.0, "sold": []}
+{"strategy": "MECE-029", "t": 1796326327.0187705, "slug": "nlc-rjc-rv-2026-12-03", "legs": 3, "shares": 9, "cost_per_set": 1.9623, "edge_per_set": 0.0377, "asks": [0.26, 0.75, 0.93]}
+{"strategy": "MECE-029", "t": 1796326327.3659616, "slug": "nlc-rjc-rv-2026-12-03", "fire": 0, "action": "flatten", "filled": [0.0, 9.0, 9.0], "complete_sets": 0.0, "sold": [{"leg": 1, "excess": 9.0, "bid": 0.68}, {"leg": 2, "excess": 9.0, "bid": 0.79}]}
+{"strategy": "MECE-040", "t": 1796332036.5686314, "slug": "cdr-amo-osa-2026-12-03", "legs": 3, "shares": 6, "cost_per_set": 1.9934, "edge_per_set": 0.0066, "asks": [0.99, 0.97, 0.03]}
+{"strategy": "MECE-040", "t": 1796332036.8304708, "slug": "cdr-amo-osa-2026-12-03", "fire": 0, "action": "flatten", "filled": [6.0, 6.0, 6.0], "complete_sets": 6.0, "sold": []}
+{"strategy": "MECE-048", "t": 1796329503.8952494, "slug": "nlc-aja-fcd-2026-12-03", "legs": 3, "shares": 13, "cost_per_set": 1.9885, "edge_per_set": 0.0115, "asks": [0.06, 0.93, 0.992]}
+{"strategy": "MECE-048", "t": 1796329504.1634457, "slug": "nlc-aja-fcd-2026-12-03", "fire": 0, "action": "flatten", "filled": [13.0, 0.0, 13.0], "complete_sets": 0.0, "sold": [{"leg": 0, "excess": 13.0, "bid": 0.05}, {"leg": 2, "excess": 13.0, "bid": 0.902}]}
+{"strategy": "MECE-048", "t": 1796330173.2235901, "slug": "nlc-aja-fcd-2026-12-03", "legs": 3, "shares": 10, "cost_per_set": 1.9982, "edge_per_set": 0.0018, "asks": [0.02, 0.98, 0.996]}
+{"strategy": "MECE-048", "t": 1796330173.4842243, "slug": "nlc-aja-fcd-2026-12-03", "fire": 0, "action": "flatten", "filled": [10.0, 10.0, 10.0], "complete_sets": 10.0, "sold": []}
+{"strategy": "MECE-050", "t": 1796319297.862927, "slug": "hr1-rij-din-2026-12-03", "legs": 3, "shares": 5, "cost_per_set": 1.9239, "edge_per_set": 0.0761, "asks": [0.61, 0.74, 0.54]}
+{"strategy": "MECE-050", "t": 1796319300.8550024, "slug": "hr1-rij-din-2026-12-03", "fire": 0, "action": "flatten", "filled": [5.0, 5.0, 5.0], "complete_sets": 5.0, "sold": []}
+{"strategy": "MECE-050", "t": 1796322788.7672043, "slug": "hr1-rij-din-2026-12-03", "legs": 3, "shares": 121, "cost_per_set": 1.6731, "edge_per_set": 0.3269, "asks": [0.97, 0.43, 0.25]}
+{"strategy": "MECE-050", "t": 1796322789.034213, "slug": "hr1-rij-din-2026-12-03", "fire": 0, "action": "flatten", "filled": [121.0, 121.0, 121.0], "complete_sets": 121.0, "sold": []}
+{"strategy": "MECE-060", "t": 1796326851.3185112, "slug": "isr-hta-mne-2026-12-03", "legs": 3, "shares": 5, "cost_per_set": 1.9999, "edge_per_set": 0.0001, "asks": [0.009, 0.991, 0.999]}
+{"strategy": "MECE-060", "t": 1796326851.5854695, "slug": "isr-hta-mne-2026-12-03", "fire": 0, "action": "flatten", "filled": [5.0, 5.0, 5.0], "complete_sets": 5.0, "sold": []}
+{"strategy": "MECE-064", "t": 1796329787.969231, "slug": "epl-tot-ful-2026-12-03-halftime-result", "legs": 3, "shares": 73, "cost_per_set": 1.9773, "edge_per_set": 0.0227, "asks": [0.87, 0.72, 0.36]}
+{"strategy": "MECE-064", "t": 1796329788.2328448, "slug": "epl-tot-ful-2026-12-03-halftime-result", "fire": 0, "action": "flatten", "filled": [73.0, 0.0, 73.0], "complete_sets": 0.0, "sold": [{"leg": 0, "excess": 73.0, "bid": 0.767}, {"leg": 2, "excess": 73.0, "bid": 0.24}]}
+{"strategy": "MECE-064", "t": 1796330594.1312017, "slug": "epl-tot-ful-2026-12-03-halftime-result", "legs": 3, "shares": 10, "cost_per_set": 1.9762, "edge_per_set": 0.0238, "asks": [0.96, 0.96, 0.05]}
+{"strategy": "MECE-064", "t": 1796330594.3879921, "slug": "epl-tot-ful-2026-12-03-halftime-result", "fire": 0, "action": "flatten", "filled": [10.0, 0.0, 10.0], "complete_sets": 0.0, "sold": [{"leg": 0, "excess": 10.0, "bid": 0.831}, {"leg": 2, "excess": 10.0, "bid": 0.04}]}

@@ -1,0 +1,8434 @@
+{
+ "freeze": "2026-07-02T00:00:00+00:00",
+ "span_days": 161.1,
+ "cap": 200.0,
+ "daycap": 2000.0,
+ "events": 497,
+ "no_schedule": 0,
+ "variants": {
+  "ungated/all": {
+   "bets": 182,
+   "net": 1387.83,
+   "per_day": 8.612,
+   "cost": 2114.26,
+   "wins": 107,
+   "avg_cost": 11.62,
+   "at_cap": 0
+  },
+  "ungated/later_half": {
+   "bets": 85,
+   "net": 544.39,
+   "per_day": 6.756,
+   "cost": 982.89,
+   "wins": 50,
+   "avg_cost": 11.56,
+   "at_cap": 0
+  },
+  "gated/all": {
+   "bets": 175,
+   "net": 1378.67,
+   "per_day": 8.555,
+   "cost": 1962.34,
+   "wins": 103,
+   "avg_cost": 11.21,
+   "at_cap": 0
+  },
+  "gated/later_half": {
+   "bets": 85,
+   "net": 544.39,
+   "per_day": 6.756,
+   "cost": 982.89,
+   "wins": 50,
+   "avg_cost": 11.56,
+   "at_cap": 0
+  }
+ },
+ "events_log": [
+  {
+   "id": "659911",
+   "title": "What animals will Trump say in July?",
+   "fam": "trump-event",
+   "list_t": 1783020969.382351,
+   "sched": {
+    "kind": "period",
+    "start": 1783051200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 8.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "659934",
+   "title": "What will be said on the first Joe Rogan Experience episode of the week? (July 6)",
+   "fam": "other",
+   "list_t": 1783021337.623601,
+   "sched": {
+    "kind": "event",
+    "start": 1783310400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 80.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "661019",
+   "title": "What will the announcers say during Australia vs Egypt World Cup Match?",
+   "fam": "sports-announcers",
+   "list_t": 1783046470.808568,
+   "sched": {
+    "kind": "event",
+    "start": 1783051200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 1.3,
+   "ungated": {
+    "cost": 8.4,
+    "pnl": 21.53,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 8.4,
+    "pnl": 21.53,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "661032",
+   "title": "What will the announcers say during Argentina vs Cape Verde World Cup Match?",
+   "fam": "sports-announcers",
+   "list_t": 1783046664.836338,
+   "sched": {
+    "kind": "event",
+    "start": 1783051200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 1.3,
+   "ungated": {
+    "cost": 8.6,
+    "pnl": 51.33,
+    "n_fills": 3
+   },
+   "gated": {
+    "cost": 8.6,
+    "pnl": 51.33,
+    "n_fills": 3
+   }
+  },
+  {
+   "id": "661047",
+   "title": "What will the announcers say during Colombia vs Ghana World Cup Match?",
+   "fam": "sports-announcers",
+   "list_t": 1783047113.0825,
+   "sched": {
+    "kind": "event",
+    "start": 1783128600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 22.6,
+   "ungated": {
+    "cost": 0.65,
+    "pnl": 4.34,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 0.65,
+    "pnl": 4.34,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "662627",
+   "title": "What will be said on the next Lemonade Stand Podcast? (July 8)",
+   "fam": "other",
+   "list_t": 1783087090.42622,
+   "sched": {
+    "kind": "event",
+    "start": 1785556740.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 686.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "662694",
+   "title": "What will MrBeast say during his next YouTube video?",
+   "fam": "other",
+   "list_t": 1783088806.447228,
+   "sched": {
+    "kind": "event",
+    "start": 1785556740.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 685.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "662826",
+   "title": "What will Trump say during his remarks at Mount Rushmore?",
+   "fam": "trump-event",
+   "list_t": 1783092650.757567,
+   "sched": {
+    "kind": "event",
+    "start": 1783132200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 11.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "662831",
+   "title": "What will Keir Starmer say at the next Prime Minister's Questions event?",
+   "fam": "other",
+   "list_t": 1783092799.59691,
+   "sched": {
+    "kind": "event",
+    "start": 1785556740.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 684.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "662839",
+   "title": "What will the NYT front-page headlines say this week? (July 6 - July 12)",
+   "fam": "other",
+   "list_t": 1783093068.733745,
+   "sched": {
+    "kind": "event",
+    "start": 1783828800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 204.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "664504",
+   "title": "What will be said during Love Island USA Episode 28?",
+   "fam": "other",
+   "list_t": 1783130229.145225,
+   "sched": {
+    "kind": "event",
+    "start": 1783137600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 2.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "664505",
+   "title": "What will Trump say this week? (July 6 - July 12)",
+   "fam": "trump-weekly",
+   "list_t": 1783130352.501095,
+   "sched": {
+    "kind": "period",
+    "start": 1783310400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 50.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "664513",
+   "title": "What will Trump post this week? (July 6 - July 12)",
+   "fam": "trump-weekly",
+   "list_t": 1783130395.421017,
+   "sched": {
+    "kind": "period",
+    "start": 1783310400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 50.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "664521",
+   "title": "What will the announcers say during Canada vs Morocco World Cup Match?",
+   "fam": "sports-announcers",
+   "list_t": 1783130594.65449,
+   "sched": {
+    "kind": "event",
+    "start": 1783137600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 1.9,
+   "ungated": {
+    "cost": 15.2,
+    "pnl": -15.24,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 15.2,
+    "pnl": -15.24,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "664529",
+   "title": "What will Elon post this week? (July 6 - July 12)",
+   "fam": "other",
+   "list_t": 1783130715.995215,
+   "sched": {
+    "kind": "period",
+    "start": 1783310400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 49.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "664551",
+   "title": "What will the announcers say during Paraguay vs France World Cup Match?",
+   "fam": "sports-announcers",
+   "list_t": 1783131368.781197,
+   "sched": {
+    "kind": "event",
+    "start": 1783137600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 1.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "666452",
+   "title": "What will PriceSmart say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1783180609.84267,
+   "sched": {
+    "kind": "event",
+    "start": 1783569600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 108.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "666453",
+   "title": "What will ConAgra Brands say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1783180671.18942,
+   "sched": {
+    "kind": "event",
+    "start": 1784122200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 261.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "666461",
+   "title": "What will Levi Strauss & Co. say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1783180830.453561,
+   "sched": {
+    "kind": "event",
+    "start": 1783483200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 84.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "666576",
+   "title": "What will PepsiCo say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1783181252.018088,
+   "sched": {
+    "kind": "event",
+    "start": 1783599300.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 116.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "666760",
+   "title": "What will be said during Love Island USA Episode 29?",
+   "fam": "other",
+   "list_t": 1783185316.62164,
+   "sched": {
+    "kind": "event",
+    "start": 1783224000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 10.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "669628",
+   "title": "What will the announcers say during Brazil vs Norway World Cup Match?",
+   "fam": "sports-announcers",
+   "list_t": 1783255815.826322,
+   "sched": {
+    "kind": "event",
+    "start": 1783224000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": -8.8,
+   "ungated": {
+    "cost": 16.85,
+    "pnl": 10.27,
+    "n_fills": 2
+   },
+   "gated": null
+  },
+  {
+   "id": "669629",
+   "title": "What will the announcers say during Mexico vs England World Cup Match?",
+   "fam": "sports-announcers",
+   "list_t": 1783255843.919539,
+   "sched": {
+    "kind": "event",
+    "start": 1783224000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": -8.8,
+   "ungated": {
+    "cost": 14.7,
+    "pnl": -14.77,
+    "n_fills": 1
+   },
+   "gated": null
+  },
+  {
+   "id": "673411",
+   "title": "What will the announcers say during Portugal vs Spain World Cup Match?",
+   "fam": "sports-announcers",
+   "list_t": 1783350511.193309,
+   "sched": {
+    "kind": "event",
+    "start": 1783310400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": -11.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "673434",
+   "title": "What will the announcers say during USA vs Belgium World Cup Match?",
+   "fam": "sports-announcers",
+   "list_t": 1783350793.39248,
+   "sched": {
+    "kind": "event",
+    "start": 1783310400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": -11.2,
+   "ungated": {
+    "cost": 18.67,
+    "pnl": 26.02,
+    "n_fills": 2
+   },
+   "gated": null
+  },
+  {
+   "id": "673449",
+   "title": "What will be said during Love Island USA Episode 30?",
+   "fam": "other",
+   "list_t": 1783351505.516083,
+   "sched": {
+    "kind": "event",
+    "start": 1783310400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": -11.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "674380",
+   "title": "What will be said during Love Island USA Episode 31?",
+   "fam": "other",
+   "list_t": 1783372708.297434,
+   "sched": {
+    "kind": "event",
+    "start": 1783396800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 6.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "674390",
+   "title": "What will be said during Love Island USA Episode 32?",
+   "fam": "other",
+   "list_t": 1783372932.341313,
+   "sched": {
+    "kind": "event",
+    "start": 1783569600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 54.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "674391",
+   "title": "What will be said during the MSI 2026 Grand Finals?",
+   "fam": "other",
+   "list_t": 1783373007.222988,
+   "sched": {
+    "kind": "event",
+    "start": 1783828800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 126.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "675184",
+   "title": "What will the announcers say during Argentina vs Egypt World Cup Match?",
+   "fam": "sports-announcers",
+   "list_t": 1783391640.348832,
+   "sched": {
+    "kind": "event",
+    "start": 1783396800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 1.4,
+   "ungated": {
+    "cost": 27.16,
+    "pnl": -27.39,
+    "n_fills": 6
+   },
+   "gated": {
+    "cost": 27.16,
+    "pnl": -27.39,
+    "n_fills": 6
+   }
+  },
+  {
+   "id": "675185",
+   "title": "What will the announcers say during Switzerland vs Colombia World Cup Match?",
+   "fam": "sports-announcers",
+   "list_t": 1783391649.718098,
+   "sched": {
+    "kind": "event",
+    "start": 1783396800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 1.4,
+   "ungated": {
+    "cost": 4.0,
+    "pnl": -4.03,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 4.0,
+    "pnl": -4.03,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "675193",
+   "title": "What will Trump say during bilateral meeting with Turkish President?",
+   "fam": "trump-event",
+   "list_t": 1783391874.034192,
+   "sched": {
+    "kind": "event",
+    "start": 1783426500.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 9.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "678448",
+   "title": "What will Trump say during Press Conference in Turkey?",
+   "fam": "trump-event",
+   "list_t": 1783467106.741771,
+   "sched": {
+    "kind": "event",
+    "start": 1783523700.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 15.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "678456",
+   "title": "What will JD Vance say during remarks in Milwaukee?",
+   "fam": "other",
+   "list_t": 1783467446.851896,
+   "sched": {
+    "kind": "event",
+    "start": 1783483200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 4.4,
+   "ungated": {
+    "cost": 3.3,
+    "pnl": -3.33,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 3.3,
+    "pnl": -3.33,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "678483",
+   "title": "What will be said during the eighth episode of Rick and Morty: Season 9?",
+   "fam": "other",
+   "list_t": 1783468045.791954,
+   "sched": {
+    "kind": "event",
+    "start": 1783828800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 100.2,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "678491",
+   "title": "What will be said on the next All-In Podcast? (July 10)",
+   "fam": "other",
+   "list_t": 1783468183.830819,
+   "sched": {
+    "kind": "event",
+    "start": 1785556740.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 580.2,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "678492",
+   "title": "What will be said during the fourth episode of House of the Dragon: Season 3?",
+   "fam": "other",
+   "list_t": 1783468363.739795,
+   "sched": {
+    "kind": "event",
+    "start": 1783828800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 100.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "678516",
+   "title": "What will be said on the first Joe Rogan Experience episode of the week? (July 13)",
+   "fam": "other",
+   "list_t": 1783468887.022019,
+   "sched": {
+    "kind": "event",
+    "start": 1783915200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 124.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "684283",
+   "title": "What will the announcers say during France vs Morocco World Cup Match?",
+   "fam": "sports-announcers",
+   "list_t": 1783603390.218188,
+   "sched": {
+    "kind": "event",
+    "start": 1783569600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": -9.4,
+   "ungated": {
+    "cost": 21.2,
+    "pnl": 18.7,
+    "n_fills": 1
+   },
+   "gated": null
+  },
+  {
+   "id": "684306",
+   "title": "What will the announcers say during Spain vs Belgium World Cup Match?",
+   "fam": "sports-announcers",
+   "list_t": 1783604042.565451,
+   "sched": {
+    "kind": "event",
+    "start": 1783656000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 14.4,
+   "ungated": {
+    "cost": 10.2,
+    "pnl": 9.75,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 10.2,
+    "pnl": 9.75,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "684418",
+   "title": "What will announcers say during McGregor vs Holloway at UFC 329?",
+   "fam": "sports-announcers",
+   "list_t": 1783606936.926603,
+   "sched": {
+    "kind": "event",
+    "start": 1783742400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 37.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "684419",
+   "title": "What will announcers say during Benoit Saint-Denis vs Paddy Pimblett at UFC 329?",
+   "fam": "sports-announcers",
+   "list_t": 1783607000.987754,
+   "sched": {
+    "kind": "event",
+    "start": 1783742400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 37.6,
+   "ungated": {
+    "cost": 2.94,
+    "pnl": 18.03,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 2.94,
+    "pnl": 18.03,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "684420",
+   "title": "What will announcers say during Cory Sandhagen vs Mario Bautista at UFC 329?",
+   "fam": "sports-announcers",
+   "list_t": 1783607103.138376,
+   "sched": {
+    "kind": "event",
+    "start": 1783742400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 37.6,
+   "ungated": {
+    "cost": 0.35,
+    "pnl": 4.65,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 0.35,
+    "pnl": 4.65,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "684436",
+   "title": "What will be said during Episode 1 of Big Brother?",
+   "fam": "other",
+   "list_t": 1783607259.790477,
+   "sched": {
+    "kind": "event",
+    "start": 1783569600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": -10.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "685127",
+   "title": "What will Delta Air Lines say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1783619924.673347,
+   "sched": {
+    "kind": "event",
+    "start": 1783656000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 10.0,
+   "ungated": {
+    "cost": 2.8,
+    "pnl": 17.18,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 2.8,
+    "pnl": 17.18,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "686060",
+   "title": "What will Netflix say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1783643870.364245,
+   "sched": {
+    "kind": "event",
+    "start": 1784174400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 147.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "686173",
+   "title": "What will be said during Love Island USA Episode 33?",
+   "fam": "other",
+   "list_t": 1783646072.135013,
+   "sched": {
+    "kind": "event",
+    "start": 1783656000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 2.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "686174",
+   "title": "What will be said during Love Island USA Episode 34?",
+   "fam": "other",
+   "list_t": 1783646172.842493,
+   "sched": {
+    "kind": "event",
+    "start": 1783742400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 26.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "686199",
+   "title": "What will United Airlines say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1783646968.126641,
+   "sched": {
+    "kind": "event",
+    "start": 1784174400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 146.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "686210",
+   "title": "What will be said on the next Lemonade Stand Podcast? (July 15)",
+   "fam": "other",
+   "list_t": 1783647136.817116,
+   "sched": {
+    "kind": "event",
+    "start": 1785556740.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 530.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "686261",
+   "title": "What will be said during Episode 2 of Big Brother?",
+   "fam": "other",
+   "list_t": 1783648351.608001,
+   "sched": {
+    "kind": "event",
+    "start": 1783828800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 50.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "686262",
+   "title": "What will the announcers say during Argentina vs Switzerland World Cup Match?",
+   "fam": "sports-announcers",
+   "list_t": 1783648487.071,
+   "sched": {
+    "kind": "event",
+    "start": 1783742400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 26.1,
+   "ungated": {
+    "cost": 3.4,
+    "pnl": 16.57,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 3.4,
+    "pnl": 16.57,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "686304",
+   "title": "What will the announcers say during Norway vs England World Cup Match?",
+   "fam": "sports-announcers",
+   "list_t": 1783649307.020263,
+   "sched": {
+    "kind": "event",
+    "start": 1783742400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 25.9,
+   "ungated": {
+    "cost": 11.8,
+    "pnl": 8.15,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 11.8,
+    "pnl": 8.15,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "690136",
+   "title": "What will Bank of America say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1783741720.843708,
+   "sched": {
+    "kind": "event",
+    "start": 1784032200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 80.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "690144",
+   "title": "What will JPMorgan say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1783742006.531616,
+   "sched": {
+    "kind": "event",
+    "start": 1784032200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 80.6,
+   "ungated": {
+    "cost": 9.89,
+    "pnl": 26.69,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 9.89,
+    "pnl": 26.69,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "690159",
+   "title": "What will be said during Love Island USA Episode 35?",
+   "fam": "other",
+   "list_t": 1783742307.643004,
+   "sched": {
+    "kind": "event",
+    "start": 1783828800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 24.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "690167",
+   "title": "What will Trump say this week? (July 13 - July 19)",
+   "fam": "trump-weekly",
+   "list_t": 1783742421.794747,
+   "sched": {
+    "kind": "period",
+    "start": 1783915200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 48.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "690224",
+   "title": "What will Trump post this week? (July 13 - July 19)",
+   "fam": "trump-weekly",
+   "list_t": 1783742631.966743,
+   "sched": {
+    "kind": "period",
+    "start": 1783915200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 47.9,
+   "ungated": {
+    "cost": 3.72,
+    "pnl": -3.75,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 3.72,
+    "pnl": -3.75,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "690237",
+   "title": "What will Elon post this week? (July 13 - July 19)",
+   "fam": "other",
+   "list_t": 1783742676.955449,
+   "sched": {
+    "kind": "period",
+    "start": 1783915200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 47.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "691864",
+   "title": "What will the NYT front-page headlines say this week? (July 13 - July 19)",
+   "fam": "other",
+   "list_t": 1783783564.102313,
+   "sched": {
+    "kind": "event",
+    "start": 1784433600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 180.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "699061",
+   "title": "What will Trump say during the Freedom 250 Grand Prix Showcase?",
+   "fam": "trump-event",
+   "list_t": 1783953675.437996,
+   "sched": {
+    "kind": "event",
+    "start": 1783963800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 2.8,
+   "ungated": {
+    "cost": 10.8,
+    "pnl": 9.15,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 10.8,
+    "pnl": 9.15,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "700050",
+   "title": "What will the announcers say during France vs Spain World Cup Match?",
+   "fam": "sports-announcers",
+   "list_t": 1783969462.904846,
+   "sched": {
+    "kind": "event",
+    "start": 1784001600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 8.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "700280",
+   "title": "What will Trump say during the Speech to the Nation?",
+   "fam": "trump-event",
+   "list_t": 1783974165.613416,
+   "sched": {
+    "kind": "event",
+    "start": 1784174400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 55.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "700816",
+   "title": "What will Trump say during the Defense and Innovation Summit?",
+   "fam": "trump-event",
+   "list_t": 1783985859.938378,
+   "sched": {
+    "kind": "event",
+    "start": 1784088000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 28.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "700921",
+   "title": "What will MrBeast say during his next gaming YouTube video?",
+   "fam": "other",
+   "list_t": 1783988294.754439,
+   "sched": {
+    "kind": "event",
+    "start": 1785556740.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 435.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "700931",
+   "title": "What will be said on the next All-In Podcast? (July 17)",
+   "fam": "other",
+   "list_t": 1783988575.436331,
+   "sched": {
+    "kind": "event",
+    "start": 1785556740.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 435.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "701009",
+   "title": "What will Tesla say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1783990696.558982,
+   "sched": {
+    "kind": "event",
+    "start": 1784755800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 212.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "701017",
+   "title": "What will General Motors say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1783990877.266967,
+   "sched": {
+    "kind": "event",
+    "start": 1784637000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 179.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "701025",
+   "title": "What will Verizon say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1783991015.148292,
+   "sched": {
+    "kind": "event",
+    "start": 1784896200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 251.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "704398",
+   "title": "What will the announcers say during England vs Argentina World Cup Match?",
+   "fam": "sports-announcers",
+   "list_t": 1784068991.254227,
+   "sched": {
+    "kind": "event",
+    "start": 1784088000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 5.3,
+   "ungated": {
+    "cost": 2.94,
+    "pnl": -2.97,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 2.94,
+    "pnl": -2.97,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "704406",
+   "title": "What will be said during the ninth episode of Rick and Morty: Season 9?",
+   "fam": "other",
+   "list_t": 1784069061.113313,
+   "sched": {
+    "kind": "event",
+    "start": 1784433600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 101.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "704407",
+   "title": "What will be said during the fifth episode of House of the Dragon: Season 3?",
+   "fam": "other",
+   "list_t": 1784069132.439405,
+   "sched": {
+    "kind": "event",
+    "start": 1784433600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 101.2,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "704429",
+   "title": "What will be said on the first Joe Rogan Experience episode of the week? (July 20)",
+   "fam": "other",
+   "list_t": 1784069821.00258,
+   "sched": {
+    "kind": "event",
+    "start": 1784520000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 125.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "708407",
+   "title": "What will be said on the next Lemonade Stand Podcast? (July 22)",
+   "fam": "other",
+   "list_t": 1784164466.849893,
+   "sched": {
+    "kind": "event",
+    "start": 1785556740.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 386.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "710575",
+   "title": "What will the announcers say during France vs England World Cup Match?",
+   "fam": "sports-announcers",
+   "list_t": 1784220009.965896,
+   "sched": {
+    "kind": "event",
+    "start": 1784347200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 35.3,
+   "ungated": {
+    "cost": 4.4,
+    "pnl": -4.44,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 4.4,
+    "pnl": -4.44,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "710579",
+   "title": "What will the announcers say during Argentina vs Spain World Cup Match?",
+   "fam": "sports-announcers",
+   "list_t": 1784220295.30257,
+   "sched": {
+    "kind": "event",
+    "start": 1784433600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 59.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "711248",
+   "title": "What will be said during Episode 5 of Big Brother?",
+   "fam": "other",
+   "list_t": 1784233199.512244,
+   "sched": {
+    "kind": "event",
+    "start": 1784174400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": -16.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "712216",
+   "title": "What will Trump say during WHCA Dinner?",
+   "fam": "trump-event",
+   "list_t": 1784256021.994984,
+   "sched": {
+    "kind": "event",
+    "start": 1784865600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 169.3,
+   "ungated": {
+    "cost": 5.0,
+    "pnl": -5.05,
+    "n_fills": 3
+   },
+   "gated": {
+    "cost": 5.0,
+    "pnl": -5.05,
+    "n_fills": 3
+   }
+  },
+  {
+   "id": "715461",
+   "title": "What will Intel say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1784330092.355569,
+   "sched": {
+    "kind": "event",
+    "start": 1784779200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 124.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "715466",
+   "title": "What will Dow say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1784330188.799094,
+   "sched": {
+    "kind": "event",
+    "start": 1784779200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 124.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "715467",
+   "title": "What will Procter & Gamble say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1784330326.23457,
+   "sched": {
+    "kind": "event",
+    "start": 1785328200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 277.2,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "715475",
+   "title": "What will American Express say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1784330521.198264,
+   "sched": {
+    "kind": "event",
+    "start": 1784896200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 157.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "715476",
+   "title": "What will be said during Episode 6 of Big Brother?",
+   "fam": "other",
+   "list_t": 1784330620.873645,
+   "sched": {
+    "kind": "event",
+    "start": 1784433600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 28.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "715491",
+   "title": "What will Elon post this week? (July 20 - July 26)",
+   "fam": "other",
+   "list_t": 1784330682.794451,
+   "sched": {
+    "kind": "period",
+    "start": 1784520000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 52.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "715499",
+   "title": "What will Trump post this week? (July 20 - July 26)",
+   "fam": "trump-weekly",
+   "list_t": 1784331061.045945,
+   "sched": {
+    "kind": "period",
+    "start": 1784520000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 52.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "715508",
+   "title": "What will be said on the next All-In Podcast? (July 24)",
+   "fam": "other",
+   "list_t": 1784331382.895168,
+   "sched": {
+    "kind": "event",
+    "start": 1785556740.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 340.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "723716",
+   "title": "What will the NYT front-page headlines say this week? (July 20 - July 26)",
+   "fam": "other",
+   "list_t": 1784513032.437084,
+   "sched": {
+    "kind": "event",
+    "start": 1785038400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 145.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "723717",
+   "title": "What will Trump say this week? (July 20 - July 26)",
+   "fam": "trump-weekly",
+   "list_t": 1784513112.199935,
+   "sched": {
+    "kind": "period",
+    "start": 1784520000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 1.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "723718",
+   "title": "What will Bernie Sanders say during his Minneapolis Rally?",
+   "fam": "other",
+   "list_t": 1784513195.796505,
+   "sched": {
+    "kind": "event",
+    "start": 1784520000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 1.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "727303",
+   "title": "What will Trump say during his remarks in Georgia?",
+   "fam": "trump-event",
+   "list_t": 1784596243.43272,
+   "sched": {
+    "kind": "event",
+    "start": 1784692800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 26.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "727313",
+   "title": "What will Kevin Warsh say during July Press Conference?",
+   "fam": "other",
+   "list_t": 1784596503.275671,
+   "sched": {
+    "kind": "event",
+    "start": 1785349800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 209.2,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "727369",
+   "title": "What will be said during Episode 7 of Big Brother?",
+   "fam": "other",
+   "list_t": 1784598043.468407,
+   "sched": {
+    "kind": "event",
+    "start": 1784692800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 26.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "731765",
+   "title": "What will be said during Episode 8 of Big Brother?",
+   "fam": "other",
+   "list_t": 1784698221.971043,
+   "sched": {
+    "kind": "event",
+    "start": 1784779200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 22.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "731776",
+   "title": "What will Jon Bernthal or Tom Holland say on Hot Ones?",
+   "fam": "other",
+   "list_t": 1784698522.846914,
+   "sched": {
+    "kind": "event",
+    "start": 1784779200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 22.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "734238",
+   "title": "What will be said during the sixth episode of House of the Dragon: Season 3?",
+   "fam": "other",
+   "list_t": 1784749027.653267,
+   "sched": {
+    "kind": "event",
+    "start": 1785038400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 80.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "734231",
+   "title": "What will be said during final episode of Rick and Morty: Season 9?",
+   "fam": "other",
+   "list_t": 1784749243.867599,
+   "sched": {
+    "kind": "event",
+    "start": 1785038400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 80.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "734290",
+   "title": "What will be said during Episode 9 of Big Brother?",
+   "fam": "other",
+   "list_t": 1784750423.337727,
+   "sched": {
+    "kind": "event",
+    "start": 1784865600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 32.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "735612",
+   "title": "What will be said during Episode 10 of Big Brother?",
+   "fam": "other",
+   "list_t": 1784767308.069022,
+   "sched": {
+    "kind": "event",
+    "start": 1785038400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 75.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "738223",
+   "title": "What will Karoline Leavitt say during the next White House press briefing?",
+   "fam": "other",
+   "list_t": 1784814778.590324,
+   "sched": {
+    "kind": "event",
+    "start": 1785556740.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 206.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "738288",
+   "title": "What will Trump say during his Announcement on the Ratepayer Protection Pledge?",
+   "fam": "trump-event",
+   "list_t": 1784816383.183012,
+   "sched": {
+    "kind": "event",
+    "start": 1784831400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 4.2,
+   "ungated": {
+    "cost": 6.0,
+    "pnl": -6.04,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 6.0,
+    "pnl": -6.04,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "738357",
+   "title": "What will Trump say during the Dodgers White House visit?",
+   "fam": "trump-event",
+   "list_t": 1784818383.191729,
+   "sched": {
+    "kind": "event",
+    "start": 1784838600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 5.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "743410",
+   "title": "What will Trump say during his Announcement on American Nuclear Innovation?",
+   "fam": "trump-event",
+   "list_t": 1784904895.712668,
+   "sched": {
+    "kind": "event",
+    "start": 1784919600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 4.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "745669",
+   "title": "What will the NYT front-page headlines say this week? (July 27 - August 2)",
+   "fam": "other",
+   "list_t": 1784938224.676986,
+   "sched": {
+    "kind": "event",
+    "start": 1785643200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 195.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "745692",
+   "title": "What will Trump post this week? (July 27 - August 2)",
+   "fam": "trump-weekly",
+   "list_t": 1784938225.671297,
+   "sched": {
+    "kind": "period",
+    "start": 1785124800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 51.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "745670",
+   "title": "What will Trump say this week? (July 27 - August 2)",
+   "fam": "trump-weekly",
+   "list_t": 1784938228.820199,
+   "sched": {
+    "kind": "period",
+    "start": 1785124800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 51.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "745693",
+   "title": "What will Elon post this week? (July 27 - August 2)",
+   "fam": "other",
+   "list_t": 1784938406.441423,
+   "sched": {
+    "kind": "period",
+    "start": 1785124800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 51.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "745732",
+   "title": "What will Trump say during remarks in Michigan?",
+   "fam": "trump-event",
+   "list_t": 1784939034.216067,
+   "sched": {
+    "kind": "event",
+    "start": 1785124800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 51.6,
+   "ungated": {
+    "cost": 5.04,
+    "pnl": 15.92,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 5.04,
+    "pnl": 15.92,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "745731",
+   "title": "What will Trump say during tribute to Lindsey Graham?",
+   "fam": "trump-event",
+   "list_t": 1784939035.985659,
+   "sched": {
+    "kind": "event",
+    "start": 1785211200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 75.6,
+   "ungated": {
+    "cost": 4.68,
+    "pnl": -4.72,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 4.68,
+    "pnl": -4.72,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "745733",
+   "title": "What will PayPal say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1784939074.465507,
+   "sched": {
+    "kind": "event",
+    "start": 1785240000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 83.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "745748",
+   "title": "What will Boeing say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1784939134.840687,
+   "sched": {
+    "kind": "event",
+    "start": 1785249000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 86.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "748363",
+   "title": "What will be said on the first Joe Rogan Experience episode of the week? (July 27)",
+   "fam": "other",
+   "list_t": 1784999450.575914,
+   "sched": {
+    "kind": "event",
+    "start": 1785124800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 34.8,
+   "ungated": {
+    "cost": 2.48,
+    "pnl": -2.5,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 2.48,
+    "pnl": -2.5,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "758535",
+   "title": "What will Meta say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1785196253.654138,
+   "sched": {
+    "kind": "event",
+    "start": 1785357000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 44.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "758537",
+   "title": "What will Microsoft say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1785196504.951068,
+   "sched": {
+    "kind": "event",
+    "start": 1785360600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 45.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "758538",
+   "title": "What will Apple say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1785196518.398006,
+   "sched": {
+    "kind": "event",
+    "start": 1785445200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 69.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "758556",
+   "title": "What will be said on the next Lemonade Stand Podcast? (July 29)",
+   "fam": "other",
+   "list_t": 1785196705.576784,
+   "sched": {
+    "kind": "event",
+    "start": 1785556740.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 100.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "758791",
+   "title": "What will be said on the next All-In Podcast? (July 31)",
+   "fam": "other",
+   "list_t": 1785202136.222551,
+   "sched": {
+    "kind": "event",
+    "start": 1788235140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 842.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "758821",
+   "title": "What will be said during Episode 11 of Big Brother?",
+   "fam": "other",
+   "list_t": 1785202918.759862,
+   "sched": {
+    "kind": "event",
+    "start": 1785297600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 26.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "758839",
+   "title": "What will be said during Episode 12 of Big Brother?",
+   "fam": "other",
+   "list_t": 1785203416.445784,
+   "sched": {
+    "kind": "event",
+    "start": 1785384000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 50.2,
+   "ungated": {
+    "cost": 2.79,
+    "pnl": -2.82,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 2.79,
+    "pnl": -2.82,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "758840",
+   "title": "What will be said during Episode 13 of Big Brother?",
+   "fam": "other",
+   "list_t": 1785203456.554885,
+   "sched": {
+    "kind": "event",
+    "start": 1785643200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 122.2,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "758869",
+   "title": "What will Amazon say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1785204165.599576,
+   "sched": {
+    "kind": "event",
+    "start": 1785445200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 67.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "758878",
+   "title": "What will Trump say during Cabinet Meeting?",
+   "fam": "trump-event",
+   "list_t": 1785204242.682826,
+   "sched": {
+    "kind": "event",
+    "start": 1785470400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 73.9,
+   "ungated": {
+    "cost": 2.94,
+    "pnl": 18.03,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 2.94,
+    "pnl": 18.03,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "758896",
+   "title": "What will be said during the seventh episode of House of the Dragon: Season 3?",
+   "fam": "other",
+   "list_t": 1785204558.896685,
+   "sched": {
+    "kind": "event",
+    "start": 1785643200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 121.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "759033",
+   "title": "What will Karoline Leavitt say during the next White House press briefing?",
+   "fam": "other",
+   "list_t": 1785206413.976586,
+   "sched": {
+    "kind": "event",
+    "start": 1788235140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 841.3,
+   "ungated": {
+    "cost": 3.09,
+    "pnl": 20.64,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 3.09,
+    "pnl": 20.64,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "759173",
+   "title": "What will Trump say on Fox News: Fox & Friends?",
+   "fam": "trump-event",
+   "list_t": 1785208303.497915,
+   "sched": {
+    "kind": "event",
+    "start": 1785383940.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 48.8,
+   "ungated": {
+    "cost": 49.96,
+    "pnl": 63.51,
+    "n_fills": 3
+   },
+   "gated": {
+    "cost": 49.96,
+    "pnl": 63.51,
+    "n_fills": 3
+   }
+  },
+  {
+   "id": "764489",
+   "title": "What will Trump say during Tele-Rally on July 28?",
+   "fam": "trump-event",
+   "list_t": 1785265600.074033,
+   "sched": {
+    "kind": "event",
+    "start": 1785277800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 3.4,
+   "ungated": {
+    "cost": 1.4,
+    "pnl": 18.59,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 1.4,
+    "pnl": 18.59,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "765460",
+   "title": "What will be said during the second episode of President Curtis: Season 1?",
+   "fam": "other",
+   "list_t": 1785275347.553937,
+   "sched": {
+    "kind": "event",
+    "start": 1785643200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 102.2,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "765619",
+   "title": "What Trump-named things will Trump mention in August?",
+   "fam": "trump-event",
+   "list_t": 1785276306.034857,
+   "sched": {
+    "kind": "period",
+    "start": 1785556800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 77.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "765645",
+   "title": "What will Trump say in August?",
+   "fam": "trump-event",
+   "list_t": 1785276661.368744,
+   "sched": {
+    "kind": "period",
+    "start": 1785556800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 77.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "765646",
+   "title": "What places will Trump mention in August?",
+   "fam": "trump-event",
+   "list_t": 1785276686.490505,
+   "sched": {
+    "kind": "period",
+    "start": 1785556800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 77.8,
+   "ungated": {
+    "cost": 3.0,
+    "pnl": -3.03,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 3.0,
+    "pnl": -3.03,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "768213",
+   "title": "What will Trump say during his Announcement with the Secretary of Transportation?",
+   "fam": "trump-event",
+   "list_t": 1785337487.96005,
+   "sched": {
+    "kind": "event",
+    "start": 1785351600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 3.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "769518",
+   "title": "What will Trump say during Tele-Rallies on July 29?",
+   "fam": "trump-event",
+   "list_t": 1785353514.586874,
+   "sched": {
+    "kind": "event",
+    "start": 1785297600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": -15.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "770420",
+   "title": "What will MrBeast say during his next YouTube video?",
+   "fam": "other",
+   "list_t": 1785371229.905526,
+   "sched": {
+    "kind": "event",
+    "start": 1788235140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 795.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "772553",
+   "title": "What will Trump say during his Announcement on Freedom Haulers?",
+   "fam": "trump-event",
+   "list_t": 1785420434.286532,
+   "sched": {
+    "kind": "event",
+    "start": 1785432600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 3.4,
+   "ungated": {
+    "cost": 50.0,
+    "pnl": -50.25,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 50.0,
+    "pnl": -50.25,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "774468",
+   "title": "What will Palantir say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1785449313.440342,
+   "sched": {
+    "kind": "event",
+    "start": 1785790800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 94.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "774490",
+   "title": "What will Spotify say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1785449687.655241,
+   "sched": {
+    "kind": "event",
+    "start": 1785844800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 109.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "777061",
+   "title": "What will SpaceX say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1785513906.134321,
+   "sched": {
+    "kind": "event",
+    "start": 1785875400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 100.4,
+   "ungated": {
+    "cost": 30.6,
+    "pnl": 29.25,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 30.6,
+    "pnl": 29.25,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "777111",
+   "title": "What will AMD say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1785514407.242789,
+   "sched": {
+    "kind": "event",
+    "start": 1785877200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 100.8,
+   "ungated": {
+    "cost": 30.6,
+    "pnl": 29.25,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 30.6,
+    "pnl": 29.25,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "777573",
+   "title": "What will Marco Rubio say on Fox News: My View?",
+   "fam": "other",
+   "list_t": 1785524252.352271,
+   "sched": {
+    "kind": "event",
+    "start": 1785729540.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 57.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "778565",
+   "title": "What will the NYT front-page headlines say this week? (August 3 - August 9)",
+   "fam": "other",
+   "list_t": 1785530989.346269,
+   "sched": {
+    "kind": "event",
+    "start": 1786248000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 199.2,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "778580",
+   "title": "What will Elon post this week? (August 3 - August 9)",
+   "fam": "other",
+   "list_t": 1785531272.398016,
+   "sched": {
+    "kind": "period",
+    "start": 1785729600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 55.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "778581",
+   "title": "What will Trump say this week? (August 3 - August 9)",
+   "fam": "trump-weekly",
+   "list_t": 1785531337.655082,
+   "sched": {
+    "kind": "period",
+    "start": 1785729600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 55.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "778582",
+   "title": "What will Trump post this week? (August 3 - August 9)",
+   "fam": "trump-weekly",
+   "list_t": 1785531470.035296,
+   "sched": {
+    "kind": "period",
+    "start": 1785729600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 55.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "778624",
+   "title": "What will be said on the next Lemonade Stand Podcast? (August 5)",
+   "fam": "other",
+   "list_t": 1785532490.805542,
+   "sched": {
+    "kind": "event",
+    "start": 1788235140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 750.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "778632",
+   "title": "What will be said on the first Joe Rogan Experience episode of the week? (August 3)",
+   "fam": "other",
+   "list_t": 1785532573.443351,
+   "sched": {
+    "kind": "event",
+    "start": 1785729600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 54.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "790502",
+   "title": "What will Trump say during his Executive Order signing?",
+   "fam": "trump-event",
+   "list_t": 1785765930.56927,
+   "sched": {
+    "kind": "event",
+    "start": 1785778200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 3.4,
+   "ungated": {
+    "cost": 70.02,
+    "pnl": -70.54,
+    "n_fills": 8
+   },
+   "gated": {
+    "cost": 70.02,
+    "pnl": -70.54,
+    "n_fills": 8
+   }
+  },
+  {
+   "id": "790609",
+   "title": "What will be said on the next All-In Podcast? (August 7)",
+   "fam": "other",
+   "list_t": 1785769430.774305,
+   "sched": {
+    "kind": "event",
+    "start": 1788235140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 684.9,
+   "ungated": {
+    "cost": 23.25,
+    "pnl": 7.69,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 23.25,
+    "pnl": 7.69,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "793590",
+   "title": "What will Trump say during remarks in Las Vegas?",
+   "fam": "trump-event",
+   "list_t": 1785800943.370214,
+   "sched": {
+    "kind": "event",
+    "start": 1785961800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 44.7,
+   "ungated": {
+    "cost": 14.75,
+    "pnl": 17.67,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 14.75,
+    "pnl": 17.67,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "793664",
+   "title": "What will Uber say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1785802496.577194,
+   "sched": {
+    "kind": "event",
+    "start": 1785931200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 35.8,
+   "ungated": {
+    "cost": 6.0,
+    "pnl": 23.95,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 6.0,
+    "pnl": 23.95,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "793665",
+   "title": "What will Disney say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1785802568.31396,
+   "sched": {
+    "kind": "event",
+    "start": 1785933000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 36.2,
+   "ungated": {
+    "cost": 3.57,
+    "pnl": -3.6,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 3.57,
+    "pnl": -3.6,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "793675",
+   "title": "What will Airbnb say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1785802691.717729,
+   "sched": {
+    "kind": "event",
+    "start": 1786050000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 68.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "793683",
+   "title": "What will be said during Episode 14 of Big Brother?",
+   "fam": "other",
+   "list_t": 1785802790.713305,
+   "sched": {
+    "kind": "event",
+    "start": 1785902400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 27.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "793684",
+   "title": "What will be said during Episode 15 of Big Brother?",
+   "fam": "other",
+   "list_t": 1785802835.224969,
+   "sched": {
+    "kind": "event",
+    "start": 1785988800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 51.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "793685",
+   "title": "What will be said during Episode 16 of Big Brother?",
+   "fam": "other",
+   "list_t": 1785802985.835075,
+   "sched": {
+    "kind": "event",
+    "start": 1786075200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 75.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "793686",
+   "title": "What will be said during Episode 17 of Big Brother?",
+   "fam": "other",
+   "list_t": 1785803049.827428,
+   "sched": {
+    "kind": "event",
+    "start": 1786248000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 123.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "798571",
+   "title": "What will be said during the final episode of House of the Dragon: Season 3?",
+   "fam": "other",
+   "list_t": 1785885013.404208,
+   "sched": {
+    "kind": "event",
+    "start": 1786248000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 100.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "798582",
+   "title": "What will be said during the third episode of President Curtis: Season 1?",
+   "fam": "other",
+   "list_t": 1785885456.146799,
+   "sched": {
+    "kind": "event",
+    "start": 1786248000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 100.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "803817",
+   "title": "What will Trump say during Friday roundtable?",
+   "fam": "trump-event",
+   "list_t": 1785976049.569342,
+   "sched": {
+    "kind": "event",
+    "start": 1786075200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 27.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "806399",
+   "title": "What will Trump say during the Team USA Reception?",
+   "fam": "trump-event",
+   "list_t": 1786031111.240532,
+   "sched": {
+    "kind": "event",
+    "start": 1786057200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 7.2,
+   "ungated": {
+    "cost": 29.4,
+    "pnl": 30.45,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 29.4,
+    "pnl": 30.45,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "806782",
+   "title": "What will Trump say during Tele-Rally with Megan Degenfelder?",
+   "fam": "trump-event",
+   "list_t": 1786032402.456071,
+   "sched": {
+    "kind": "event",
+    "start": 1786054500.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 6.1,
+   "ungated": {
+    "cost": 2.04,
+    "pnl": 3.95,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 2.04,
+    "pnl": 3.95,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "807735",
+   "title": "What will the announcers say during the Panthers vs Cardinals Hall of Fame Game?",
+   "fam": "sports-announcers",
+   "list_t": 1786045813.174503,
+   "sched": {
+    "kind": "event",
+    "start": 1785988800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": -15.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "813101",
+   "title": "What will be said on the first Joe Rogan Experience episode of the week? (August 10)",
+   "fam": "other",
+   "list_t": 1786142207.907882,
+   "sched": {
+    "kind": "event",
+    "start": 1786334400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 53.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "813102",
+   "title": "What will be said on the next Lemonade Stand Podcast? (August 12)",
+   "fam": "other",
+   "list_t": 1786142296.696199,
+   "sched": {
+    "kind": "event",
+    "start": 1788235140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 581.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "813103",
+   "title": "What will the NYT front-page headlines say this week? (August 10 - August 16)",
+   "fam": "other",
+   "list_t": 1786142350.893417,
+   "sched": {
+    "kind": "event",
+    "start": 1786852800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 197.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "813120",
+   "title": "What will Elon post this week? (August 10 - August 16)",
+   "fam": "other",
+   "list_t": 1786142412.966098,
+   "sched": {
+    "kind": "period",
+    "start": 1786334400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 53.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "813121",
+   "title": "What will Trump say this week? (August 10 - August 16)",
+   "fam": "trump-weekly",
+   "list_t": 1786142492.447662,
+   "sched": {
+    "kind": "period",
+    "start": 1786334400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 53.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "813161",
+   "title": "What will Trump post this week? (August 10 - August 16)",
+   "fam": "trump-weekly",
+   "list_t": 1786143288.10931,
+   "sched": {
+    "kind": "period",
+    "start": 1786334400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 53.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "813184",
+   "title": "What will Hims say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1786143842.252919,
+   "sched": {
+    "kind": "event",
+    "start": 1786395600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 69.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "813193",
+   "title": "What will Cava say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1786144082.196126,
+   "sched": {
+    "kind": "event",
+    "start": 1786482000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 93.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "813210",
+   "title": "What will Cisco say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1786144172.757713,
+   "sched": {
+    "kind": "event",
+    "start": 1786566600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 117.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "825383",
+   "title": "What will Trump say during Tele-Rally with Darline Graham?",
+   "fam": "trump-event",
+   "list_t": 1786330518.014929,
+   "sched": {
+    "kind": "event",
+    "start": 1786401000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 19.6,
+   "ungated": {
+    "cost": 10.8,
+    "pnl": -10.88,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 10.8,
+    "pnl": -10.88,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "830766",
+   "title": "What will be said during the fourth episode of President Curtis: Season 1?",
+   "fam": "other",
+   "list_t": 1786456122.513129,
+   "sched": {
+    "kind": "event",
+    "start": 1786852800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 110.2,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "830776",
+   "title": "What will be said during Episode 19 of Big Brother?",
+   "fam": "other",
+   "list_t": 1786456125.349871,
+   "sched": {
+    "kind": "event",
+    "start": 1786593600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 38.2,
+   "ungated": {
+    "cost": 1.7,
+    "pnl": 8.29,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 1.7,
+    "pnl": 8.29,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "830767",
+   "title": "What will be said during Episode 18 of Big Brother?",
+   "fam": "other",
+   "list_t": 1786456126.381451,
+   "sched": {
+    "kind": "event",
+    "start": 1786507200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 14.2,
+   "ungated": {
+    "cost": 1.7,
+    "pnl": 8.29,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 1.7,
+    "pnl": 8.29,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "830777",
+   "title": "What will be said during Episode 20 of Big Brother?",
+   "fam": "other",
+   "list_t": 1786456373.169721,
+   "sched": {
+    "kind": "event",
+    "start": 1786852800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 110.1,
+   "ungated": {
+    "cost": 1.7,
+    "pnl": 8.29,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 1.7,
+    "pnl": 8.29,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "830794",
+   "title": "What will Yeti say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1786456486.863715,
+   "sched": {
+    "kind": "event",
+    "start": 1786622400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 46.1,
+   "ungated": {
+    "cost": 2.9,
+    "pnl": 7.08,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 2.9,
+    "pnl": 7.08,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "835858",
+   "title": "What will Trump say during remarks in New York?",
+   "fam": "trump-event",
+   "list_t": 1786488753.0,
+   "sched": {
+    "kind": "event",
+    "start": 1786680000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 53.1,
+   "ungated": {
+    "cost": 5.46,
+    "pnl": -5.5,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 5.46,
+    "pnl": -5.5,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "841250",
+   "title": "What will be said on the next All-In Podcast? (August 14)",
+   "fam": "other",
+   "list_t": 1786579587.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788235140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 459.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "841252",
+   "title": "What will MrBeast say during his next gaming YouTube video?",
+   "fam": "other",
+   "list_t": 1786579651.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788235140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 459.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "841316",
+   "title": "What will be said during the NASA news conference?",
+   "fam": "other",
+   "list_t": 1786581183.0,
+   "sched": {
+    "kind": "event",
+    "start": 1786732200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 41.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "846062",
+   "title": "What will announcers say during Makhachev vs. Machado Garry at UFC 330?",
+   "fam": "sports-announcers",
+   "list_t": 1786664032.0,
+   "sched": {
+    "kind": "event",
+    "start": 1786766400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 28.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "850497",
+   "title": "What will Elon post this week? (August 17 - August 23)",
+   "fam": "other",
+   "list_t": 1786739515.0,
+   "sched": {
+    "kind": "period",
+    "start": 1786939200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 55.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "859495",
+   "title": "What will Trump post this week? (August 17 - August 23)",
+   "fam": "trump-weekly",
+   "list_t": 1786890417.0,
+   "sched": {
+    "kind": "period",
+    "start": 1786939200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 13.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "859496",
+   "title": "What will Trump say this week? (August 17 - August 23)",
+   "fam": "trump-weekly",
+   "list_t": 1786890537.0,
+   "sched": {
+    "kind": "period",
+    "start": 1786939200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 13.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "859558",
+   "title": "What will the NYT front-page headlines say this week? (August 17 - August 23)",
+   "fam": "other",
+   "list_t": 1786891279.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787457600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 157.3,
+   "ungated": {
+    "cost": 0.6,
+    "pnl": -0.61,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 0.6,
+    "pnl": -0.61,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "865756",
+   "title": "What will be said on the first Joe Rogan Experience episode of the week? (August 17)",
+   "fam": "other",
+   "list_t": 1786980155.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787457600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 132.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "865836",
+   "title": "What will Home Depot say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1786982088.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787058000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 21.1,
+   "ungated": {
+    "cost": 10.29,
+    "pnl": -10.34,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 10.29,
+    "pnl": -10.34,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "865837",
+   "title": "What will Klarna say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1786982183.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787056200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 20.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "867875",
+   "title": "What will Target say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1787006134.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787140800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 37.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "867884",
+   "title": "What will Walmart say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1787006201.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787227200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 61.4,
+   "ungated": {
+    "cost": 14.26,
+    "pnl": 46.72,
+    "n_fills": 3
+   },
+   "gated": {
+    "cost": 14.26,
+    "pnl": 46.72,
+    "n_fills": 3
+   }
+  },
+  {
+   "id": "867885",
+   "title": "What will Lowe's say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1787006233.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787144400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 38.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "867904",
+   "title": "What will be said during Episode 21 of Big Brother?",
+   "fam": "other",
+   "list_t": 1787006325.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787112000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 29.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "867905",
+   "title": "What will be said during Episode 22 of Big Brother?",
+   "fam": "other",
+   "list_t": 1787006363.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787198400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 53.3,
+   "ungated": {
+    "cost": 13.86,
+    "pnl": -13.91,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 13.86,
+    "pnl": -13.91,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "867907",
+   "title": "What will be said during Episode 23 of Big Brother?",
+   "fam": "other",
+   "list_t": 1787006389.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787457600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 125.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "870938",
+   "title": "What will Kevin Warsh say during his speech at Jackson Hole?",
+   "fam": "other",
+   "list_t": 1787063721.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787889600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 229.4,
+   "ungated": {
+    "cost": 8.22,
+    "pnl": 32.81,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 8.22,
+    "pnl": 32.81,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "871127",
+   "title": "What will Mamdani say during next live announcement?",
+   "fam": "other",
+   "list_t": 1787067061.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788235140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 324.5,
+   "ungated": {
+    "cost": 4.0,
+    "pnl": 15.97,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 4.0,
+    "pnl": 15.97,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "873145",
+   "title": "What will be said on the next All-In Podcast? (August 21)",
+   "fam": "other",
+   "list_t": 1787097468.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788235140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 316.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "873153",
+   "title": "What will MrBeast say during his next YouTube video?",
+   "fam": "other",
+   "list_t": 1787097661.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788235140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 316.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "876566",
+   "title": "What will Trump or Melania say during remarks in the White House Rose Garden?",
+   "fam": "trump-event",
+   "list_t": 1787163121.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787198400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 9.8,
+   "ungated": {
+    "cost": 20.0,
+    "pnl": 79.84,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 20.0,
+    "pnl": 79.84,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "878302",
+   "title": "What will Trump say during his rally with Darline Graham?",
+   "fam": "trump-event",
+   "list_t": 1787188037.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787284800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 26.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "878319",
+   "title": "What will JD Vance say during remarks in Ohio?",
+   "fam": "other",
+   "list_t": 1787188169.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787284800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 26.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "882937",
+   "title": "What will be said during the fifth episode of President Curtis: Season 1?",
+   "fam": "other",
+   "list_t": 1787267553.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787457600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 52.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "882938",
+   "title": "What will Nvidia say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1787267842.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787778000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 141.7,
+   "ungated": {
+    "cost": 6.0,
+    "pnl": 53.95,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 6.0,
+    "pnl": 53.95,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "882986",
+   "title": "What will Ulta say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1787268783.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787862600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 164.9,
+   "ungated": {
+    "cost": 4.96,
+    "pnl": -5.0,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 4.96,
+    "pnl": -5.0,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "882987",
+   "title": "What will Andy Burnham say at the next Prime Minister's Questions event?",
+   "fam": "other",
+   "list_t": 1787268857.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790827140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 988.4,
+   "ungated": {
+    "cost": 12.2,
+    "pnl": -12.3,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 12.2,
+    "pnl": -12.3,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "883009",
+   "title": "What will be said on the next Lemonade Stand Podcast? (August 26)",
+   "fam": "other",
+   "list_t": 1787269091.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788235140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 268.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "887126",
+   "title": "What will the NYT front-page headlines say this week? (August 24 - August 30)",
+   "fam": "other",
+   "list_t": 1787348567.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788062400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 198.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "887135",
+   "title": "What will Trump say this week? (August 24 - August 30)",
+   "fam": "trump-weekly",
+   "list_t": 1787348637.0,
+   "sched": {
+    "kind": "period",
+    "start": 1787544000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 54.3,
+   "ungated": {
+    "cost": 6.2,
+    "pnl": -6.25,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 6.2,
+    "pnl": -6.25,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "887136",
+   "title": "What will Trump post this week? (August 24 - August 30)",
+   "fam": "trump-weekly",
+   "list_t": 1787348676.0,
+   "sched": {
+    "kind": "period",
+    "start": 1787544000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 54.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "887138",
+   "title": "What will Elon post this week? (August 24 - August 30)",
+   "fam": "other",
+   "list_t": 1787348693.0,
+   "sched": {
+    "kind": "period",
+    "start": 1787544000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 54.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "887147",
+   "title": "What will be said on the first Joe Rogan Experience episode of the week? (August 24)",
+   "fam": "other",
+   "list_t": 1787349131.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788062400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 198.1,
+   "ungated": {
+    "cost": 9.3,
+    "pnl": -9.37,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 9.3,
+    "pnl": -9.37,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "899092",
+   "title": "What will JD Vance say during remarks in Maine?",
+   "fam": "other",
+   "list_t": 1787535103.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787544000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 2.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "899101",
+   "title": "What will Scott Bessent say during press conference?",
+   "fam": "other",
+   "list_t": 1787535190.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787544000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 2.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "904654",
+   "title": "What will Trump say during Rose Garden event?",
+   "fam": "trump-event",
+   "list_t": 1787586176.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787544000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": -11.7,
+   "ungated": {
+    "cost": 19.0,
+    "pnl": -19.15,
+    "n_fills": 3
+   },
+   "gated": null
+  },
+  {
+   "id": "905021",
+   "title": "What will Trump say during Tele-Rallies on August 24?",
+   "fam": "trump-event",
+   "list_t": 1787589886.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787544000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": -12.7,
+   "ungated": {
+    "cost": 12.5,
+    "pnl": 37.41,
+    "n_fills": 1
+   },
+   "gated": null
+  },
+  {
+   "id": "905646",
+   "title": "What will Zoom say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1787596848.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787691600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 26.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "905647",
+   "title": "What will Best Buy say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1787596878.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787832000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 65.3,
+   "ungated": {
+    "cost": 2.79,
+    "pnl": 28.18,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 2.79,
+    "pnl": 28.18,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "906672",
+   "title": "What will Trump say during remarks at NASA?",
+   "fam": "trump-event",
+   "list_t": 1787607114.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787889600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 78.5,
+   "ungated": {
+    "cost": 2.1,
+    "pnl": 18.88,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 2.1,
+    "pnl": 18.88,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "913076",
+   "title": "What will be said during Episode 24 of Big Brother?",
+   "fam": "other",
+   "list_t": 1787702175.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787716800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 4.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "913078",
+   "title": "What will be said during Episode 25 of Big Brother?",
+   "fam": "other",
+   "list_t": 1787702199.0,
+   "sched": {
+    "kind": "event",
+    "start": 1787803200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 28.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "913362",
+   "title": "What will be said during Episode 26 of Big Brother?",
+   "fam": "other",
+   "list_t": 1787703477.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788062400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 99.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "913372",
+   "title": "What will MrBeast say during his next gaming YouTube video?",
+   "fam": "other",
+   "list_t": 1787703667.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788062340.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 99.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "913373",
+   "title": "What will be said during the sixth episode of President Curtis: Season 1?",
+   "fam": "other",
+   "list_t": 1787703727.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788062400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 99.6,
+   "ungated": {
+    "cost": 3.1,
+    "pnl": 27.87,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 3.1,
+    "pnl": 27.87,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "913394",
+   "title": "What will Mamdani say during next live announcement?",
+   "fam": "other",
+   "list_t": 1787703969.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790827140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 867.5,
+   "ungated": {
+    "cost": 5.6,
+    "pnl": -5.65,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 5.6,
+    "pnl": -5.65,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "913395",
+   "title": "What will be said on the first Joe Rogan Experience episode of the week? (August 31)",
+   "fam": "other",
+   "list_t": 1787704069.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788148800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 123.5,
+   "ungated": {
+    "cost": 10.54,
+    "pnl": -10.61,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 10.54,
+    "pnl": -10.61,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "918327",
+   "title": "What will Trump say this week? (August 31 - September 6)",
+   "fam": "trump-weekly",
+   "list_t": 1787788409.0,
+   "sched": {
+    "kind": "period",
+    "start": 1788148800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 100.1,
+   "ungated": {
+    "cost": 5.48,
+    "pnl": -5.53,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 5.48,
+    "pnl": -5.53,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "918328",
+   "title": "What will Trump say in September?",
+   "fam": "trump-event",
+   "list_t": 1787788455.0,
+   "sched": {
+    "kind": "period",
+    "start": 1788235200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 124.1,
+   "ungated": {
+    "cost": 2.48,
+    "pnl": 28.5,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 2.48,
+    "pnl": 28.5,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "918355",
+   "title": "What will the NYT front-page headlines say this week? (August 31 - September 6)",
+   "fam": "other",
+   "list_t": 1787789169.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788667200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 243.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "918356",
+   "title": "What will Elon post this week? (August 31 - September 6)",
+   "fam": "other",
+   "list_t": 1787789195.0,
+   "sched": {
+    "kind": "period",
+    "start": 1788148800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 99.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "918357",
+   "title": "What will Trump post this week? (August 31 - September 6)",
+   "fam": "trump-weekly",
+   "list_t": 1787789221.0,
+   "sched": {
+    "kind": "period",
+    "start": 1788148800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 99.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "918382",
+   "title": "What companies will Trump mention in September?",
+   "fam": "trump-event",
+   "list_t": 1787789271.0,
+   "sched": {
+    "kind": "period",
+    "start": 1788235200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 123.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "918384",
+   "title": "What will Dell say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1787789537.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788294600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 140.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "942355",
+   "title": "What will JD Vance say during remarks in Sterling Heights?",
+   "fam": "other",
+   "list_t": 1788188537.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788148800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": -11.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "942380",
+   "title": "What will Trump say during healthcare affordability announcement?",
+   "fam": "trump-event",
+   "list_t": 1788188619.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788148800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": -11.1,
+   "ungated": {
+    "cost": 49.0,
+    "pnl": -49.32,
+    "n_fills": 3
+   },
+   "gated": null
+  },
+  {
+   "id": "942635",
+   "title": "What will Docusign say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1788192005.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788469200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 77.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "942658",
+   "title": "What will Lululemon say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1788192072.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788467400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 76.5,
+   "ungated": {
+    "cost": 14.8,
+    "pnl": 59.08,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 14.8,
+    "pnl": 59.08,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "942672",
+   "title": "What will Snowflake say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1788192083.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788382800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 53.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "942920",
+   "title": "What will be said on the next Lemonade Stand Podcast? (September 2)",
+   "fam": "other",
+   "list_t": 1788196195.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790827140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 730.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "942921",
+   "title": "What will be said on the next All-In Podcast? (September 4)",
+   "fam": "other",
+   "list_t": 1788196239.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790827140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 730.8,
+   "ungated": {
+    "cost": 26.83,
+    "pnl": 68.98,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 26.83,
+    "pnl": 68.98,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "943299",
+   "title": "What will be said during Episode 27 of Big Brother?",
+   "fam": "other",
+   "list_t": 1788202143.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788321600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 33.2,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "943321",
+   "title": "What will be said during Episode 28 of Big Brother?",
+   "fam": "other",
+   "list_t": 1788202449.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788408000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 57.1,
+   "ungated": {
+    "cost": 7.01,
+    "pnl": 53.93,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 7.01,
+    "pnl": 53.93,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "943415",
+   "title": "What will be said during Episode 29 of Big Brother?",
+   "fam": "other",
+   "list_t": 1788202620.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788494400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 81.0,
+   "ungated": {
+    "cost": 14.94,
+    "pnl": -15.05,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 14.94,
+    "pnl": -15.05,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "943464",
+   "title": "What will be said during Episode 30 of Big Brother?",
+   "fam": "other",
+   "list_t": 1788202685.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788667200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 129.0,
+   "ungated": {
+    "cost": 2.79,
+    "pnl": 28.18,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 2.79,
+    "pnl": 28.18,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "950411",
+   "title": "What will Mamdani say during next live announcement?",
+   "fam": "other",
+   "list_t": 1788300731.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790827140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 701.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "956808",
+   "title": "What will John Ternus say during his Apple Keynote?",
+   "fam": "other",
+   "list_t": 1788394773.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788926400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 147.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "956826",
+   "title": "What will be said during the seventh episode of President Curtis: Season 1?",
+   "fam": "other",
+   "list_t": 1788395013.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788667200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 75.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "960052",
+   "title": "What will MrBeast say during his next YouTube video?",
+   "fam": "other",
+   "list_t": 1788458939.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789444740.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 273.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "961351",
+   "title": "What will Trump say during remarks at Steel Across America?",
+   "fam": "trump-event",
+   "list_t": 1788474100.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788840000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 101.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "961431",
+   "title": "What will JD Vance say during RNC Convention?",
+   "fam": "other",
+   "list_t": 1788475128.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788926400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 125.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "961432",
+   "title": "What will Trump say during RNC Convention (Night 2)?",
+   "fam": "trump-event",
+   "list_t": 1788475137.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789012800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 149.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "961457",
+   "title": "What will Andy Burnham say at the next Prime Minister's Questions event?",
+   "fam": "other",
+   "list_t": 1788475956.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790827140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 653.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "961487",
+   "title": "What will Chewy say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1788476041.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788955200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 133.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "961501",
+   "title": "What will be said on the first Joe Rogan Experience episode of the week? (September 7)",
+   "fam": "other",
+   "list_t": 1788476286.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788753600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 77.0,
+   "ungated": {
+    "cost": 22.43,
+    "pnl": -22.59,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 22.43,
+    "pnl": -22.59,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "961502",
+   "title": "What will Macy's say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1788476325.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789041600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 157.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "966712",
+   "title": "What will the NYT front-page headlines say this week? (September 7 - September 13)",
+   "fam": "other",
+   "list_t": 1788557665.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789272000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 198.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "966729",
+   "title": "What will Elon post this week? (September 7 - September 13)",
+   "fam": "other",
+   "list_t": 1788557880.0,
+   "sched": {
+    "kind": "period",
+    "start": 1788753600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 54.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "966743",
+   "title": "What will Trump say this week? (September 7 - September 13)",
+   "fam": "trump-weekly",
+   "list_t": 1788558300.0,
+   "sched": {
+    "kind": "period",
+    "start": 1788753600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 54.2,
+   "ungated": {
+    "cost": 34.1,
+    "pnl": -34.33,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 34.1,
+    "pnl": -34.33,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "966744",
+   "title": "What will Trump post this week? (September 7 - September 13)",
+   "fam": "trump-weekly",
+   "list_t": 1788558322.0,
+   "sched": {
+    "kind": "period",
+    "start": 1788753600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 54.2,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "979689",
+   "title": "What will the announcers say during the Patriots vs Seahawks game?",
+   "fam": "sports-announcers",
+   "list_t": 1788741666.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788999600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 71.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "984661",
+   "title": "Who will post about $LAPTOP by September 30?",
+   "fam": "other",
+   "list_t": 1788810030.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790827140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 560.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "986485",
+   "title": "What will be said on the next Lemonade Stand Podcast? (September 9)",
+   "fam": "other",
+   "list_t": 1788839572.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790827140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 552.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "988944",
+   "title": "What will Trump say during RNC Convention (Night 1)?",
+   "fam": "trump-event",
+   "list_t": 1788885476.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788926400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 11.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "990687",
+   "title": "What will Oracle say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1788899243.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789070400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 47.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "990696",
+   "title": "What will be said during Episode 31 of Big Brother?",
+   "fam": "other",
+   "list_t": 1788899290.0,
+   "sched": {
+    "kind": "event",
+    "start": 1788926400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 7.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "990697",
+   "title": "What will be said during Episode 32 of Big Brother?",
+   "fam": "other",
+   "list_t": 1788899314.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789012800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 31.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "990699",
+   "title": "What will be said during Episode 33 of Big Brother?",
+   "fam": "other",
+   "list_t": 1788899337.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789272000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 103.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "990715",
+   "title": "What will Trump say during remarks at the Pentagon?",
+   "fam": "trump-event",
+   "list_t": 1788899539.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789099200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 55.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "990724",
+   "title": "What will the announcers say during the 49ers vs Rams game?",
+   "fam": "sports-announcers",
+   "list_t": 1788899604.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789086900.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 52.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "991222",
+   "title": "What will be said on the next All-In Podcast? (September 11)",
+   "fam": "other",
+   "list_t": 1788909528.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790827140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 532.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "991223",
+   "title": "What will be said during the eighth episode of President Curtis: Season 1?",
+   "fam": "other",
+   "list_t": 1788909552.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789272000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 100.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "995961",
+   "title": "What will be said during the Charlie Kirk memorial?",
+   "fam": "other",
+   "list_t": 1788988254.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789086600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 27.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "996085",
+   "title": "What will Trump say during his remarks in Arlington?",
+   "fam": "trump-event",
+   "list_t": 1788989754.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789061400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 19.9,
+   "ungated": {
+    "cost": 1.2,
+    "pnl": 3.79,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 1.2,
+    "pnl": 3.79,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "996441",
+   "title": "What will Andy Burnham say at the next Prime Minister's Questions event?",
+   "fam": "other",
+   "list_t": 1788995792.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790827140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 508.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "996442",
+   "title": "What will Kevin Warsh say during September Press Conference?",
+   "fam": "other",
+   "list_t": 1788995891.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789583400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 163.2,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "996443",
+   "title": "What will MrBeast say during his next gaming YouTube video?",
+   "fam": "other",
+   "list_t": 1788995932.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790827140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 508.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1006087",
+   "title": "What will Trump say during bilateral meeting with the Taoiseach of Ireland?",
+   "fam": "trump-event",
+   "list_t": 1789155234.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789204200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 13.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1006088",
+   "title": "What will Trump say during his remarks to U.S. Embassy Personnel and Business Leaders?",
+   "fam": "trump-event",
+   "list_t": 1789155263.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789209300.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 15.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1007157",
+   "title": "What will Trump post this week? (September 14 - September 20)",
+   "fam": "trump-weekly",
+   "list_t": 1789171668.0,
+   "sched": {
+    "kind": "period",
+    "start": 1789358400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 51.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1007182",
+   "title": "What will Trump say this week? (September 14 - September 20)",
+   "fam": "trump-weekly",
+   "list_t": 1789171710.0,
+   "sched": {
+    "kind": "period",
+    "start": 1789358400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 51.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1007183",
+   "title": "What will the announcers say during the Cardinals vs Chargers game?",
+   "fam": "sports-announcers",
+   "list_t": 1789171728.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789331700.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 44.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1007184",
+   "title": "What will the announcers say during the Cowboys vs Giants game?",
+   "fam": "sports-announcers",
+   "list_t": 1789171845.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789345200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 48.2,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1007185",
+   "title": "What will Elon post this week? (September 14 - September 20)",
+   "fam": "other",
+   "list_t": 1789171894.0,
+   "sched": {
+    "kind": "period",
+    "start": 1789358400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 51.8,
+   "ungated": {
+    "cost": 5.5,
+    "pnl": 44.45,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 5.5,
+    "pnl": 44.45,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1007186",
+   "title": "What will the NYT front-page headlines say this week? (September 14 - September 20)",
+   "fam": "other",
+   "list_t": 1789171920.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789876800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 195.8,
+   "ungated": {
+    "cost": 1.0,
+    "pnl": 8.08,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 1.0,
+    "pnl": 8.08,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1007242",
+   "title": "What will be said on the next Lemonade Stand Podcast? (September 16)",
+   "fam": "other",
+   "list_t": 1789173060.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790827140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 459.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1007244",
+   "title": "What will Mamdani say during next live announcement?",
+   "fam": "other",
+   "list_t": 1789173147.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790827140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 459.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1023064",
+   "title": "What will be said on the first Joe Rogan Experience episode of the week? (September 14)",
+   "fam": "other",
+   "list_t": 1789396445.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789358400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": -10.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1024598",
+   "title": "What will the announcers say during the Broncos vs Chiefs game?",
+   "fam": "sports-announcers",
+   "list_t": 1789415100.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789431300.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 4.5,
+   "ungated": {
+    "cost": 2.97,
+    "pnl": -2.98,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 2.97,
+    "pnl": -2.98,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1025144",
+   "title": "What will Melania say during remarks in North Carolina?",
+   "fam": "other",
+   "list_t": 1789421596.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789444800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 6.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1025145",
+   "title": "What will Trump say during remarks in North Carolina?",
+   "fam": "trump-event",
+   "list_t": 1789421640.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789599600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 49.4,
+   "ungated": {
+    "cost": 6.25,
+    "pnl": -6.3,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 6.25,
+    "pnl": -6.3,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "1025267",
+   "title": "What will be said during the first episode of South Park: Season 29?",
+   "fam": "other",
+   "list_t": 1789423241.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789531200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 30.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1025270",
+   "title": "What will be said during Episode 34 of Big Brother?",
+   "fam": "other",
+   "list_t": 1789423292.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789531200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 30.0,
+   "ungated": {
+    "cost": 2.0,
+    "pnl": -2.02,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 2.0,
+    "pnl": -2.02,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1025271",
+   "title": "What will be said during Episode 35 of Big Brother?",
+   "fam": "other",
+   "list_t": 1789423308.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789617600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 54.0,
+   "ungated": {
+    "cost": 3.0,
+    "pnl": 26.97,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 3.0,
+    "pnl": 26.97,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1025272",
+   "title": "What will be said during Episode 36 of Big Brother?",
+   "fam": "other",
+   "list_t": 1789423340.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789704000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 78.0,
+   "ungated": {
+    "cost": 3.0,
+    "pnl": 26.97,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 3.0,
+    "pnl": 26.97,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1025273",
+   "title": "What will be said during Episode 37 of Big Brother?",
+   "fam": "other",
+   "list_t": 1789423356.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789876800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 126.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1030931",
+   "title": "What will Mamdani say during next live announcement?",
+   "fam": "other",
+   "list_t": 1789524182.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790827140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 361.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1030948",
+   "title": "What will Lennar say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1789524470.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789657200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 36.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1030957",
+   "title": "What will the announcers say during the Lions vs Bills game?",
+   "fam": "sports-announcers",
+   "list_t": 1789524803.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789690500.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 46.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1030958",
+   "title": "What will MrBeast say during his next YouTube video?",
+   "fam": "other",
+   "list_t": 1789524844.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790827140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 361.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1030959",
+   "title": "What will be said on the first Joe Rogan Experience episode of the week? (September 21)",
+   "fam": "other",
+   "list_t": 1789524896.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789963200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 121.8,
+   "ungated": {
+    "cost": 8.4,
+    "pnl": -8.46,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 8.4,
+    "pnl": -8.46,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1038836",
+   "title": "What will be said on the next All-In Podcast? (September 18)",
+   "fam": "other",
+   "list_t": 1789664434.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790827140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 323.0,
+   "ungated": {
+    "cost": 2.8,
+    "pnl": -2.82,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 2.8,
+    "pnl": -2.82,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1039066",
+   "title": "What will Trump say during his Rose Garden dinner?",
+   "fam": "trump-event",
+   "list_t": 1789669108.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789686000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 4.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1039070",
+   "title": "What will announcers say during Van vs Pantoja at UFC 331?",
+   "fam": "sports-announcers",
+   "list_t": 1789669212.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789790400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 33.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1039071",
+   "title": "What will announcers say during Tsarukyan vs Ruffy at UFC 331?",
+   "fam": "sports-announcers",
+   "list_t": 1789669245.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789790400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 33.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1039088",
+   "title": "What will General Mills say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1789669463.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790168400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 138.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1039089",
+   "title": "What will Costco say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1789669503.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790283600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 170.6,
+   "ungated": {
+    "cost": 15.0,
+    "pnl": 14.93,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 15.0,
+    "pnl": 14.93,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1039889",
+   "title": "What will BlackBerry say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1789677437.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790251200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 159.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1039890",
+   "title": "What will Cracker Barrel say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1789677450.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790165700.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 135.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1039891",
+   "title": "What will AutoZone say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1789677458.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790085600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 113.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1039908",
+   "title": "What will Trump say during the United Nations General Assembly?",
+   "fam": "trump-event",
+   "list_t": 1789677528.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790049600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 103.4,
+   "ungated": {
+    "cost": 42.2,
+    "pnl": 19.67,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 42.2,
+    "pnl": 19.67,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "1039909",
+   "title": "What will be said during the ninth episode of President Curtis: Season 1?",
+   "fam": "other",
+   "list_t": 1789677606.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789876800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 55.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1040086",
+   "title": "What will Netanyahu say during the United Nations General Assembly?",
+   "fam": "other",
+   "list_t": 1789680639.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790222400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 150.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1040098",
+   "title": "What will JD Vance say during his Midterm Rally in Iowa?",
+   "fam": "other",
+   "list_t": 1789681079.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789704000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 6.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1043218",
+   "title": "What will Trump say during his announcement on healthcare?",
+   "fam": "trump-event",
+   "list_t": 1789741803.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789756200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 4.0,
+   "ungated": {
+    "cost": 50.63,
+    "pnl": -50.99,
+    "n_fills": 4
+   },
+   "gated": {
+    "cost": 50.63,
+    "pnl": -50.99,
+    "n_fills": 4
+   }
+  },
+  {
+   "id": "1045034",
+   "title": "What will be said on the next Lemonade Stand Podcast? (September 23)",
+   "fam": "other",
+   "list_t": 1789768685.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790827140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 294.0,
+   "ungated": {
+    "cost": 4.2,
+    "pnl": 25.76,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 4.2,
+    "pnl": 25.76,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1045035",
+   "title": "What will Trump say this week? (September 21 - September 27)",
+   "fam": "trump-weekly",
+   "list_t": 1789768786.0,
+   "sched": {
+    "kind": "period",
+    "start": 1789963200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 54.0,
+   "ungated": {
+    "cost": 3.41,
+    "pnl": 27.56,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 3.41,
+    "pnl": 27.56,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1045036",
+   "title": "What will Trump post this week? (September 21 - September 27)",
+   "fam": "trump-weekly",
+   "list_t": 1789768808.0,
+   "sched": {
+    "kind": "period",
+    "start": 1789963200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 54.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1045084",
+   "title": "What will the NYT front-page headlines say this week? (September 21 - September 27)",
+   "fam": "other",
+   "list_t": 1789768914.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790481600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 198.0,
+   "ungated": {
+    "cost": 0.5,
+    "pnl": 4.5,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 0.5,
+    "pnl": 4.5,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1045102",
+   "title": "What will Elon post this week? (September 21 - September 27)",
+   "fam": "other",
+   "list_t": 1789768991.0,
+   "sched": {
+    "kind": "period",
+    "start": 1789963200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 53.9,
+   "ungated": {
+    "cost": 11.78,
+    "pnl": 19.14,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 11.78,
+    "pnl": 19.14,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1045577",
+   "title": "What will the announcers say during the Dolphins vs 49ers game?",
+   "fam": "sports-announcers",
+   "list_t": 1789778162.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789935900.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 43.8,
+   "ungated": {
+    "cost": 36.72,
+    "pnl": 14.18,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 36.72,
+    "pnl": 14.18,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1045581",
+   "title": "What will the announcers say during the Colts vs Chiefs game?",
+   "fam": "sports-announcers",
+   "list_t": 1789778192.0,
+   "sched": {
+    "kind": "event",
+    "start": 1789950000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 47.7,
+   "ungated": {
+    "cost": 12.6,
+    "pnl": 8.35,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 12.6,
+    "pnl": 8.35,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1056321",
+   "title": "What will JD Vance say during his rally in North Carolina?",
+   "fam": "other",
+   "list_t": 1789951754.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790002800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 14.2,
+   "ungated": {
+    "cost": 10.2,
+    "pnl": -10.28,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 10.2,
+    "pnl": -10.28,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1058991",
+   "title": "What will Trump say during his Ribbon Cutting Ceremony?",
+   "fam": "trump-event",
+   "list_t": 1790000431.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790012700.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 3.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1059974",
+   "title": "What will the announcers say during the Giants vs Rams game?",
+   "fam": "sports-announcers",
+   "list_t": 1790015994.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790036100.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 5.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1059990",
+   "title": "What places will Trump mention during the United Nations General Assembly?",
+   "fam": "trump-event",
+   "list_t": 1790016294.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790049600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 9.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1061271",
+   "title": "What will MrBeast say during his next gaming YouTube video?",
+   "fam": "other",
+   "list_t": 1790030493.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793505540.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 965.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1061371",
+   "title": "What will be said during the final episode of President Curtis: Season 1?",
+   "fam": "other",
+   "list_t": 1790031974.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790481600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 124.9,
+   "ungated": {
+    "cost": 14.4,
+    "pnl": 15.52,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 14.4,
+    "pnl": 15.52,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1061375",
+   "title": "What will be said during Episode 38 of Big Brother?",
+   "fam": "other",
+   "list_t": 1790032002.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790136000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 28.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1061378",
+   "title": "What will be said during Episode 39 of Big Brother?",
+   "fam": "other",
+   "list_t": 1790032045.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790222400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 52.9,
+   "ungated": {
+    "cost": 4.2,
+    "pnl": -4.24,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 4.2,
+    "pnl": -4.24,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1061384",
+   "title": "What will be said during Episode 40 of Big Brother?",
+   "fam": "other",
+   "list_t": 1790032052.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790308800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 76.9,
+   "ungated": {
+    "cost": 1.0,
+    "pnl": -1.01,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 1.0,
+    "pnl": -1.01,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1061396",
+   "title": "What will be said during Episode 41 of Big Brother?",
+   "fam": "other",
+   "list_t": 1790032380.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790481600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 124.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1064284",
+   "title": "What will Trump say during his United Nations meetings?",
+   "fam": "trump-event",
+   "list_t": 1790087912.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790049600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": -10.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1066509",
+   "title": "What will Trump say during his remarks at Xi Jinping\u2019s state arrival?",
+   "fam": "trump-event",
+   "list_t": 1790118544.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790258400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 38.8,
+   "ungated": {
+    "cost": 2.1,
+    "pnl": -2.12,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 2.1,
+    "pnl": -2.12,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1066510",
+   "title": "What will the announcers say during the Falcons vs Packers game?",
+   "fam": "sports-announcers",
+   "list_t": 1790118658.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790295300.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 49.1,
+   "ungated": {
+    "cost": 5.67,
+    "pnl": -5.71,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 5.67,
+    "pnl": -5.71,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1071369",
+   "title": "What will be said on the first Joe Rogan Experience episode of the week? (September 28)",
+   "fam": "other",
+   "list_t": 1790201275.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790568000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 101.9,
+   "ungated": {
+    "cost": 15.0,
+    "pnl": 14.93,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 15.0,
+    "pnl": 14.93,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1074492",
+   "title": "What will Trump say during his evening remarks with Xi Jinping?",
+   "fam": "trump-event",
+   "list_t": 1790264782.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790294100.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 8.1,
+   "ungated": {
+    "cost": 3.45,
+    "pnl": -3.46,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 3.45,
+    "pnl": -3.46,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1080501",
+   "title": "What will be said on the next Lemonade Stand Podcast? (September 30)",
+   "fam": "other",
+   "list_t": 1790350194.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793505540.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 876.5,
+   "ungated": {
+    "cost": 15.0,
+    "pnl": -15.07,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 15.0,
+    "pnl": -15.07,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1081812",
+   "title": "What will be said during the second episode of South Park: Season 29?",
+   "fam": "other",
+   "list_t": 1790365835.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790740800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 104.2,
+   "ungated": {
+    "cost": 22.8,
+    "pnl": -22.94,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 22.8,
+    "pnl": -22.94,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1081821",
+   "title": "What will the NYT front-page headlines say this week? (September 28 - October 4)",
+   "fam": "other",
+   "list_t": 1790365835.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791086400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 200.2,
+   "ungated": {
+    "cost": 2.5,
+    "pnl": -2.51,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 2.5,
+    "pnl": -2.51,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1081822",
+   "title": "What will Elon post this week? (September 28 - October 4)",
+   "fam": "other",
+   "list_t": 1790365835.0,
+   "sched": {
+    "kind": "period",
+    "start": 1790568000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 56.2,
+   "ungated": {
+    "cost": 2.5,
+    "pnl": 2.49,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 2.5,
+    "pnl": 2.49,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1082060",
+   "title": "What will Trump post this week? (September 28 - October 4)",
+   "fam": "trump-weekly",
+   "list_t": 1790368200.0,
+   "sched": {
+    "kind": "period",
+    "start": 1790568000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 55.5,
+   "ungated": {
+    "cost": 15.0,
+    "pnl": 14.93,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 15.0,
+    "pnl": 14.93,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1082063",
+   "title": "What will Trump say this week? (September 28 - October 4)",
+   "fam": "trump-weekly",
+   "list_t": 1790368270.0,
+   "sched": {
+    "kind": "period",
+    "start": 1790568000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 55.5,
+   "ungated": {
+    "cost": 15.0,
+    "pnl": 14.93,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 15.0,
+    "pnl": 14.93,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1083513",
+   "title": "What will the announcers say during the Ravens vs Cowboys game?",
+   "fam": "sports-announcers",
+   "list_t": 1790392792.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790540700.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 41.1,
+   "ungated": {
+    "cost": 14.0,
+    "pnl": 5.96,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 14.0,
+    "pnl": 5.96,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1083514",
+   "title": "What will the announcers say during the Rams vs Broncos game?",
+   "fam": "sports-announcers",
+   "list_t": 1790392835.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790554800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 45.0,
+   "ungated": {
+    "cost": 10.0,
+    "pnl": 9.95,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 10.0,
+    "pnl": 9.95,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1098221",
+   "title": "What will Trump say during his announcement?",
+   "fam": "trump-event",
+   "list_t": 1790606264.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790618400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 3.4,
+   "ungated": {
+    "cost": 16.43,
+    "pnl": 38.22,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 16.43,
+    "pnl": 38.22,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1098879",
+   "title": "What will Carnival say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1790616638.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790690400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 20.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1098904",
+   "title": "What will Micron say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1790616766.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790805600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 52.5,
+   "ungated": {
+    "cost": 15.0,
+    "pnl": -15.08,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 15.0,
+    "pnl": -15.08,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1100181",
+   "title": "What will Trump say during his remarks at the Andrew W. Mellon Auditorium?",
+   "fam": "trump-event",
+   "list_t": 1790633026.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790686800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 14.9,
+   "ungated": {
+    "cost": 2.2,
+    "pnl": -2.22,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 2.2,
+    "pnl": -2.22,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "1100780",
+   "title": "What will Nike say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1790641503.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790888400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 68.6,
+   "ungated": {
+    "cost": 20.0,
+    "pnl": 19.9,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 20.0,
+    "pnl": 19.9,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1100782",
+   "title": "What will MrBeast say during his next YouTube video?",
+   "fam": "other",
+   "list_t": 1790641642.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793505540.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 795.5,
+   "ungated": {
+    "cost": 6.34,
+    "pnl": 2.1,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 6.34,
+    "pnl": 2.1,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1100793",
+   "title": "What will be said on the next All-In Podcast? (October 2)",
+   "fam": "other",
+   "list_t": 1790641723.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793505540.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 795.5,
+   "ungated": {
+    "cost": 10.0,
+    "pnl": -10.05,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 10.0,
+    "pnl": -10.05,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1100808",
+   "title": "What will Trump say in October?",
+   "fam": "trump-event",
+   "list_t": 1790642108.0,
+   "sched": {
+    "kind": "period",
+    "start": 1790827200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 51.4,
+   "ungated": {
+    "cost": 15.0,
+    "pnl": 14.93,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 15.0,
+    "pnl": 14.93,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1100809",
+   "title": "What companies will Trump mention in October?",
+   "fam": "trump-event",
+   "list_t": 1790642172.0,
+   "sched": {
+    "kind": "period",
+    "start": 1790827200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 51.4,
+   "ungated": {
+    "cost": 7.8,
+    "pnl": 22.14,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 7.8,
+    "pnl": 22.14,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1105891",
+   "title": "What foods will Trump mention in October?",
+   "fam": "trump-event",
+   "list_t": 1790725500.0,
+   "sched": {
+    "kind": "period",
+    "start": 1790827200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 28.2,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1105929",
+   "title": "What will Trump say during his remarks at Peterbilt Motors Company?",
+   "fam": "trump-event",
+   "list_t": 1790726086.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790884800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 44.1,
+   "ungated": {
+    "cost": 10.2,
+    "pnl": 9.75,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 10.2,
+    "pnl": 9.75,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1105930",
+   "title": "What will Trump say during his rally in Oklahoma?",
+   "fam": "trump-event",
+   "list_t": 1790726164.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790895600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 47.1,
+   "ungated": {
+    "cost": 10.19,
+    "pnl": 9.74,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 10.19,
+    "pnl": 9.74,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1105932",
+   "title": "What will the announcers say during the Steelers vs Browns game?",
+   "fam": "sports-announcers",
+   "list_t": 1790726196.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790900100.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 48.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1108908",
+   "title": "What will Trump say during Hispanic Heritage Month Celebration?",
+   "fam": "trump-event",
+   "list_t": 1790779884.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790787600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 2.1,
+   "ungated": {
+    "cost": 20.59,
+    "pnl": -20.76,
+    "n_fills": 3
+   },
+   "gated": {
+    "cost": 20.59,
+    "pnl": -20.76,
+    "n_fills": 3
+   }
+  },
+  {
+   "id": "1114098",
+   "title": "What will Trump say during his Midterm Rally in Alabama?",
+   "fam": "trump-event",
+   "list_t": 1790865931.0,
+   "sched": {
+    "kind": "event",
+    "start": 1790982000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 32.2,
+   "ungated": {
+    "cost": 12.42,
+    "pnl": 10.52,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 12.42,
+    "pnl": 10.52,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1116395",
+   "title": "What will be said on the first Joe Rogan Experience episode of the week? (October 5)",
+   "fam": "other",
+   "list_t": 1790895826.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791172800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 76.9,
+   "ungated": {
+    "cost": 15.5,
+    "pnl": 9.44,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 15.5,
+    "pnl": 9.44,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1119919",
+   "title": "What will Trump say during his Midterm Rally in Ohio?",
+   "fam": "trump-event",
+   "list_t": 1790960856.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791068400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 29.9,
+   "ungated": {
+    "cost": 10.0,
+    "pnl": -10.05,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 10.0,
+    "pnl": -10.05,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1121399",
+   "title": "What will Elon post this week? (October 5 - October 11)",
+   "fam": "other",
+   "list_t": 1790979706.0,
+   "sched": {
+    "kind": "period",
+    "start": 1791172800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 53.6,
+   "ungated": {
+    "cost": 15.0,
+    "pnl": 14.93,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 15.0,
+    "pnl": 14.93,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1121417",
+   "title": "What will the NYT front-page headlines say this week? (October 5 - October 11)",
+   "fam": "other",
+   "list_t": 1790979788.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791691200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 197.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1121420",
+   "title": "What will Trump say this week? (October 5 - October 11)",
+   "fam": "trump-weekly",
+   "list_t": 1790980023.0,
+   "sched": {
+    "kind": "period",
+    "start": 1791172800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 53.5,
+   "ungated": {
+    "cost": 15.0,
+    "pnl": 14.93,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 15.0,
+    "pnl": 14.93,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1121429",
+   "title": "What will Trump post this week? (October 5 - October 11)",
+   "fam": "trump-weekly",
+   "list_t": 1790980126.0,
+   "sched": {
+    "kind": "period",
+    "start": 1791172800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 53.5,
+   "ungated": {
+    "cost": 15.0,
+    "pnl": 14.93,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 15.0,
+    "pnl": 14.93,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1121465",
+   "title": "What will the announcers say during the Chiefs vs Raiders game?",
+   "fam": "sports-announcers",
+   "list_t": 1790980912.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791145500.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 45.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1121474",
+   "title": "What will the announcers say during the Lions vs Panthers game?",
+   "fam": "sports-announcers",
+   "list_t": 1790981000.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791159600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 49.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1121492",
+   "title": "What will Constellation Brands say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1790981472.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791374400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 109.1,
+   "ungated": {
+    "cost": 17.6,
+    "pnl": 17.31,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 17.6,
+    "pnl": 17.31,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "1121494",
+   "title": "What will Levi Strauss & Co. say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1790981501.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791406800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 118.1,
+   "ungated": {
+    "cost": 5.77,
+    "pnl": 5.74,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 5.77,
+    "pnl": 5.74,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1131722",
+   "title": "What will Trump say during his Midterm Rally in Nebraska?",
+   "fam": "trump-event",
+   "list_t": 1791131191.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791241200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 30.6,
+   "ungated": {
+    "cost": 2.8,
+    "pnl": -2.82,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 2.8,
+    "pnl": -2.82,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1138117",
+   "title": "What will the announcers say during the Falcons vs Saints game?",
+   "fam": "sports-announcers",
+   "list_t": 1791220080.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791245700.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 7.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1139478",
+   "title": "What will Mamdani say during next live announcement?",
+   "fam": "other",
+   "list_t": 1791235784.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793505540.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 630.5,
+   "ungated": {
+    "cost": 12.0,
+    "pnl": -12.06,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 12.0,
+    "pnl": -12.06,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "1139524",
+   "title": "What will be said on the next All-In Podcast? (October 9)",
+   "fam": "other",
+   "list_t": 1791236771.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793505540.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 630.2,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1139527",
+   "title": "What will the announcers say during the Buccaneers vs Cowboys game?",
+   "fam": "sports-announcers",
+   "list_t": 1791236828.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791504900.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 74.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1139537",
+   "title": "What will Trump say during his remarks at Anduril Industries?",
+   "fam": "trump-event",
+   "list_t": 1791237066.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791316800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 22.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1139565",
+   "title": "What will Trump say during his Midterm Rally in Texas?",
+   "fam": "trump-event",
+   "list_t": 1791237192.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791414000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 49.1,
+   "ungated": {
+    "cost": 25.0,
+    "pnl": 24.88,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 25.0,
+    "pnl": 24.88,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1139566",
+   "title": "What will be said on the next Lemonade Stand Podcast? (October 7)",
+   "fam": "other",
+   "list_t": 1791237228.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793505540.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 630.1,
+   "ungated": {
+    "cost": 25.0,
+    "pnl": 24.88,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 25.0,
+    "pnl": 24.88,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1139569",
+   "title": "What will PepsiCo say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1791237407.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791461700.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 62.3,
+   "ungated": {
+    "cost": 13.25,
+    "pnl": 11.69,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 13.25,
+    "pnl": 11.69,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1139570",
+   "title": "What will Delta Air Lines say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1791237432.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791554400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 88.0,
+   "ungated": {
+    "cost": 12.5,
+    "pnl": 12.44,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 12.5,
+    "pnl": 12.44,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1145588",
+   "title": "What will be said on the next Lemonade Stand Podcast? (October 14)",
+   "fam": "other",
+   "list_t": 1791331259.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791345600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 4.0,
+   "ungated": {
+    "cost": 25.0,
+    "pnl": 24.88,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 25.0,
+    "pnl": 24.88,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1145592",
+   "title": "What will MrBeast say during his next gaming YouTube video?",
+   "fam": "other",
+   "list_t": 1791331276.0,
+   "sched": {
+    "kind": "event",
+    "start": 1796101140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 1325.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1151142",
+   "title": "What will Mamdani say during next live announcement?",
+   "fam": "other",
+   "list_t": 1791419012.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793505540.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 579.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1151163",
+   "title": "What will Andy Burnham say at the next Prime Minister's Questions event?",
+   "fam": "other",
+   "list_t": 1791419378.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793246340.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 507.5,
+   "ungated": {
+    "cost": 5.88,
+    "pnl": 5.85,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 5.88,
+    "pnl": 5.85,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1151166",
+   "title": "What will Trump say during his Midterm Rally in New York?",
+   "fam": "trump-event",
+   "list_t": 1791419442.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791586800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 46.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1151169",
+   "title": "What will JD Vance say during his Midterm Rally in Ohio?",
+   "fam": "other",
+   "list_t": 1791419504.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791562500.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 39.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1153956",
+   "title": "What will Trump say during his Science Summit remarks?",
+   "fam": "trump-event",
+   "list_t": 1791469724.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791480600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 3.0,
+   "ungated": {
+    "cost": 5.8,
+    "pnl": -5.84,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 5.8,
+    "pnl": -5.84,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1156111",
+   "title": "What will Domino's say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1791497444.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791894600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 110.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1156112",
+   "title": "What will JPMorgan say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1791497465.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791894600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 110.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1156114",
+   "title": "What will BlackRock say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1791497514.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791977400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 133.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1156115",
+   "title": "What will be said during the third episode of South Park: Season 29?",
+   "fam": "other",
+   "list_t": 1791497560.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791950400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 125.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1156124",
+   "title": "What will Trump say during his Midterm Rally in Ohio?",
+   "fam": "trump-event",
+   "list_t": 1791497622.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791842400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 95.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1160355",
+   "title": "What will Trump say during his Midterm Rally in Tennessee?",
+   "fam": "trump-event",
+   "list_t": 1791568782.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791660600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 25.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1167960",
+   "title": "What will the announcers say during the 49ers vs Seahawks game?",
+   "fam": "sports-announcers",
+   "list_t": 1791681258.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791750300.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 19.2,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1167961",
+   "title": "What will the announcers say during the Ravens vs Falcons game?",
+   "fam": "sports-announcers",
+   "list_t": 1791681328.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791764400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 23.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1174237",
+   "title": "What will be said on the first Joe Rogan Experience episode of the week? (October 12)",
+   "fam": "other",
+   "list_t": 1791764452.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791777600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 3.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1174239",
+   "title": "What will Trump say this week? (October 12 - October 18)",
+   "fam": "trump-weekly",
+   "list_t": 1791764472.0,
+   "sched": {
+    "kind": "period",
+    "start": 1791777600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 3.6,
+   "ungated": {
+    "cost": 25.0,
+    "pnl": 24.88,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 25.0,
+    "pnl": 24.88,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1174240",
+   "title": "What will Trump post this week? (October 12 - October 18)",
+   "fam": "trump-weekly",
+   "list_t": 1791764486.0,
+   "sched": {
+    "kind": "period",
+    "start": 1791777600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 3.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1174241",
+   "title": "What will the NYT front-page headlines say this week? (October 12 - October 18)",
+   "fam": "other",
+   "list_t": 1791764505.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792296000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 147.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1174242",
+   "title": "What will Elon post this week? (October 12 - October 18)",
+   "fam": "other",
+   "list_t": 1791764516.0,
+   "sched": {
+    "kind": "period",
+    "start": 1791777600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 3.6,
+   "ungated": {
+    "cost": 12.5,
+    "pnl": -12.56,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 12.5,
+    "pnl": -12.56,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1174250",
+   "title": "What will Mamdani say during next live announcement?",
+   "fam": "other",
+   "list_t": 1791764574.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793505540.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 483.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1178076",
+   "title": "What will Trump say during his Midterm Rally in Alaska?",
+   "fam": "trump-event",
+   "list_t": 1791825177.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791934200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 30.3,
+   "ungated": {
+    "cost": 55.0,
+    "pnl": 44.75,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 55.0,
+    "pnl": 44.75,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1178124",
+   "title": "What will Katie Zacharia say during the next White House press briefing?",
+   "fam": "other",
+   "list_t": 1791826004.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793505540.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 466.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1179665",
+   "title": "What will Bank of America say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1791842050.0,
+   "sched": {
+    "kind": "event",
+    "start": 1791981000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 38.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1185416",
+   "title": "What will MrBeast say during his next YouTube video?",
+   "fam": "other",
+   "list_t": 1791933070.0,
+   "sched": {
+    "kind": "event",
+    "start": 1796101140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 1157.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1185436",
+   "title": "What will General Motors say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1791933596.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792499400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 157.2,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1185438",
+   "title": "What will TSMC say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1791933637.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792044000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 30.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1185440",
+   "title": "What will be said on the next All-In Podcast? (October 16)",
+   "fam": "other",
+   "list_t": 1791933759.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792209540.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 76.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1185505",
+   "title": "What will Trump say during his Midterm Rally in Arizona?",
+   "fam": "trump-event",
+   "list_t": 1791935016.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792007100.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 20.0,
+   "ungated": {
+    "cost": 1.4,
+    "pnl": 3.59,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 1.4,
+    "pnl": 3.59,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1185506",
+   "title": "What will Trump say during his Midterm Rally in Montana?",
+   "fam": "trump-event",
+   "list_t": 1791935068.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792023300.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 24.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1191015",
+   "title": "What will the announcers say during the Seahawks vs Broncos game?",
+   "fam": "sports-announcers",
+   "list_t": 1792018107.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792109700.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 25.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1191094",
+   "title": "What will the announcers say during the Cowboys vs Packers game?",
+   "fam": "sports-announcers",
+   "list_t": 1792018968.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792369200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 97.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1191095",
+   "title": "What will be said on the first Joe Rogan Experience episode of the week? (October 19)",
+   "fam": "other",
+   "list_t": 1792018992.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792382400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 100.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1191104",
+   "title": "What will Trump say during his Midterm Rally in Georgia?",
+   "fam": "trump-event",
+   "list_t": 1792019072.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792177200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 43.9,
+   "ungated": {
+    "cost": 4.56,
+    "pnl": 4.92,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 4.56,
+    "pnl": 4.92,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1191141",
+   "title": "What will Kevin Warsh say during October Press Conference?",
+   "fam": "other",
+   "list_t": 1792019842.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793212200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 331.2,
+   "ungated": {
+    "cost": 10.66,
+    "pnl": -10.66,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 10.66,
+    "pnl": -10.66,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1196991",
+   "title": "What will Andy Burnham say at the next Prime Minister's Questions event?",
+   "fam": "other",
+   "list_t": 1792105879.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793505540.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 388.8,
+   "ungated": {
+    "cost": 25.0,
+    "pnl": 25.0,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 25.0,
+    "pnl": 25.0,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "1197002",
+   "title": "What will Trump say during his Midterm Rally in Kentucky?",
+   "fam": "trump-event",
+   "list_t": 1792106306.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792260000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 42.7,
+   "ungated": {
+    "cost": 14.28,
+    "pnl": 27.63,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 14.28,
+    "pnl": 27.63,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1207590",
+   "title": "What will Tesla say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1792271240.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792618200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 96.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1207591",
+   "title": "What will Meta say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1792271272.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792614600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 95.4,
+   "ungated": {
+    "cost": 25.0,
+    "pnl": 25.0,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 25.0,
+    "pnl": 25.0,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "1207592",
+   "title": "What will Netflix say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1792271285.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792529100.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 71.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1207609",
+   "title": "What will Elon post this week? (October 19 - October 25)",
+   "fam": "other",
+   "list_t": 1792271340.0,
+   "sched": {
+    "kind": "period",
+    "start": 1792382400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 30.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1207610",
+   "title": "What will Trump post this week? (October 19 - October 25)",
+   "fam": "trump-weekly",
+   "list_t": 1792271378.0,
+   "sched": {
+    "kind": "period",
+    "start": 1792382400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 30.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1207611",
+   "title": "What will Trump say this week? (October 19 - October 25)",
+   "fam": "trump-weekly",
+   "list_t": 1792271410.0,
+   "sched": {
+    "kind": "period",
+    "start": 1792382400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 30.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1207612",
+   "title": "What will be said on the next Lemonade Stand Podcast? (October 21)",
+   "fam": "other",
+   "list_t": 1792271425.0,
+   "sched": {
+    "kind": "event",
+    "start": 1796101140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 1063.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1212334",
+   "title": "What will Trump say during his Midterm Rally in Kansas?",
+   "fam": "trump-event",
+   "list_t": 1792338108.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792447200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 30.3,
+   "ungated": {
+    "cost": 1.55,
+    "pnl": 3.44,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 1.55,
+    "pnl": 3.44,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1220583",
+   "title": "What will Trump say during his Midterm Rally in North Carolina?",
+   "fam": "trump-event",
+   "list_t": 1792452072.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792537200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 23.6,
+   "ungated": {
+    "cost": 6.52,
+    "pnl": 25.48,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 6.52,
+    "pnl": 25.48,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "1220601",
+   "title": "What will Mamdani say during next live announcement?",
+   "fam": "other",
+   "list_t": 1792452361.0,
+   "sched": {
+    "kind": "event",
+    "start": 1796101140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 1013.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1220602",
+   "title": "What will Procter & Gamble say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1792452402.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792672200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 61.1,
+   "ungated": {
+    "cost": 25.0,
+    "pnl": 25.0,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 25.0,
+    "pnl": 25.0,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "1220613",
+   "title": "What will MrBeast say during his next gaming YouTube video?",
+   "fam": "other",
+   "list_t": 1792452553.0,
+   "sched": {
+    "kind": "event",
+    "start": 1796101140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 1013.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1224663",
+   "title": "What will Trump say during his Midterm Rally in South Carolina?",
+   "fam": "trump-event",
+   "list_t": 1792516498.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792623600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 29.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1230285",
+   "title": "What will Trump say during his roundtable?",
+   "fam": "trump-event",
+   "list_t": 1792598879.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792607400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 2.4,
+   "ungated": {
+    "cost": 5.5,
+    "pnl": 16.5,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 5.5,
+    "pnl": 16.5,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "1231237",
+   "title": "What will be said during the Michigan U.S. Senate debate?",
+   "fam": "other",
+   "list_t": 1792609532.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792623600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 3.9,
+   "ungated": {
+    "cost": 1.56,
+    "pnl": 1.56,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 1.56,
+    "pnl": 1.56,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1232463",
+   "title": "What will Trump say during his Midterm Rally in Iowa?",
+   "fam": "trump-event",
+   "list_t": 1792627270.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792710000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 23.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1232464",
+   "title": "What will Andy Burnham say at the next Prime Minister's Questions event?",
+   "fam": "other",
+   "list_t": 1792627274.0,
+   "sched": {
+    "kind": "event",
+    "start": 1795237140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 725.0,
+   "ungated": {
+    "cost": 5.93,
+    "pnl": -5.93,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 5.93,
+    "pnl": -5.93,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1232466",
+   "title": "What will be said on the first Joe Rogan Experience episode of the week? (October 26)",
+   "fam": "other",
+   "list_t": 1792627286.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792987200.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 100.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1235511",
+   "title": "What will Trump say during his Midterm Rally in Florida?",
+   "fam": "trump-event",
+   "list_t": 1792680520.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792778400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 27.2,
+   "ungated": {
+    "cost": 11.0,
+    "pnl": -11.0,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 11.0,
+    "pnl": -11.0,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1240998",
+   "title": "What will Trump say during his Midterm Rally in Georgia?",
+   "fam": "trump-event",
+   "list_t": 1792768629.0,
+   "sched": {
+    "kind": "event",
+    "start": 1792882800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 31.7,
+   "ungated": {
+    "cost": 3.0,
+    "pnl": 9.0,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 3.0,
+    "pnl": 9.0,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1241008",
+   "title": "What will Mamdani say during next live announcement?",
+   "fam": "other",
+   "list_t": 1792768954.0,
+   "sched": {
+    "kind": "event",
+    "start": 1796101140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 925.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1242628",
+   "title": "What will Trump say this week? (October 26 - November 1)",
+   "fam": "trump-weekly",
+   "list_t": 1792789478.0,
+   "sched": {
+    "kind": "period",
+    "start": 1792987200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 54.9,
+   "ungated": {
+    "cost": 25.0,
+    "pnl": 25.0,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 25.0,
+    "pnl": 25.0,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1242632",
+   "title": "What will Trump post this week? (October 26 - November 1)",
+   "fam": "trump-weekly",
+   "list_t": 1792789502.0,
+   "sched": {
+    "kind": "period",
+    "start": 1792987200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 54.9,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1242659",
+   "title": "What will be said on the next Lemonade Stand Podcast? (October 28)",
+   "fam": "other",
+   "list_t": 1792789782.0,
+   "sched": {
+    "kind": "event",
+    "start": 1796101140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 919.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1242673",
+   "title": "What will Verizon say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1792790090.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793017800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 63.3,
+   "ungated": {
+    "cost": 14.88,
+    "pnl": 14.88,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 14.88,
+    "pnl": 14.88,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "1242674",
+   "title": "What will Coca-Cola say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1792790103.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793104200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 87.2,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1242675",
+   "title": "What will Robinhood say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1792790184.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793134800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 95.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1242924",
+   "title": "What will Trump say during his Midterm Rally in Michigan?",
+   "fam": "trump-event",
+   "list_t": 1792793776.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793041200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 68.7,
+   "ungated": {
+    "cost": 25.0,
+    "pnl": 25.0,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 25.0,
+    "pnl": 25.0,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1259575",
+   "title": "What will Trump say during his Midterm Rally in Mississippi?",
+   "fam": "trump-event",
+   "list_t": 1793026920.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793055600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 8.0,
+   "ungated": {
+    "cost": 9.86,
+    "pnl": 19.14,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 9.86,
+    "pnl": 19.14,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1259587",
+   "title": "What will Google say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1793027164.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793219400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 53.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1262367",
+   "title": "What will Trump say during his Midterm Rally in Corpus Christi, Texas?",
+   "fam": "trump-event",
+   "list_t": 1793054862.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793127600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 20.2,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1262376",
+   "title": "What will Trump say during his Midterm Rally in Lubbock, Texas?",
+   "fam": "trump-event",
+   "list_t": 1793054926.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793142000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 24.2,
+   "ungated": {
+    "cost": 5.1,
+    "pnl": 11.9,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 5.1,
+    "pnl": 11.9,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1262377",
+   "title": "What will Microsoft say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1793055024.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793223000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 46.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1266382",
+   "title": "What will Trump say during his Midterm Rally in Ohio?",
+   "fam": "trump-event",
+   "list_t": 1793111692.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793228400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 32.4,
+   "ungated": {
+    "cost": 6.6,
+    "pnl": -6.6,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 6.6,
+    "pnl": -6.6,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1268798",
+   "title": "What will Trump say during his Midterm Rally in South Carolina?",
+   "fam": "trump-event",
+   "list_t": 1793142042.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793291400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 41.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1272451",
+   "title": "What will Amazon say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1793202299.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793307600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 29.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1274159",
+   "title": "What will Andy Burnham say at the next Prime Minister's Questions event?",
+   "fam": "other",
+   "list_t": 1793224018.0,
+   "sched": {
+    "kind": "event",
+    "start": 1796101140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 799.2,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1274319",
+   "title": "What will Trump say during his Midterm rally in Florida?",
+   "fam": "trump-event",
+   "list_t": 1793226372.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793401200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 48.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1274341",
+   "title": "What will Trump say in November?",
+   "fam": "trump-event",
+   "list_t": 1793226742.0,
+   "sched": {
+    "kind": "period",
+    "start": 1793505600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 77.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1279826",
+   "title": "What will be said on the first Joe Rogan Experience episode of the week? (November 2)",
+   "fam": "other",
+   "list_t": 1793307742.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793595600.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 80.0,
+   "ungated": {
+    "cost": 2.95,
+    "pnl": 2.04,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 2.95,
+    "pnl": 2.04,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1279912",
+   "title": "What will be said on the next Lemonade Stand Podcast? (November 4)",
+   "fam": "other",
+   "list_t": 1793309312.0,
+   "sched": {
+    "kind": "event",
+    "start": 1796101140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 775.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1289330",
+   "title": "What will Trump say during his Midterm rally in Kansas?",
+   "fam": "trump-event",
+   "list_t": 1793464180.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793581200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 32.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1289331",
+   "title": "What will Trump say during his Midterm rally in Iowa?",
+   "fam": "trump-event",
+   "list_t": 1793464220.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793566800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 28.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1296948",
+   "title": "What will AMD say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1793564686.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793743200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 49.6,
+   "ungated": {
+    "cost": 5.14,
+    "pnl": -5.19,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 5.14,
+    "pnl": -5.19,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1296950",
+   "title": "What will Apple say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1793564768.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793656800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 25.6,
+   "ungated": {
+    "cost": 6.01,
+    "pnl": -6.06,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 6.01,
+    "pnl": -6.06,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1296951",
+   "title": "What will Trump say this week? (November 2 - November 8)",
+   "fam": "trump-weekly",
+   "list_t": 1793564792.0,
+   "sched": {
+    "kind": "period",
+    "start": 1793595600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 8.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1303058",
+   "title": "What will Uber say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1793649559.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793797200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 41.0,
+   "ungated": {
+    "cost": 2.25,
+    "pnl": 2.74,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 2.25,
+    "pnl": 2.74,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1311681",
+   "title": "What will Trump say on November 4?",
+   "fam": "trump-event",
+   "list_t": 1793764400.0,
+   "sched": {
+    "kind": "period",
+    "start": 1793768400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 1.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1314388",
+   "title": "What will Airbnb say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1793806690.0,
+   "sched": {
+    "kind": "event",
+    "start": 1793916000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 30.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1317398",
+   "title": "What will Trump say at Cape Canaveral?",
+   "fam": "trump-event",
+   "list_t": 1793844381.0,
+   "sched": {
+    "kind": "event",
+    "start": 1794004200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 44.4,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1327797",
+   "title": "What will Constellation Energy say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1794004170.0,
+   "sched": {
+    "kind": "event",
+    "start": 1794232800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 63.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1327798",
+   "title": "What will CoreWeave say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1794004174.0,
+   "sched": {
+    "kind": "event",
+    "start": 1794348000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 95.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1327799",
+   "title": "What will Applied Materials say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1794004176.0,
+   "sched": {
+    "kind": "event",
+    "start": 1794519000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 143.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1327800",
+   "title": "What will Cisco say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1794004182.0,
+   "sched": {
+    "kind": "event",
+    "start": 1794519000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 143.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1327867",
+   "title": "What will be said on the first Joe Rogan Experience episode of the week? (November 9)",
+   "fam": "other",
+   "list_t": 1794005054.0,
+   "sched": {
+    "kind": "event",
+    "start": 1794200400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 54.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1328445",
+   "title": "What will the NYT front-page headlines say on Sunday? (November 15)",
+   "fam": "other",
+   "list_t": 1794011344.0,
+   "sched": {
+    "kind": "event",
+    "start": 1794718800.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 196.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1336519",
+   "title": "What will Trump say during \"60 Minutes\" extended interview?",
+   "fam": "trump-event",
+   "list_t": 1794097833.0,
+   "sched": {
+    "kind": "event",
+    "start": 1794114000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 4.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1349744",
+   "title": "What will Trump say this week? (November 9 - November 15)",
+   "fam": "trump-weekly",
+   "list_t": 1794238004.0,
+   "sched": {
+    "kind": "event",
+    "start": 1794805140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 157.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1364633",
+   "title": "What will Trump say during his Veterans Day remarks at Arlington?",
+   "fam": "trump-event",
+   "list_t": 1794409566.0,
+   "sched": {
+    "kind": "event",
+    "start": 1794414600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 1.4,
+   "ungated": {
+    "cost": 1.0,
+    "pnl": -1.01,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 1.0,
+    "pnl": -1.01,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1367682",
+   "title": "What will Caedrel say during his Worlds 2026 Final stream?",
+   "fam": "other",
+   "list_t": 1794441650.0,
+   "sched": {
+    "kind": "event",
+    "start": 1794682800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 67.0,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1372564",
+   "title": "What will Andy Burnham say at the next Prime Minister's Questions event?",
+   "fam": "other",
+   "list_t": 1794500602.0,
+   "sched": {
+    "kind": "event",
+    "start": 1798779540.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 1188.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1375377",
+   "title": "What will MrBeast say during his next YouTube video?",
+   "fam": "other",
+   "list_t": 1794525742.0,
+   "sched": {
+    "kind": "event",
+    "start": 1796101140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 437.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1375828",
+   "title": "What will NVIDIA say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1794530606.0,
+   "sched": {
+    "kind": "event",
+    "start": 1794952800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 117.3,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1375849",
+   "title": "What will Disney say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1794530905.0,
+   "sched": {
+    "kind": "event",
+    "start": 1794922200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 108.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1375856",
+   "title": "What will Target say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1794531110.0,
+   "sched": {
+    "kind": "event",
+    "start": 1795006800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 132.1,
+   "ungated": {
+    "cost": 9.5,
+    "pnl": -9.58,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 9.5,
+    "pnl": -9.58,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1375881",
+   "title": "What will Palo Alto Networks say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1794531328.0,
+   "sched": {
+    "kind": "event",
+    "start": 1795037400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 140.6,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1375888",
+   "title": "What will Walmart say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1794531400.0,
+   "sched": {
+    "kind": "event",
+    "start": 1795093200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 156.1,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1405659",
+   "title": "What will Trump say in the Philippines?",
+   "fam": "trump-event",
+   "list_t": 1794874212.0,
+   "sched": {
+    "kind": "event",
+    "start": 1796101140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 340.8,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1405699",
+   "title": "What will Trump say during his trilateral meeting with Xi and Putin?",
+   "fam": "trump-event",
+   "list_t": 1794874705.0,
+   "sched": {
+    "kind": "event",
+    "start": 1795064400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 52.7,
+   "ungated": {
+    "cost": 14.04,
+    "pnl": -14.14,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 14.04,
+    "pnl": -14.14,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1410740",
+   "title": "What will Trump say in China (APEC)?",
+   "fam": "trump-event",
+   "list_t": 1794935717.0,
+   "sched": {
+    "kind": "event",
+    "start": 1796101140.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 323.7,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1426382",
+   "title": "What will Trump say during his November 20 news conference?",
+   "fam": "trump-event",
+   "list_t": 1795115916.0,
+   "sched": {
+    "kind": "event",
+    "start": 1795194000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 21.7,
+   "ungated": {
+    "cost": 4.5,
+    "pnl": -4.52,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 4.5,
+    "pnl": -4.52,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "1434437",
+   "title": "What will Trump or Melania say during the Thanksgiving Turkey Pardon?",
+   "fam": "trump-event",
+   "list_t": 1795219472.0,
+   "sched": {
+    "kind": "event",
+    "start": 1795546800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 90.9,
+   "ungated": {
+    "cost": 3.5,
+    "pnl": -3.52,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 3.5,
+    "pnl": -3.52,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "1437566",
+   "title": "What will Dell say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1795278049.0,
+   "sched": {
+    "kind": "event",
+    "start": 1795555800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 77.2,
+   "ungated": {
+    "cost": 15.0,
+    "pnl": 9.94,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 15.0,
+    "pnl": 9.94,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "1437568",
+   "title": "What will Deere say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1795278105.0,
+   "sched": {
+    "kind": "event",
+    "start": 1795618800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 94.6,
+   "ungated": {
+    "cost": 2.8,
+    "pnl": -2.82,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 2.8,
+    "pnl": -2.82,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1437585",
+   "title": "What will Salesforce say during their next earnings call?",
+   "fam": "earnings-call",
+   "list_t": 1795278156.0,
+   "sched": {
+    "kind": "event",
+    "start": 1796248800.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 269.6,
+   "ungated": {
+    "cost": 13.2,
+    "pnl": -13.3,
+    "n_fills": 3
+   },
+   "gated": {
+    "cost": 13.2,
+    "pnl": -13.3,
+    "n_fills": 3
+   }
+  },
+  {
+   "id": "1448597",
+   "title": "What will Trump say during his Protecting American Families remarks?",
+   "fam": "trump-event",
+   "list_t": 1795454103.0,
+   "sched": {
+    "kind": "event",
+    "start": 1795469400.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 4.2,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1450805",
+   "title": "What will Jensen Huang say during his GTC Washington, D.C. keynote?",
+   "fam": "other",
+   "list_t": 1795488997.0,
+   "sched": {
+    "kind": "event",
+    "start": 1796151600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 184.1,
+   "ungated": {
+    "cost": 25.57,
+    "pnl": 59.27,
+    "n_fills": 4
+   },
+   "gated": {
+    "cost": 25.57,
+    "pnl": 59.27,
+    "n_fills": 4
+   }
+  },
+  {
+   "id": "1464193",
+   "title": "What will the NYT front-page headlines say on Sunday? (November 29)",
+   "fam": "other",
+   "list_t": 1795709133.0,
+   "sched": {
+    "kind": "event",
+    "start": 1795928400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 60.9,
+   "ungated": {
+    "cost": 8.0,
+    "pnl": -8.07,
+    "n_fills": 3
+   },
+   "gated": {
+    "cost": 8.0,
+    "pnl": -8.07,
+    "n_fills": 3
+   }
+  },
+  {
+   "id": "1475350",
+   "title": "What will Trump say during his Reagan National Defense Forum keynote?",
+   "fam": "trump-event",
+   "list_t": 1795901379.0,
+   "sched": {
+    "kind": "event",
+    "start": 1796425200.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 145.5,
+   "ungated": null,
+   "gated": null
+  },
+  {
+   "id": "1475352",
+   "title": "What will Jensen Huang say during his Senate hearing?",
+   "fam": "other",
+   "list_t": 1795901417.0,
+   "sched": {
+    "kind": "event",
+    "start": 1796310000.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 113.5,
+   "ungated": {
+    "cost": 9.02,
+    "pnl": -9.1,
+    "n_fills": 3
+   },
+   "gated": {
+    "cost": 9.02,
+    "pnl": -9.1,
+    "n_fills": 3
+   }
+  },
+  {
+   "id": "1490275",
+   "title": "What will Trump say during the TSMC Arizona groundbreaking?",
+   "fam": "trump-event",
+   "list_t": 1796140255.0,
+   "sched": {
+    "kind": "event",
+    "start": 1796360400.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 61.2,
+   "ungated": {
+    "cost": 2.0,
+    "pnl": -2.02,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 2.0,
+    "pnl": -2.02,
+    "n_fills": 2
+   }
+  },
+  {
+   "id": "1496783",
+   "title": "What will Trump say during the National Christmas Tree Lighting?",
+   "fam": "trump-event",
+   "list_t": 1796241092.0,
+   "sched": {
+    "kind": "event",
+    "start": 1796274000.0,
+    "time_known": false
+   },
+   "hours_list_to_start": 9.1,
+   "ungated": {
+    "cost": 6.2,
+    "pnl": -6.24,
+    "n_fills": 1
+   },
+   "gated": {
+    "cost": 6.2,
+    "pnl": -6.24,
+    "n_fills": 1
+   }
+  },
+  {
+   "id": "1523784",
+   "title": "What will Kevin Warsh say during December Press Conference?",
+   "fam": "other",
+   "list_t": 1796664410.0,
+   "sched": {
+    "kind": "event",
+    "start": 1796844600.0,
+    "time_known": true
+   },
+   "hours_list_to_start": 50.1,
+   "ungated": {
+    "cost": 12.22,
+    "pnl": 28.44,
+    "n_fills": 2
+   },
+   "gated": {
+    "cost": 12.22,
+    "pnl": 28.44,
+    "n_fills": 2
+   }
+  }
+ ]
+}

@@ -1,0 +1,705 @@
+{
+ "summary": {
+  "n": 86,
+  "total": 93.7,
+  "mean": 1.09,
+  "wins": 33,
+  "ci95_mean": [
+   -1.166,
+   3.996
+  ],
+  "best": 89.9805,
+  "worst": -29.453,
+  "total_ex_best": 3.72
+ },
+ "sets": [
+  {
+   "file": "mm-20261204-fills-prev-1796414757.csv",
+   "sid": "MECE-037",
+   "day": "2026-12-04",
+   "pnl": -12.5678,
+   "cost": 197.4,
+   "legs": 39
+  },
+  {
+   "file": "mm-20261204-fills-prev-1796414757.csv",
+   "sid": "MECE-036",
+   "day": "2026-12-04",
+   "pnl": -1.7502,
+   "cost": 21.8,
+   "legs": 6
+  },
+  {
+   "file": "mm-20261204-fills-prev-1796414757.csv",
+   "sid": "MECE-006",
+   "day": "2026-12-04",
+   "pnl": -2.1172,
+   "cost": 2.4,
+   "legs": 2
+  },
+  {
+   "file": "mm-20261204-fills-prev-1796414757.csv",
+   "sid": "MECE-078",
+   "day": "2026-12-04",
+   "pnl": 0.0283,
+   "cost": 9.96,
+   "legs": 3
+  },
+  {
+   "file": "mm-20261204-fills-prev-1796414757.csv",
+   "sid": "MECE-026",
+   "day": "2026-12-04",
+   "pnl": -0.2177,
+   "cost": 157.93,
+   "legs": 19
+  },
+  {
+   "file": "mm-20261204-fills-prev-1796414757.csv",
+   "sid": "MECE-069",
+   "day": "2026-12-04",
+   "pnl": -0.9176,
+   "cost": 18.56,
+   "legs": 4
+  },
+  {
+   "file": "mm-20261204-fills-prev-1796414757.csv",
+   "sid": "MECE-071",
+   "day": "2026-12-04",
+   "pnl": 1.0156,
+   "cost": 58.58,
+   "legs": 9
+  },
+  {
+   "file": "mm-20261204-fills-prev-1796414757.csv",
+   "sid": "MECE-054",
+   "day": "2026-12-04",
+   "pnl": -0.7832,
+   "cost": 8.82,
+   "legs": 4
+  },
+  {
+   "file": "mm-20261204-fills-prev-1796414757.csv",
+   "sid": "MECE-003",
+   "day": "2026-12-04",
+   "pnl": -1.6763,
+   "cost": 15.85,
+   "legs": 3
+  },
+  {
+   "file": "mm-20261204-fills-prev-1796414757.csv",
+   "sid": "MECE-002",
+   "day": "2026-12-04",
+   "pnl": -2.0406,
+   "cost": 24.65,
+   "legs": 4
+  },
+  {
+   "file": "mm-20261204-fills-prev-1796414757.csv",
+   "sid": "MECE-010",
+   "day": "2026-12-04",
+   "pnl": -1.0769,
+   "cost": 4.25,
+   "legs": 2
+  },
+  {
+   "file": "mm-20261204-fills.csv",
+   "sid": "MECE-003",
+   "day": "2026-12-04",
+   "pnl": -4.0275,
+   "cost": 116.03,
+   "legs": 20
+  },
+  {
+   "file": "mm-20261204-fills.csv",
+   "sid": "MECE-050",
+   "day": "2026-12-04",
+   "pnl": 0.818,
+   "cost": 10.78,
+   "legs": 3
+  },
+  {
+   "file": "mm-20261204-fills.csv",
+   "sid": "MECE-032",
+   "day": "2026-12-05",
+   "pnl": -0.0611,
+   "cost": 8.96,
+   "legs": 2
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796451884.csv",
+   "sid": "MECE-035",
+   "day": "2026-12-05",
+   "pnl": -7.0279,
+   "cost": 114.28,
+   "legs": 12
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796451884.csv",
+   "sid": "MECE-055",
+   "day": "2026-12-05",
+   "pnl": -0.2174,
+   "cost": 24.12,
+   "legs": 4
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796451884.csv",
+   "sid": "MECE-040",
+   "day": "2026-12-05",
+   "pnl": -0.1901,
+   "cost": 10.34,
+   "legs": 4
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796485127.csv",
+   "sid": "MECE-049",
+   "day": "2026-12-05",
+   "pnl": 3.6728,
+   "cost": 45.65,
+   "legs": 6
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796485127.csv",
+   "sid": "MECE-051",
+   "day": "2026-12-05",
+   "pnl": -0.9776,
+   "cost": 22.84,
+   "legs": 9
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796485127.csv",
+   "sid": "MECE-047",
+   "day": "2026-12-05",
+   "pnl": 0.1198,
+   "cost": 29.71,
+   "legs": 6
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796485127.csv",
+   "sid": "MECE-046",
+   "day": "2026-12-05",
+   "pnl": -0.1046,
+   "cost": 91.0,
+   "legs": 3
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796485127.csv",
+   "sid": "MECE-007",
+   "day": "2026-12-05",
+   "pnl": 1.12,
+   "cost": 357.32,
+   "legs": 12
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796485127.csv",
+   "sid": "MECE-001",
+   "day": "2026-12-05",
+   "pnl": -1.4471,
+   "cost": 54.72,
+   "legs": 9
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796485127.csv",
+   "sid": "MECE-050",
+   "day": "2026-12-05",
+   "pnl": 0.2121,
+   "cost": 9.75,
+   "legs": 3
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796485127.csv",
+   "sid": "MECE-017",
+   "day": "2026-12-05",
+   "pnl": 2.9963,
+   "cost": 199.82,
+   "legs": 3
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796485127.csv",
+   "sid": "MECE-072",
+   "day": "2026-12-05",
+   "pnl": 15.6894,
+   "cost": 20.84,
+   "legs": 3
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796485127.csv",
+   "sid": "MECE-052",
+   "day": "2026-12-05",
+   "pnl": 0.6487,
+   "cost": 199.92,
+   "legs": 3
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796485127.csv",
+   "sid": "MECE-020",
+   "day": "2026-12-05",
+   "pnl": -1.3073,
+   "cost": 13.08,
+   "legs": 4
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796485127.csv",
+   "sid": "MECE-015",
+   "day": "2026-12-05",
+   "pnl": -0.5167,
+   "cost": 8.05,
+   "legs": 4
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796485127.csv",
+   "sid": "MECE-005",
+   "day": "2026-12-05",
+   "pnl": 0.0678,
+   "cost": 218.77,
+   "legs": 6
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796485127.csv",
+   "sid": "MECE-022",
+   "day": "2026-12-05",
+   "pnl": 0.7233,
+   "cost": 50.44,
+   "legs": 3
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796493087.csv",
+   "sid": "MECE-022",
+   "day": "2026-12-05",
+   "pnl": 3.7565,
+   "cost": 55.7,
+   "legs": 5
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796493087.csv",
+   "sid": "MECE-000",
+   "day": "2026-12-05",
+   "pnl": -0.4097,
+   "cost": 31.76,
+   "legs": 10
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796493087.csv",
+   "sid": "MECE-009",
+   "day": "2026-12-05",
+   "pnl": 2.8096,
+   "cost": 40.08,
+   "legs": 6
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796499471.csv",
+   "sid": "MECE-000",
+   "day": "2026-12-05",
+   "pnl": 0.6016,
+   "cost": 44.85,
+   "legs": 6
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796505366.csv",
+   "sid": "MECE-002",
+   "day": "2026-12-05",
+   "pnl": 41.5549,
+   "cost": 118.43,
+   "legs": 8
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796505366.csv",
+   "sid": "MECE-072",
+   "day": "2026-12-05",
+   "pnl": -3.4933,
+   "cost": 20.58,
+   "legs": 2
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796505366.csv",
+   "sid": "MECE-000",
+   "day": "2026-12-05",
+   "pnl": 0.0411,
+   "cost": 11.86,
+   "legs": 3
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796505366.csv",
+   "sid": "MECE-003",
+   "day": "2026-12-05",
+   "pnl": -0.3719,
+   "cost": 2.25,
+   "legs": 2
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796505366.csv",
+   "sid": "MECE-004",
+   "day": "2026-12-05",
+   "pnl": -7.8487,
+   "cost": 62.93,
+   "legs": 8
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796513721.csv",
+   "sid": "MECE-041",
+   "day": "2026-12-05",
+   "pnl": -0.0835,
+   "cost": 94.21,
+   "legs": 11
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796559539.csv",
+   "sid": "MECE-004",
+   "day": "2026-12-06",
+   "pnl": 2.6546,
+   "cost": 389.6,
+   "legs": 23
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796559539.csv",
+   "sid": "MECE-046",
+   "day": "2026-12-06",
+   "pnl": -0.5092,
+   "cost": 45.63,
+   "legs": 7
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796559539.csv",
+   "sid": "MECE-061",
+   "day": "2026-12-06",
+   "pnl": -0.2122,
+   "cost": 18.45,
+   "legs": 7
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796559539.csv",
+   "sid": "MECE-039",
+   "day": "2026-12-06",
+   "pnl": 0.5143,
+   "cost": 11.28,
+   "legs": 3
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796559539.csv",
+   "sid": "MECE-072",
+   "day": "2026-12-06",
+   "pnl": 7.8227,
+   "cost": 140.88,
+   "legs": 12
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796559539.csv",
+   "sid": "MECE-036",
+   "day": "2026-12-06",
+   "pnl": -1.3451,
+   "cost": 19.5,
+   "legs": 8
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796559539.csv",
+   "sid": "MECE-013",
+   "day": "2026-12-06",
+   "pnl": -9.8018,
+   "cost": 1082.64,
+   "legs": 91
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796559539.csv",
+   "sid": "MECE-030",
+   "day": "2026-12-06",
+   "pnl": 0.1357,
+   "cost": 77.52,
+   "legs": 6
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796559539.csv",
+   "sid": "MECE-038",
+   "day": "2026-12-06",
+   "pnl": 0.0477,
+   "cost": 11.92,
+   "legs": 3
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796559539.csv",
+   "sid": "MECE-043",
+   "day": "2026-12-06",
+   "pnl": -0.8434,
+   "cost": 121.37,
+   "legs": 5
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796559539.csv",
+   "sid": "MECE-066",
+   "day": "2026-12-06",
+   "pnl": -0.3784,
+   "cost": 8.28,
+   "legs": 4
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796564816.csv",
+   "sid": "MECE-002",
+   "day": "2026-12-06",
+   "pnl": -0.5293,
+   "cost": 15.9,
+   "legs": 4
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796564816.csv",
+   "sid": "MECE-018",
+   "day": "2026-12-06",
+   "pnl": -1.0736,
+   "cost": 68.11,
+   "legs": 4
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796571701.csv",
+   "sid": "MECE-011",
+   "day": "2026-12-06",
+   "pnl": -5.3431,
+   "cost": 128.38,
+   "legs": 8
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796571701.csv",
+   "sid": "MECE-049",
+   "day": "2026-12-06",
+   "pnl": -7.7633,
+   "cost": 41.76,
+   "legs": 3
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796571701.csv",
+   "sid": "MECE-005",
+   "day": "2026-12-06",
+   "pnl": 31.7033,
+   "cost": 99.71,
+   "legs": 6
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796571701.csv",
+   "sid": "MECE-003",
+   "day": "2026-12-06",
+   "pnl": -4.0242,
+   "cost": 207.19,
+   "legs": 5
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796571701.csv",
+   "sid": "MECE-004",
+   "day": "2026-12-06",
+   "pnl": 0.1784,
+   "cost": 65.01,
+   "legs": 3
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796577552.csv",
+   "sid": "MECE-006",
+   "day": "2026-12-06",
+   "pnl": -0.1152,
+   "cost": 74.16,
+   "legs": 14
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796577552.csv",
+   "sid": "MECE-025",
+   "day": "2026-12-06",
+   "pnl": -0.6403,
+   "cost": 29.25,
+   "legs": 6
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796577552.csv",
+   "sid": "MECE-016",
+   "day": "2026-12-06",
+   "pnl": -1.947,
+   "cost": 10.46,
+   "legs": 5
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796577552.csv",
+   "sid": "MECE-002",
+   "day": "2026-12-06",
+   "pnl": 2.7605,
+   "cost": 78.6,
+   "legs": 5
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796577552.csv",
+   "sid": "MECE-055",
+   "day": "2026-12-06",
+   "pnl": 0.114,
+   "cost": 109.88,
+   "legs": 2
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796594832.csv",
+   "sid": "MECE-008",
+   "day": "2026-12-06",
+   "pnl": -4.3269,
+   "cost": 528.78,
+   "legs": 40
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796594832.csv",
+   "sid": "MECE-044",
+   "day": "2026-12-06",
+   "pnl": -0.1466,
+   "cost": 30.08,
+   "legs": 8
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796594832.csv",
+   "sid": "MECE-028",
+   "day": "2026-12-06",
+   "pnl": -1.5947,
+   "cost": 227.81,
+   "legs": 8
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796594832.csv",
+   "sid": "MECE-013",
+   "day": "2026-12-06",
+   "pnl": -1.1744,
+   "cost": 21.57,
+   "legs": 5
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796594832.csv",
+   "sid": "MECE-040",
+   "day": "2026-12-06",
+   "pnl": -0.0698,
+   "cost": 32.0,
+   "legs": 15
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796594832.csv",
+   "sid": "MECE-003",
+   "day": "2026-12-06",
+   "pnl": 25.6242,
+   "cost": 642.99,
+   "legs": 34
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796594832.csv",
+   "sid": "MECE-010",
+   "day": "2026-12-06",
+   "pnl": -0.4105,
+   "cost": 15.6,
+   "legs": 7
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796594832.csv",
+   "sid": "MECE-032",
+   "day": "2026-12-06",
+   "pnl": -0.8977,
+   "cost": 27.72,
+   "legs": 5
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796594832.csv",
+   "sid": "MECE-002",
+   "day": "2026-12-06",
+   "pnl": -1.9245,
+   "cost": 6.65,
+   "legs": 3
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796594832.csv",
+   "sid": "MECE-033",
+   "day": "2026-12-06",
+   "pnl": 0.0013,
+   "cost": 19.98,
+   "legs": 6
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796607288.csv",
+   "sid": "MECE-021",
+   "day": "2026-12-06",
+   "pnl": 0.2933,
+   "cost": 51.49,
+   "legs": 8
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796607288.csv",
+   "sid": "MECE-027",
+   "day": "2026-12-06",
+   "pnl": 5.1494,
+   "cost": 698.65,
+   "legs": 28
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796607288.csv",
+   "sid": "MECE-014",
+   "day": "2026-12-07",
+   "pnl": -2.4384,
+   "cost": 122.5,
+   "legs": 18
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796607288.csv",
+   "sid": "MECE-062",
+   "day": "2026-12-07",
+   "pnl": -3.5734,
+   "cost": 103.02,
+   "legs": 2
+  },
+  {
+   "file": "mm-20261205-fills-prev-1796607288.csv",
+   "sid": "MECE-049",
+   "day": "2026-12-07",
+   "pnl": -8.1283,
+   "cost": 28.34,
+   "legs": 4
+  },
+  {
+   "file": "mm-20261205-fills.csv",
+   "sid": "MECE-009",
+   "day": "2026-12-07",
+   "pnl": 89.9805,
+   "cost": 77.63,
+   "legs": 12
+  },
+  {
+   "file": "mm-20261205-fills.csv",
+   "sid": "MECE-024",
+   "day": "2026-12-07",
+   "pnl": 0.0129,
+   "cost": 59.98,
+   "legs": 15
+  },
+  {
+   "file": "mm-20261207-ni-fills.csv",
+   "sid": "MECE-000",
+   "day": "2026-12-07",
+   "pnl": 0.048,
+   "cost": 399.9,
+   "legs": 10
+  },
+  {
+   "file": "mm-20261207-ni-fills.csv",
+   "sid": "MECE-047",
+   "day": "2026-12-07",
+   "pnl": -0.2121,
+   "cost": 54.97,
+   "legs": 21
+  },
+  {
+   "file": "mm-20261209-fills-prev-1796833249.csv",
+   "sid": "MECE-000",
+   "day": "2026-12-09",
+   "pnl": -0.0899,
+   "cost": 567.33,
+   "legs": 19
+  },
+  {
+   "file": "mm-20261211-fills-prev-1796989543.csv",
+   "sid": "MECE-022",
+   "day": "2026-12-11",
+   "pnl": -9.0171,
+   "cost": 155.94,
+   "legs": 18
+  },
+  {
+   "file": "mm-20261211-fills.csv",
+   "sid": "MECE-035",
+   "day": "2026-12-11",
+   "pnl": -29.453,
+   "cost": 716.59,
+   "legs": 53
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+== ALL: 357 matches, 513550 messages (510381 with state)
+   ua_inversions 232 (matches 99) | alive_rises 3091 (matches 235; 3063 without ua inversion) | score_falls 116 | round_falls 8 | any regression in 269 matches
+   raw kills 82460 (ref by updated_at 82436), raw dup_level 313, raw not_in_ref 0
+   KEPT kills (dedup 15 s) 32834: dup 114, not_in_ref 0, after_regression 2037, late 8 => possibly false LOWER 114 / UPPER 2037
+   recv - updated_at (s): {'n': 510381, 'p50': 0.06900429725646973, 'p90': 0.10985922813415527, 'p99': 0.20937681198120117, 'min': 0.009609222412109375} | parity failures: 0
+== PAIRED (matches behind the 0.6c): 46 matches, 61423 messages (61060 with state)
+   ua_inversions 3 (matches 3) | alive_rises 223 (matches 31; 223 without ua inversion) | score_falls 5 | round_falls 0 | any regression in 33 matches
+   raw kills 9502 (ref by updated_at 9502), raw dup_level 21, raw not_in_ref 0
+   KEPT kills (dedup 15 s) 3816: dup 7, not_in_ref 0, after_regression 129, late 0 => possibly false LOWER 7 / UPPER 129
+   recv - updated_at (s): {'n': 61060, 'p50': 0.06490969657897949, 'p90': 0.1005864143371582, 'p99': 0.2178347110748291, 'min': 0.028160572052001953} | parity failures: 0
+latency (ms, relative to fastest field) by tournament, ALL matches:
+  BLAST Rivals / Playoffs (tier s): 3 matches, 0/2736 msgs carry latency; max-field p50/p90/p99 None/None/None
+  CCT Europe / Group D (tier d): 5 matches, 4072/4113 msgs carry latency; max-field p50/p90/p99 6704/7371/33862
+      bomb                     n=683 p50=0 p90=0 p99=6489 nonzero=0.013
+      buy_phase_main_weapon_value n=4036 p50=0 p90=0 p99=0 nonzero=0.007
+      loadout_value            n=3644 p50=6744 p90=7383 p99=28289 nonzero=0.953
+      player_alive             n=4058 p50=0 p90=0 p99=0 nonzero=0.009
+      player_deaths            n=4060 p50=0 p90=0 p99=0 nonzero=0.009
+      player_kills             n=4060 p50=0 p90=0 p99=0 nonzero=0.009
+      player_loadout_value     n=3643 p50=6744 p90=7383 p99=28289 nonzero=0.953
+      round_score              n=4071 p50=0 p90=0 p99=0 nonzero=0.0
+      round_timer              n=4062 p50=0 p90=0 p99=0 nonzero=0.007
+      rounds_summary           n=3873 p50=0 p90=0 p99=0 nonzero=0.01
+      side                     n=4071 p50=0 p90=0 p99=0 nonzero=0.0
+  CCT Europe / Group Stage (tier c): 37 matches, 21516/28340 msgs carry latency; max-field p50/p90/p99 6824/8369/32505
+      bomb                     n=5020 p50=0 p90=5849 p99=11337 nonzero=0.254
+      buy_phase_main_weapon_value n=13922 p50=0 p90=1479 p99=2878 nonzero=0.285
+      loadout_value            n=17393 p50=7001 p90=8378 p99=29024 nonzero=0.951
+      player_alive             n=20540 p50=0 p90=6504 p99=10022 nonzero=0.416
+      player_deaths            n=21465 p50=0 p90=6862 p99=18022 nonzero=0.441
+      player_kills             n=21465 p50=0 p90=6862 p99=18022 nonzero=0.441
+      player_loadout_value     n=17389 p50=7001 p90=8378 p99=29024 nonzero=0.951
+      round_score              n=21515 p50=0 p90=0 p99=0 nonzero=0.001
+      round_timer              n=20637 p50=0 p90=6092 p99=9283 nonzero=0.291
+      rounds_summary           n=20530 p50=0 p90=6813 p99=14500 nonzero=0.347
+      side                     n=21515 p50=0 p90=0 p99=0 nonzero=0.002
+  CCT Europe / Play-In (tier d): 7 matches, 5925/5992 msgs carry latency; max-field p50/p90/p99 6296/7859/37192
+      bomb                     n=1218 p50=0 p90=97 p99=12231 nonzero=0.108
+      buy_phase_main_weapon_value n=3508 p50=0 p90=248 p99=9082 nonzero=0.151
+      loadout_value            n=4225 p50=6565 p90=7859 p99=16584 nonzero=0.802
+      player_alive             n=5500 p50=0 p90=7396 p99=14600 nonzero=0.293
+      player_deaths            n=5591 p50=0 p90=7496 p99=14600 nonzero=0.317
+      player_kills             n=5591 p50=0 p90=7496 p99=14600 nonzero=0.317
+      player_loadout_value     n=4224 p50=6565 p90=7859 p99=16584 nonzero=0.802
+      round_score              n=5831 p50=0 p90=0 p99=0 nonzero=0.0
+      round_timer              n=5782 p50=0 p90=0 p99=8485 nonzero=0.093
+      rounds_summary           n=5611 p50=0 p90=686 p99=13796 nonzero=0.151
+      side                     n=5831 p50=0 p90=0 p99=0 nonzero=0.0
+  CCT Europe / Playoffs (tier c): 23 matches, 9605/17736 msgs carry latency; max-field p50/p90/p99 6511/8044/34393
+      bomb                     n=1756 p50=0 p90=6233 p99=10522 nonzero=0.347
+      buy_phase_main_weapon_value n=6652 p50=0 p90=15 p99=2881 nonzero=0.105
+      loadout_value            n=7087 p50=6961 p90=8172 p99=21525 nonzero=0.96
+      player_alive             n=9124 p50=0 p90=6358 p99=9055 nonzero=0.353
+      player_deaths            n=9538 p50=0 p90=6514 p99=23579 nonzero=0.383
+      player_kills             n=9538 p50=0 p90=6514 p99=23579 nonzero=0.383
+      player_loadout_value     n=7087 p50=6961 p90=8172 p99=21525 nonzero=0.96
+      round_score              n=9600 p50=0 p90=0 p99=0 nonzero=0.006
+      round_timer              n=9143 p50=0 p90=5983 p99=8698 nonzero=0.33
+      rounds_summary           n=9158 p50=0 p90=6357 p99=18746 nonzero=0.374
+      side                     n=9600 p50=0 p90=0 p99=0 nonzero=0.006
+  ESL Challenger League / Group A (tier c): 5 matches, 5176/5218 msgs carry latency; max-field p50/p90/p99 6921/9202/110503
+      bomb                     n=1007 p50=0 p90=6917 p99=45994 nonzero=0.276
+      buy_phase_main_weapon_value n=4838 p50=0 p90=905 p99=2214 nonzero=0.211
+      loadout_value            n=4470 p50=7120 p90=9804 p99=110503 nonzero=0.948
+      player_alive             n=5070 p50=0 p90=918 p99=6257 nonzero=0.23
+      player_deaths            n=5171 p50=0 p90=945 p99=7084 nonzero=0.245
+      player_kills             n=5171 p50=0 p90=945 p99=7084 nonzero=0.245
+      player_loadout_value     n=4469 p50=7120 p90=9804 p99=110503 nonzero=0.948
+      round_score              n=5176 p50=0 p90=0 p99=0 nonzero=0.003
+      round_timer              n=5081 p50=0 p90=918 p99=5935 nonzero=0.211
+      rounds_summary           n=4953 p50=0 p90=1166 p99=12802 nonzero=0.289
+      side                     n=5176 p50=0 p90=0 p99=0 nonzero=0.003
+  ESL Challenger League / Group B (tier c): 5 matches, 4002/4043 msgs carry latency; max-field p50/p90/p99 6502/8461/101726
+      bomb                     n=908 p50=0 p90=1378 p99=734625 nonzero=0.215
+      buy_phase_main_weapon_value n=3732 p50=0 p90=2008 p99=22256 nonzero=0.355
+      loadout_value            n=2411 p50=7952 p90=9969 p99=41267 nonzero=0.954
+      player_alive             n=3757 p50=0 p90=2008 p99=13337 nonzero=0.353
+      player_deaths            n=3990 p50=0 p90=2269 p99=13337 nonzero=0.391
+      player_kills             n=3990 p50=0 p90=2269 p99=13337 nonzero=0.391
+      player_loadout_value     n=2411 p50=7952 p90=9969 p99=41267 nonzero=0.954
+      round_score              n=3998 p50=0 p90=0 p99=0 nonzero=0.008
+      round_timer              n=3759 p50=0 p90=2008 p99=13337 nonzero=0.353
+      rounds_summary           n=3728 p50=0 p90=2089 p99=13337 nonzero=0.387
+      side                     n=3998 p50=0 p90=0 p99=830 nonzero=0.015
+  Elisa Open Suomi / Playoffs (tier d): 6 matches, 358/412 msgs carry latency; max-field p50/p90/p99 0/0/0
+  MČR / Playoffs (tier d): 1 matches, 3500/3508 msgs carry latency; max-field p50/p90/p99 0/0/0
+      bomb                     n=3498 p50=0 p90=0 p99=0 nonzero=0.0
+      current_money_balance    n=3498 p50=0 p90=0 p99=0 nonzero=0.0
+      player_alive             n=3498 p50=0 p90=0 p99=0 nonzero=0.0
+      player_armor             n=3498 p50=0 p90=0 p99=0 nonzero=0.0
+      player_current_money_balance n=3498 p50=0 p90=0 p99=0 nonzero=0.0
+      player_deaths            n=3498 p50=0 p90=0 p99=0 nonzero=0.0
+      player_health            n=3498 p50=0 p90=0 p99=0 nonzero=0.0
+      player_kills             n=3498 p50=0 p90=0 p99=0 nonzero=0.0
+      player_weapons           n=3498 p50=0 p90=0 p99=0 nonzero=0.0
+      round_score              n=3499 p50=0 p90=0 p99=0 nonzero=0.0
+      round_timer              n=3499 p50=0 p90=0 p99=0 nonzero=0.0
+      rounds_summary           n=3457 p50=0 p90=0 p99=0 nonzero=0.0
+      side                     n=3499 p50=0 p90=0 p99=0 nonzero=0.0
+  NODWIN Clutch Series / Group Stage (tier d): 17 matches, 2916/12305 msgs carry latency; max-field p50/p90/p99 12094/14032/15124
+      bomb                     n=621 p50=12114 p90=14021 p99=15096 nonzero=0.787
+      player_alive             n=2631 p50=12072 p90=14021 p99=15124 nonzero=0.737
+      player_deaths            n=2904 p50=12108 p90=14032 p99=15124 nonzero=0.762
+      player_kills             n=2904 p50=12108 p90=14032 p99=15124 nonzero=0.762
+      round_score              n=2916 p50=0 p90=0 p99=0 nonzero=0.0
+      round_timer              n=2637 p50=12052 p90=14021 p99=15124 nonzero=0.735
+      rounds_summary           n=2798 p50=12121 p90=14087 p99=15124 nonzero=0.787
+      side                     n=2916 p50=0 p90=0 p99=0 nonzero=0.0
+  NODWIN Clutch Series / Playoffs (tier d): 4 matches, 2847/2882 msgs carry latency; max-field p50/p90/p99 12121/14045/15357
+      bomb                     n=551 p50=12229 p90=13842 p99=14629 nonzero=0.962
+      player_alive             n=2496 p50=12229 p90=14067 p99=15325 nonzero=0.959
+      player_deaths            n=2831 p50=12111 p90=14045 p99=15357 nonzero=0.965
+      player_kills             n=2831 p50=12111 p90=14045 p99=15357 nonzero=0.965
+      round_score              n=2846 p50=0 p90=0 p99=0 nonzero=0.0
+      round_timer              n=2499 p50=12229 p90=14067 p99=15325 nonzero=0.958
+      rounds_summary           n=2711 p50=12256 p90=14067 p99=15357 nonzero=1.0
+      side                     n=2846 p50=0 p90=0 p99=0 nonzero=0.0
+  PGL Major / Stage 1 (tier s): 8 matches, 8847/8895 msgs carry latency; max-field p50/p90/p99 13805/15260/15876
+      bomb                     n=8332 p50=12974 p90=15164 p99=15876 nonzero=0.914
+      current_money_balance    n=8330 p50=13847 p90=15264 p99=15876 nonzero=0.978
+      player_alive             n=8669 p50=2105 p90=6483 p99=14776 nonzero=0.789
+      player_armor             n=8330 p50=13847 p90=15264 p99=15876 nonzero=0.978
+      player_current_money_balance n=8330 p50=13847 p90=15264 p99=15876 nonzero=0.978
+      player_deaths            n=8831 p50=2105 p90=6483 p99=14776 nonzero=0.793
+      player_health            n=8330 p50=13847 p90=15264 p99=15876 nonzero=0.978
+      player_kills             n=8831 p50=2105 p90=6483 p99=14776 nonzero=0.793
+      player_weapons           n=8330 p50=13847 p90=15264 p99=15876 nonzero=0.978
+      round_score              n=8846 p50=0 p90=0 p99=0 nonzero=0.0
+      round_timer              n=8673 p50=2105 p90=6483 p99=14776 nonzero=0.788
+      rounds_summary           n=8625 p50=2233 p90=6597 p99=14776 nonzero=0.812
+      side                     n=8846 p50=0 p90=0 p99=0 nonzero=0.0
+  PGL Major / Stage 2 (tier s): 30 matches, 64124/64359 msgs carry latency; max-field p50/p90/p99 13583/15567/33745
+      bomb                     n=59676 p50=5154 p90=14535 p99=22476 nonzero=0.837
+      current_money_balance    n=60181 p50=13701 p90=15651 p99=33745 nonzero=0.982
+      player_alive             n=62488 p50=2220 p90=10383 p99=15163 nonzero=0.733
+      player_armor             n=59576 p50=13678 p90=15532 p99=33745 nonzero=0.982
+      player_current_money_balance n=59576 p50=13678 p90=15532 p99=33745 nonzero=0.982
+      player_deaths            n=63714 p50=2218 p90=8268 p99=14947 nonzero=0.738
+      player_health            n=59576 p50=13678 p90=15532 p99=33745 nonzero=0.982
+      player_kills             n=63712 p50=2355 p90=10139 p99=15095 nonzero=0.746
+      player_weapons           n=59576 p50=13678 p90=15532 p99=33745 nonzero=0.982
+      round_score              n=64104 p50=0 p90=0 p99=0 nonzero=0.0
+      round_timer              n=62828 p50=2347 p90=9270 p99=15039 nonzero=0.746
+      rounds_summary           n=62714 p50=2267 p90=7963 p99=14947 nonzero=0.751
+      side                     n=64104 p50=0 p90=0 p99=0 nonzero=0.0
+  PGL Major / Stage 3 (tier s): 24 matches, 72918/73157 msgs carry latency; max-field p50/p90/p99 13417/15236/21861
+      bomb                     n=68166 p50=6437 p90=14491 p99=19621 nonzero=0.835
+      current_money_balance    n=67910 p50=13524 p90=15246 p99=21847 nonzero=0.98
+      player_alive             n=71436 p50=2208 p90=10577 p99=15003 nonzero=0.732
+      player_armor             n=67910 p50=13524 p90=15246 p99=21847 nonzero=0.98
+      player_current_money_balance n=67910 p50=13524 p90=15246 p99=21847 nonzero=0.98
+      player_deaths            n=72846 p50=2301 p90=10618 p99=15067 nonzero=0.737
+      player_health            n=67910 p50=13524 p90=15246 p99=21847 nonzero=0.98
+      player_kills             n=72828 p50=2371 p90=11911 p99=15449 nonzero=0.743
+      player_weapons           n=67910 p50=13524 p90=15246 p99=21847 nonzero=0.98
+      round_score              n=72911 p50=0 p90=0 p99=0 nonzero=0.004
+      round_timer              n=71460 p50=2208 p90=10577 p99=15003 nonzero=0.731
+      rounds_summary           n=71114 p50=2419 p90=10931 p99=15109 nonzero=0.754
+      side                     n=72911 p50=0 p90=0 p99=2763 nonzero=0.011
+  Stake Ranked / Playoffs (tier b): 14 matches, 37215/38419 msgs carry latency; max-field p50/p90/p99 13558/15368/22906
+      bomb                     n=35193 p50=1754 p90=14452 p99=18148 nonzero=0.726
+      current_money_balance    n=35187 p50=13566 p90=15368 p99=22906 nonzero=0.979
+      player_alive             n=35569 p50=13311 p90=15364 p99=22906 nonzero=0.896
+      player_armor             n=35187 p50=13566 p90=15368 p99=22906 nonzero=0.979
+      player_current_money_balance n=35187 p50=13566 p90=15368 p99=22906 nonzero=0.979
+      player_deaths            n=37085 p50=13352 p90=15364 p99=22906 nonzero=0.902
+      player_health            n=35187 p50=13566 p90=15368 p99=22906 nonzero=0.979
+      player_kills             n=37085 p50=13352 p90=15364 p99=22906 nonzero=0.902
+      player_weapons           n=35187 p50=13566 p90=15368 p99=22906 nonzero=0.979
+      round_score              n=37209 p50=0 p90=0 p99=0 nonzero=0.001
+      round_timer              n=36619 p50=540 p90=5388 p99=14806 nonzero=0.61
+      rounds_summary           n=36317 p50=672 p90=11626 p99=15174 nonzero=0.633
+      side                     n=37209 p50=0 p90=0 p99=0 nonzero=0.001
+  UNKNOWN (http 429): 168 matches, 219079/241435 msgs carry latency; max-field p50/p90/p99 13139/15172/25900
+      bomb                     n=156362 p50=5182 p90=14604 p99=19652 nonzero=0.794
+      buy_phase_main_weapon_value n=29227 p50=0 p90=226 p99=5205 nonzero=0.12
+      current_money_balance    n=142921 p50=13642 p90=15404 p99=23662 nonzero=0.981
+      loadout_value            n=36806 p50=6886 p90=8282 p99=31943 nonzero=0.894
+      player_alive             n=209271 p50=7143 p90=14584 p99=20785 nonzero=0.746
+      player_armor             n=142919 p50=13642 p90=15404 p99=23662 nonzero=0.981
+      player_current_money_balance n=142920 p50=13642 p90=15404 p99=23662 nonzero=0.981
+      player_deaths            n=217475 p50=8096 p90=14611 p99=21505 nonzero=0.759
+      player_health            n=142919 p50=13642 p90=15404 p99=23662 nonzero=0.981
+      player_kills             n=217464 p50=8463 p90=14644 p99=21580 nonzero=0.763
+      player_loadout_value     n=36798 p50=6886 p90=8282 p99=31943 nonzero=0.894
+      player_weapons           n=142919 p50=13642 p90=15404 p99=23662 nonzero=0.981
+      round_score              n=218494 p50=0 p90=0 p99=0 nonzero=0.001
+      round_timer              n=211547 p50=1054 p90=12728 p99=15236 nonzero=0.62
+      rounds_summary           n=212081 p50=1402 p90=13084 p99=15392 nonzero=0.655
+      side                     n=218494 p50=0 p90=0 p99=0 nonzero=0.001

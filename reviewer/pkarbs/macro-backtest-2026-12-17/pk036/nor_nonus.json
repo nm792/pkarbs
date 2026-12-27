@@ -1,0 +1,344 @@
+[
+ {
+  "slug": "central-bank-of-colombia-decision-in-december",
+  "series": "Other central banks",
+  "title": "Central Bank of Colombia decision in December?",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "bank-of-russia-decision-in-september-20260623013858993",
+  "series": "Other central banks",
+  "title": "Bank of Russia decision in September?",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "bank-of-russia-decision-in-october-20260724021538830",
+  "series": "Other central banks",
+  "title": "Bank of Russia decision in October?",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "will-bank-of-america-bac-q2-provision-for-credit-losses-be-above",
+  "series": "Other central banks",
+  "title": "Will Bank of America (BAC) Q2 provision for credit losses be above __?",
+  "why": "not a macro/central-bank print (corporate / politics / FX level)"
+ },
+ {
+  "slug": "will-bank-of-america-bac-q3-provision-for-credit-losses-be-above",
+  "series": "Other central banks",
+  "title": "Will Bank of America (BAC) Q3 provision for credit losses be above __?",
+  "why": "not a macro/central-bank print (corporate / politics / FX level)"
+ },
+ {
+  "slug": "fed-rate-hike-in-2025",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "Fed rate hike in 2025?",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "how-many-fed-rate-cuts-in-2025",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "How many Fed rate cuts in 2025?",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "fed-emergency-rate-cut-in-2025",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "Fed emergency rate cut in 2025?",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "fed-abolished-in-2025",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "Fed abolished in 2025?",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "ecb-rate-cut-in-2025",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "ECB rate cut in 2025?",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "bank-of-england-rate-cut-in-2025",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "Bank of England rate cut in 2025?",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "fed-decisions-in-2025",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "Fed decisions (Sep-Dec)",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "how-many-days-will-the-federal-government-be-shut-down-in-2025",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": " How many days will the federal government be shut down in 2025?",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "next-three-fed-decisions",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "Fed decisions (Oct-Jan)",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "next-three-fed-decisions-847",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "Fed decisions (Dec-Mar)",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "fed-rate-hike-in-2026",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "Fed rate hike in 2026?",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "fed-decisions-jan-apr",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "Fed decisions (Jan-Apr)",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "central-bank-of-colombia-decision-in-january",
+  "series": "Other central banks",
+  "title": "Central Bank of Colombia decision in January?",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "ecb-rate-hike-in-2026",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "ECB rate hike in 2026?",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "bank-of-colombia-decision-in-march",
+  "series": "Other central banks",
+  "title": "Central Bank of Colombia Decision in March?",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "bank-of-russia-decision-in-february",
+  "series": "Other central banks",
+  "title": "Bank of Russia decision in February?",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "bank-of-russia-decision-in-march",
+  "series": "Other central banks",
+  "title": "Bank of Russia decision in March?",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "bank-of-israel-decision-in-february",
+  "series": "Other central banks",
+  "title": "Bank of Israel Decision in February?",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "bank-of-israel-decision-in-march",
+  "series": "Other central banks",
+  "title": "Bank of Israel Decision in March?",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "what-will-the-fed-rate-be-at-the-end-of-2026",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "What will the Fed rate be at the end of 2026?",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "fed-decisions-mar-jun",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "Fed decisions (Mar-Jun)",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "central-bank-of-colombia-decision-in-april",
+  "series": "Other central banks",
+  "title": "Central Bank of Colombia Decision in April?",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "bank-of-russia-decision-in-april",
+  "series": "Other central banks",
+  "title": "Bank of Russia decision in April?",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "bank-of-russia-decision-in-june",
+  "series": "Other central banks",
+  "title": "Bank of Russia decision in June?",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "fed-decisions-apr-jul",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "Fed decisions (Apr-Jul)",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "central-bank-of-colombia-decision-in-june",
+  "series": "Other central banks",
+  "title": "Central Bank of Colombia Decision in June?",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "fed-decisions-juloct-20260617191209856",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "Fed decisions (Jul\u2013Oct)",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "fed-decisions-sepdec",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "Fed decisions (Sep\u2013Dec)",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "another-fed-rate-hike-in-2026",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "Another Fed rate hike in 2026?",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "fed-rate-cut-in-2025",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "Fed rate cut in 2025?",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "fed-derivative-no-change-and-25bps-cut-flip-by-december-9",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "Fed Derivative: \"No Change\" flips \"25bps cut\" by December 9?",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "fed-derivative-25bps-cut-below-80-before-december",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "Fed Derivative: \"25bps cut\" Odds by December 5?",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "fed-decisions-jun-sep",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "Fed decisions (Jun-Sep)",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "fed-rate-cut-by-june-meeting",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "Fed rate cut by June meeting?",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "argentina-official-usd-exchange-rate-on-december-31",
+  "series": "Other non-US",
+  "title": "Argentina Official USD Exchange Rate on December 31?",
+  "why": "not a macro/central-bank print (corporate / politics / FX level)"
+ },
+ {
+  "slug": "argentina-official-usd-exchange-rate-end-of-january-385",
+  "series": "Other non-US",
+  "title": "Argentina Official USD Exchange Rate end of January?",
+  "why": "not a macro/central-bank print (corporate / politics / FX level)"
+ },
+ {
+  "slug": "bank-of-israel-decision-in-may",
+  "series": "Other central banks",
+  "title": "Bank of Israel Decision in May?",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "bank-of-england-rate-hike-in-2026",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "Bank of England rate hike in 2026?",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "will-trump-cut-off-trade-with-spain",
+  "series": "Eurozone / Germany / France etc",
+  "title": "Will Trump cut off trade with Spain?",
+  "why": "not a macro/central-bank print (corporate / politics / FX level)"
+ },
+ {
+  "slug": "bank-of-canada-rate-hike-in-2026",
+  "series": "Fed multi-meeting aggregate (no single R)",
+  "title": "Bank of Canada Rate Hike in 2026?",
+  "why": "multi-meeting aggregate, no single R"
+ },
+ {
+  "slug": "bank-of-israel-decision-in-july",
+  "series": "Other central banks",
+  "title": "Bank of Israel Decision in July?",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "bank-of-russia-decision-in-july",
+  "series": "Other central banks",
+  "title": "Bank of Russia decision in July?",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "central-bank-of-colombia-decision-in-july",
+  "series": "Other central banks",
+  "title": "Central Bank of Colombia decision in July?",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "bank-of-israel-decision-in-august",
+  "series": "Other central banks",
+  "title": "Bank of Israel decision in August?",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "central-bank-of-colombia-decision-in-september-20260630004643935",
+  "series": "Other central banks",
+  "title": "Central Bank of Colombia decision in September",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "bank-of-israel-decision-in-september-20260710022159182",
+  "series": "Other central banks",
+  "title": "Bank of Israel Decision in September?",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "bank-of-israel-decision-in-october",
+  "series": "Other central banks",
+  "title": "Bank of Israel Decision in October?",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "central-bank-of-colombia-decision-in-october",
+  "series": "Other central banks",
+  "title": "Central Bank of Colombia decision in October",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "trump-vetoes-russia-sanctions-bill",
+  "series": "Other non-US",
+  "title": "Trump vetoes Russia sanctions bill?",
+  "why": "not a macro/central-bank print (corporate / politics / FX level)"
+ },
+ {
+  "slug": "central-bank-of-chile-decision-in-october-2026",
+  "series": "Other central banks",
+  "title": "Central Bank of Chile decision in October",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "central-bank-of-chile-decision-in-december-2026",
+  "series": "Other central banks",
+  "title": "Central Bank of Chile decision in December",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ },
+ {
+  "slug": "bank-of-israel-decision-in-november-2026",
+  "series": "Other central banks",
+  "title": "Bank of Israel Decision in November?",
+  "why": "no release-time source (not in IT calendar, no standing clock written)"
+ }
+]
