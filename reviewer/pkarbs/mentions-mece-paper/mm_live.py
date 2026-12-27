@@ -136,6 +136,8 @@ def main(argv):
     ap.add_argument('--no-mentions', action='store_true'); ap.add_argument('--no-mece', action='store_true'); ap.add_argument('--preflight', type=int, default=0)
     ap.add_argument('--fair-mode', choices=['frozen', 'time_left'], default='frozen')  # time_left = DRAFT FIX, needs Nick's yes
     ap.add_argument('--event-gate', action='store_true', help='I-57 fix: mentions buys only BEFORE the event start parsed from the rules text (mm_event_time.py); no parsable start = no buy. Needs Nick approval to deploy')
+    ap.add_argument('--matched-only', action='store_true', help='DRAFT paper variant: MECE size = min top size / --matched-margin, every leg FOK (mm_matched.py); not with --depth-walk; off = parent rule')
+    ap.add_argument('--matched-margin', type=float, default=2.0)
     ap.add_argument('--depth-walk', action='store_true')  # D2 paper variant (Nick card 7 Dec 05:35:25Z): MECE walks deeper own NO asks; off = parent rule
     # X6 parity (Nick card 7 Dec 05:35:25Z), same flags and defaults as late-leader-paper/ll_live.py; defaults reproduce the earlier behaviour exactly
     ap.add_argument('--wallet-pusd', type=float, default=None, help='Nautilus sandbox starting cash (live design $500); default 100,000 as before')
@@ -145,6 +147,8 @@ def main(argv):
     ap.add_argument('--settle', action='store_true', help='settle inside Nautilus (InstrumentClose at the gamma outcome credits the sandbox cash)')
     ap.add_argument('--no-inplay', action='store_true')  # MECE: no buys at or after game start (Nick card 7 Dec 00:47:59Z 'Yes, stop in-play buys'); unknown start still trades
     a = ap.parse_args(argv)
+    if a.matched_only and a.depth_walk:
+        ap.error('--matched-only and --depth-walk are separate paper variants; use one')
     os.makedirs(a.logdir, exist_ok=True)
     for _n in ('fills.csv', 'decisions.jsonl'):      # 3 Dec: a crash restart into the same logdir used to overwrite these; keep the earlier run's copy
         _f = os.path.join(a.logdir, _n)
@@ -179,7 +183,7 @@ def main(argv):
         print(json.dumps(dict(hold_mode='per-market', holds=_c)), flush=True)
     DF, XF = PL.build_factories(insert_latency_ns=a.hold_ms * 1_000_000, net_latency_ns=a.net_ms * 1_000_000, settle_px=SETTLE_PX if SETTLE_PX else None, hold_table=HT)
     strats = [S.MentionsStrategy(S.MentionsConfig(strategy_id=f'MENTIONS-{i:03d}', event_json=json.dumps(e), fair_mode=a.fair_mode, event_gate=a.event_gate)) for i, e in enumerate(men)] + \
-             [S.MeceStrategy(S.MeceConfig(strategy_id=f'MECE-{i:03d}', set_json=json.dumps(s), no_inplay=a.no_inplay, depth_walk=a.depth_walk)) for i, s in enumerate(mec)]
+             [S.MeceStrategy(S.MeceConfig(strategy_id=f'MECE-{i:03d}', set_json=json.dumps(s), no_inplay=a.no_inplay, depth_walk=a.depth_walk, matched_only=a.matched_only, matched_margin=a.matched_margin)) for i, s in enumerate(mec)]
     data = dict(POLYMARKET=PolymarketDataClientConfig(instrument_config=PolymarketInstrumentProviderConfig(event_slug_builder='pickoff_live:slugs_for_provider'),
                                                       auto_load_missing_instruments=False))
     execc = dict(POLYMARKET=SandboxExecutionClientConfig(venue='POLYMARKET', starting_balances=[f'{a.wallet_pusd if a.wallet_pusd is not None else PL.WALLET_PUSD} pUSD'], base_currency='pUSD', oms_type='NETTING',
