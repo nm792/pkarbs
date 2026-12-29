@@ -1,0 +1,9 @@
+{"start_utc":"2026-12-29T16:00:00Z","end_utc":"2026-12-30T06:00:00Z",
+ "targets":[
+  {"name":"espn-eng1-20261229","kind":"espn","interval_ms":1000,"url":"https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261229"},
+  {"name":"espn-por1-20261229","kind":"espn","interval_ms":1000,"url":"https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261229"},
+  {"name":"espn-nba-20261229","kind":"espn","interval_ms":1000,"url":"https://site.api.espn.com/apis/site/v2/basketball/nba/scoreboard?dates=20261229"},
+  {"name":"espn-ncaam-20261229","kind":"espn","interval_ms":1000,"url":"https://site.api.espn.com/apis/site/v2/basketball/mens-college-basketball/scoreboard?dates=20261229"},
+  {"name":"netflix-top10-page","kind":"hash","interval_ms":2000,"url":"https://www.netflix.com/tudum/top10"},
+  {"name":"netflix-top10-site","kind":"hash","interval_ms":2000,"url":"https://top10.netflix.com/"}
+ ]}
