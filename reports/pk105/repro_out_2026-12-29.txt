@@ -1,0 +1,7 @@
+Micron EPS beat 17 Dec SCORED pre-R stale $ 0 {(100, 200): 0.0, (500, 200): 0.0, (1000, 200): 0.0}
+   max resting ask $ below 0.95 at any instant (hindsight diagnostic): 0 at 595430 ms rel R
+Oracle EPS beat 14 Dec SCORED pre-R stale $ 0 {(100, 200): 0.0, (500, 200): 0.0, (1000, 200): 0.0}
+   max resting ask $ below 0.95 at any instant (hindsight diagnostic): 13.6 at -636829 ms rel R
+100 {25: {'n': 2, 'total': 0.0, 'per_release': 0.0, 'worst': 0.0, 'max_dd': 0.0, 'days': 2, 'days_pos': 0, 'wrong_read': 0.0}, 200: {'n': 2, 'total': 0.0, 'per_release': 0.0, 'worst': 0.0, 'max_dd': 0.0, 'days': 2, 'days_pos': 0, 'wrong_read': 0.0}}
+500 {25: {'n': 2, 'total': 0.0, 'per_release': 0.0, 'worst': 0.0, 'max_dd': 0.0, 'days': 2, 'days_pos': 0, 'wrong_read': 0.0}, 200: {'n': 2, 'total': 0.0, 'per_release': 0.0, 'worst': 0.0, 'max_dd': 0.0, 'days': 2, 'days_pos': 0, 'wrong_read': 0.0}}
+1000 {25: {'n': 2, 'total': 0.0, 'per_release': 0.0, 'worst': 0.0, 'max_dd': 0.0, 'days': 2, 'days_pos': 0, 'wrong_read': 0.0}, 200: {'n': 2, 'total': 0.0, 'per_release': 0.0, 'worst': 0.0, 'max_dd': 0.0, 'days': 2, 'days_pos': 0, 'wrong_read': 0.0}}
