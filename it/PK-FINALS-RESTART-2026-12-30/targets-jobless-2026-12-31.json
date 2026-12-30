@@ -1,0 +1,5 @@
+{"start_utc":"2026-12-31T13:15:00Z","end_utc":"2026-12-31T13:45:00Z",
+ "targets":[
+  {"name":"dol-claims-pdf","kind":"hash","interval_ms":1000,"url":"https://www.dol.gov/ui/data.pdf"},
+  {"name":"dol-news-eta","kind":"hash","interval_ms":2000,"url":"https://www.dol.gov/newsroom/releases/eta"}
+ ]}

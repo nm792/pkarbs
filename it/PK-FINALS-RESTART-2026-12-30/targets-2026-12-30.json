@@ -1,0 +1,7 @@
+{"start_utc":"2026-12-30T18:00:00Z","end_utc":"2026-12-31T06:30:00Z",
+ "targets":[
+  {"name":"espn-eng1-20261230","kind":"espn","interval_ms":1000,"url":"https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261230"},
+  {"name":"espn-sco1-20261230","kind":"espn","interval_ms":1000,"url":"https://site.api.espn.com/apis/site/v2/sports/soccer/sco.1/scoreboard?dates=20261230"},
+  {"name":"espn-cfb-20261230","kind":"espn","interval_ms":1000,"url":"https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261230"},
+  {"name":"espn-nba-20261230","kind":"espn","interval_ms":1000,"url":"https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261230"}
+ ]}
